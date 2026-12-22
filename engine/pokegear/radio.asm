@@ -256,7 +256,9 @@ endr
 	ld d, 0
 	add hl, de
 	add hl, de
-	inc hl ; skip level
+	add hl, de
+	add hl, de
+	inc hl ; skip probability
 	ld a, BANK(JohtoGrassWildMons)
 	call GetFarByte
 	ld [wNamedObjectIndex], a

@@ -35,7 +35,7 @@ EvolutionMoves::
     db NO_MOVE      ; NIDORINO
     db DIG          ; NIDOKING
     db NO_MOVE      ; CLEFAIRY
-    db NO_MOVE      ; CLEFABLE
+    db SWIFT        ; CLEFABLE
     db NO_MOVE      ; VULPIX
     db NO_MOVE      ; NINETALES
     db NO_MOVE      ; JIGGLYPUFF

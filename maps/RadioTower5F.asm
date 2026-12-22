@@ -317,7 +317,7 @@ GiovanniEntranceMovement:
 	slow_step DOWN
 	slow_step DOWN
 	slow_step DOWN
-	turn_head RIGHT
+	turn_head LEFT
 	step_end
 
 GiovanniMoveTowerdsExecutive:

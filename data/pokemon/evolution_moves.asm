@@ -33,7 +33,7 @@ EvolutionMoves::
     db DIG          ; NIDOQUEEN
     db NO_MOVE      ; NIDORAN_M
     db NO_MOVE      ; NIDORINO
-    db NO_MOVE      ; NIDOKING
+    db DIG          ; NIDOKING
     db NO_MOVE      ; CLEFAIRY
     db NO_MOVE      ; CLEFABLE
     db NO_MOVE      ; VULPIX

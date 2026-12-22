@@ -513,11 +513,22 @@ NidorinoEvosAttacks:
 
 NidokingEvosAttacks:
 	db 0 ; no more evolutions
+	db 1, LEER
 	db 1, TACKLE
 	db 1, HORN_ATTACK
 	db 1, DOUBLE_KICK
 	db 1, POISON_STING
+	db 1, DIG ;added
+	db 14, SWEET_KISS
+	db 19, POISON_STING
 	db 23, THRASH
+	db 27, FOCUS_ENERGY
+	db 29, LOVELY_KISS
+	db 30, MORNING_SUN
+	db 36, HORN_DRILL
+	db 42, SLUDGE_BOMB
+	db 46, MEGAHORN ;added
+	db 50, EARTHQUAKE ;added
 	db 0 ; no more level-up moves
 
 ClefairyEvosAttacks:

@@ -152,14 +152,14 @@ EvolutionMoves::
     db NO_MOVE      ; MEWTWO
     db NO_MOVE      ; MEW
     db NO_MOVE      ; CHIKORITA
-    db NO_MOVE      ; BAYLEEF
+    db ANCIENTPOWER ; BAYLEEF
 	db GIGA_DRAIN   ; MEGANIUM
     db NO_MOVE      ; CYNDAQUIL
     db NO_MOVE      ; QUILAVA
-    db NO_MOVE      ; TYPHLOSION
+    db SUNNY_DAY    ; TYPHLOSION
     db NO_MOVE      ; TOTODILE
     db NO_MOVE      ; CROCONAW
-    db NO_MOVE       ; FERALIGATR
+    db THRASH       ; FERALIGATR
     db NO_MOVE      ; SENTRET
 	db NO_MOVE      ; FURRET
     db NO_MOVE      ; HOOTHOOT

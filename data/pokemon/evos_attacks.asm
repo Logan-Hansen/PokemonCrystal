@@ -2359,17 +2359,18 @@ ChikoritaEvosAttacks:
 	db 0 ; no more evolutions
 	db 1,  TACKLE
 	db 1,  GROWL
+	db 6,  REFLECT   ;earlier instead of 12
 	db 8,  RAZOR_LEAF
 	db 10, LEECH_SEED ;added
-	db 12, REFLECT
+	db 13, SLEEP_POWDER ;added
 	db 15, POISONPOWDER
 	db 21, MEGA_DRAIN ;added
 	db 22, SYNTHESIS
+	db 25, SAFEGUARD ;earlier
 	db 27, BODY_SLAM
 	db 35, LIGHT_SCREEN
 	db 41, SOLARBEAM
 	db 43, SUNNY_DAY ;added
-	db 48, SAFEGUARD
 	db 0 ; no more level-up moves
 
 BayleefEvosAttacks:
@@ -2377,35 +2378,40 @@ BayleefEvosAttacks:
 	db 0 ; no more evolutions
 	db 1,  TACKLE
 	db 1,  GROWL
+	db 1,  ANCIENTPOWER ;evolution move
+	db 6,  REFLECT   ;earlier instead of 12
 	db 8,  RAZOR_LEAF
 	db 10, LEECH_SEED ;added
-	db 12, REFLECT
+	db 13, SLEEP_POWDER ;added
 	db 15, POISONPOWDER
 	db 21, MEGA_DRAIN ;added
 	db 23, SYNTHESIS
+	db 27, SAFEGUARD ;earlier
 	db 29, BODY_SLAM
 	db 36, LIGHT_SCREEN
 	db 43, SOLARBEAM
 	db 45, SUNNY_DAY ;added
-	db 50, SAFEGUARD
 	db 0 ; no more level-up moves
 
 MeganiumEvosAttacks:
 	db 0 ; no more evolutions
 	db 1,  TACKLE
 	db 1,  GROWL
+	db 1,  ANCIENTPOWER ;evolution move
+	db 6,  REFLECT   ;earlier instead of 12
 	db 8,  RAZOR_LEAF
 	db 10, LEECH_SEED ;added
-	db 12, REFLECT
+	db 13, SLEEP_POWDER ;added
 	db 15, POISONPOWDER
 	db 21, MEGA_DRAIN ;added
 	db 23, SYNTHESIS
+	db 27, SAFEGUARD ;earlier
 	db 29, BODY_SLAM
 	db 31, GIGA_DRAIN ;evolution move
 	db 38, LIGHT_SCREEN
 	db 45, SOLARBEAM
 	db 46, SUNNY_DAY ;added
-	db 51, SAFEGUARD
+	db 50, HEAL_BELL ;added
 	db 0 ; no more level-up moves
 
 CyndaquilEvosAttacks:
@@ -2442,6 +2448,7 @@ TyphlosionEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, TACKLE
 	db 1, LEER
+	db 1, SUNNY_DAY ;evolution move
 	db 6, SMOKESCREEN
 	db 12, EMBER
 	db 21, QUICK_ATTACK
@@ -2458,10 +2465,10 @@ TotodileEvosAttacks:
 	db 1, SCRATCH
 	db 1, LEER
 	db 7, RAGE
-	db 13, WATER_GUN
-	db 20, BITE
+	db 9, WATER_GUN
+	db 17, BITE
+	db 25, SLASH
 	db 27, SCARY_FACE
-	db 35, SLASH
 	db 37, SCREECH
 	db 45, HYDRO_PUMP
 	db 50, CRUNCH ;added
@@ -2474,10 +2481,10 @@ CroconawEvosAttacks:
 	db 1, LEER
 	db 1, RAGE
 	db 7, RAGE
-	db 13, WATER_GUN
-	db 21, BITE
+	db 9, WATER_GUN
+	db 17, BITE
+	db 26, SLASH
 	db 28, SCARY_FACE
-	db 35, SLASH
 	db 37, SCREECH
 	db 45, HYDRO_PUMP
 	db 50, CRUNCH ;added
@@ -2489,12 +2496,14 @@ FeraligatrEvosAttacks:
 	db 1, LEER
 	db 1, RAGE
 	db 1, WATER_GUN
+	db 1, THRASH ;evolution move
 	db 7, RAGE
-	db 13, WATER_GUN
-	db 21, BITE
+	db 9, WATER_GUN
+	db 17, BITE
+	db 26, SLASH
 	db 28, SCARY_FACE
-	db 35, SLASH
 	db 37, SCREECH
+	db 39, ROCK_SLIDE ;added
 	db 45, HYDRO_PUMP
 	db 50, CRUNCH ;added
 	db 0 ; no more level-up moves

@@ -681,11 +681,16 @@ GloomEvosAttacks:
 VileplumeEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, ABSORB
-	db 1, SWEET_SCENT
-	db 1, STUN_SPORE
-	db 1, PETAL_DANCE
-	db 30, SLUDGE ;added
-	db 55, SLUDGE_BOMB ;added
+	db 1, TOXIC ;evolution move
+	db 7, SWEET_SCENT
+	db 14, POISONPOWDER
+	db 16, STUN_SPORE
+	db 18, SLEEP_POWDER
+	db 24, ACID
+	db 30, SLUDGE
+	db 35, MOONLIGHT
+	db 44, PETAL_DANCE
+	db 55, SLUDGE_BOMB
 	db 0 ; no more level-up moves
 
 ParasEvosAttacks:

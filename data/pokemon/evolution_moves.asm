@@ -44,7 +44,7 @@ EvolutionMoves::
     db SCREECH      ; GOLBAT
     db NO_MOVE      ; ODDISH
     db NO_MOVE      ; GLOOM
-    db NO_MOVE      ; VILEPLUME
+    db TOXIC        ; VILEPLUME
     db NO_MOVE      ; PARAS
     db NO_MOVE      ; PARASECT
     db NO_MOVE      ; VENONAT

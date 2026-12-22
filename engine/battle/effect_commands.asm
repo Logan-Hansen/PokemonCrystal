@@ -5797,6 +5797,9 @@ BattleCommand_Confuse_CheckSnore_Swagger_ConfuseHit:
 	jp PrintDidntAffect2
 
 BattleCommand_Paralyze:
+	ld a, ELECTRIC
+	call CheckIfTargetIsGivenType
+	jr z, .didnt_affect
 	ld a, BATTLE_VARS_STATUS_OPP
 	call GetBattleVar
 	bit PAR, a

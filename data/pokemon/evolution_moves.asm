@@ -39,7 +39,7 @@ EvolutionMoves::
     db NO_MOVE      ; VULPIX
     db CURSE        ; NINETALES
     db NO_MOVE      ; JIGGLYPUFF
-    db NO_MOVE      ; WIGGLYTUFF
+    db HEADBUTT     ; WIGGLYTUFF
     db NO_MOVE      ; ZUBAT
     db SCREECH      ; GOLBAT
     db NO_MOVE      ; ODDISH

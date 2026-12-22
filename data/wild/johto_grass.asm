@@ -670,19 +670,19 @@ JohtoGrassWildMons:
 	db 12, EXEGGCUTE, 	 10,  13
 	db 25, BEEDRILL,	 10,  13 
 	db 20, PARAS, 		 10,  13
-	db 10, PIDGEY, 		 10,  12
-	db  8, PINECO, 		 10,  11
-	db  5, ODDISH, 		 10,  13
+	db 10, ODDISH, 		 10,  12
+	db  8, HERACROSS,	 13,  15
+	db  5, PINSIR, 		 13,  15
 
 	; day
 	;  %, species,		min, max
 	db 20, BUTTERFREE, 	 10,  13 
-	db 12, EXEGGCUTE, 	 10,  13
+	db 15, EXEGGCUTE, 	 10,  13
 	db 30, BEEDRILL,	 10,  13 
 	db 20, PARAS, 		 10,  13
-	db 10, PIDGEY, 		 10,  12
-	db  8, PINECO, 		 10,  11
-	db  0, PARAS,	 	 10,  11
+	db  5, PINECO, 		 10,  12
+	db  5, PINSIR, 		 13,  15
+	db  5, HERACROSS, 	 13,  15
 
 	; nite
 	;  %, species,		min, max
@@ -734,30 +734,30 @@ JohtoGrassWildMons:
 	;  %, species,		min, max
 	db 20, GEODUDE, 	 20,  22
 	db 15, RATICATE, 	 20,  22
-	db 20, ZUBAT, 		 20,  21
+	db 10, ZUBAT, 		 20,  21
 	db 25, GOLBAT, 		 22,  22
 	db 20, MACHOP, 		 20,  22
-	db  0, RATICATE, 	 20,  22
+	db 10, CUBONE, 	     20,  22
 	db  0, RATICATE, 	 20,  22
 
 	; day
 	;  %, species,		min, max
 	db 20, GEODUDE, 	 20,  22
 	db 15, RATICATE, 	 20,  22
-	db 20, ZUBAT, 		 20,  21
+	db 10, ZUBAT, 		 20,  21
 	db 25, GOLBAT, 		 22,  22
 	db 20, MACHOP, 		 20,  22
-	db  0, RATICATE, 	 20,  22
+	db 10, CUBONE, 	     20,  22
 	db  0, RATICATE, 	 20,  22
 
 	; nite
 	;  %, species,		min, max
 	db 20, GEODUDE, 	 20,  22
 	db 15, AZUMARILL, 	 20,  22
-	db 20, ZUBAT, 		 20,  21
+	db 10, ZUBAT, 		 20,  21
 	db 25, GOLBAT, 		 22,  22
 	db 20, RHYHORN,		 20,  22
-	db  0, RATICATE, 	 20,  22
+	db 10, CUBONE, 	     20,  22
 	db  0, RATICATE, 	 20,  22	
 	end_grass_wildmons
 
@@ -768,9 +768,9 @@ JohtoGrassWildMons:
 	db 20, GRAVELER, 	 30,  32
 	db 15, RATICATE, 	 30,  32
 	db 20, RHYHORN,		 30,  31
-	db 25, GOLBAT, 		 32,  32
+	db 15, GOLBAT, 		 32,  32
 	db 20, MACHOKE,		 30,  32
-	db  0, RATICATE, 	 30,  32
+	db 10, MAROWAK, 	 30,  32
 	db  0, RATICATE, 	 30,  32
 
 	; day
@@ -778,9 +778,9 @@ JohtoGrassWildMons:
 	db 20, GRAVELER, 	 30,  32
 	db 15, RATICATE, 	 30,  32
 	db 20, RHYHORN,		 30,  31
-	db 25, GOLBAT, 		 32,  32
+	db 15, GOLBAT, 		 32,  32
 	db 20, MACHOKE,		 30,  32
-	db  0, RATICATE, 	 30,  32
+	db 10, MAROWAK, 	 30,  32
 	db  0, RATICATE, 	 30,  32
 
 	; nite
@@ -788,9 +788,9 @@ JohtoGrassWildMons:
 	db 20, GRAVELER, 	 30,  32
 	db 15, AZUMARILL, 	 30,  32
 	db 20, MACHOKE,		 30,  32
-	db 25, GOLBAT, 		 32,  32
+	db 15, GOLBAT, 		 32,  32
 	db 20, RHYHORN,		 30,  32
-	db  0, RATICATE, 	 30,  32
+	db 10, MAROWAK, 	 30,  32
 	db  0, RATICATE, 	 30,  32	
 	end_grass_wildmons
 
@@ -1463,9 +1463,9 @@ JohtoGrassWildMons:
 	;  %, species,		min, max
 	db 20, HOPPIP, 		  2,   3
 	db 30, SENTRET, 	  2,   3
-	db 40, PIDGEY, 		  2,   3
+	db 30, PIDGEY, 		  2,   3
 	db 10, RATTATA, 	  2,   3
-	db  0, HOOTHOOT, 	  2,   3
+	db 10, AIPOM, 	      2,   3
 	db  0, RATTATA, 	  5,   5
 	db  0, RATTATA, 	  5,   5
 
@@ -1473,9 +1473,9 @@ JohtoGrassWildMons:
 	;  %, species,		min, max
 	db 20, HOPPIP, 		  2,   3
 	db 35, SENTRET, 	  2,   3
-	db 35, PIDGEY, 		  2,   3
+	db 25, PIDGEY, 		  2,   3
 	db 10, RATTATA, 	  2,   3
-	db  0, HOOTHOOT, 	  2,   3
+	db 10, AIPOM, 	      2,   3
 	db  0, RATTATA, 	  5,   5
 	db  0, RATTATA, 	  5,   5
 
@@ -1483,9 +1483,9 @@ JohtoGrassWildMons:
 	;  %, species,		min, max
 	db  0, HOPPIP, 		  2,   3
 	db  0, SENTRET, 	  2,   3
-	db  0, PIDGEY, 		  2,   3
+	db 10, AIPOM, 		  2,   3
 	db 30, RATTATA, 	  2,   3
-	db 70, HOOTHOOT, 	  2,   3
+	db 60, HOOTHOOT, 	  2,   3
 	db  0, RATTATA, 	  5,   5
 	db  0, RATTATA, 	  5,   5	
 	end_grass_wildmons
@@ -1795,10 +1795,10 @@ JohtoGrassWildMons:
 	db 15, TAUROS, 		 20,  23
 	db 15, MILTANK, 	 20,  23
 	db 10, PIDGEOTTO, 	 20,  23
-	db 20, RATICATE, 	 20,  23
+	db 10, RATICATE, 	 20,  23
 	db 20, MAGNEMITE, 	 20,  23
 	db 20, PONYTA,	 	 20,  23
-	db  0, PIDGEOTTO, 	 20,  23
+	db 10, DODUO, 	     20,  23
 
 	; day
 	;  %, species,		min, max
@@ -1807,8 +1807,8 @@ JohtoGrassWildMons:
 	db 25, MAGNEMITE, 	 20,  23
 	db 15, PIDGEOTTO, 	 20,  23
 	db 20, PONYTA,	 	 20,  23
-	db 10, RATICATE, 	 20,  23
-	db  0, RATICATE, 	 20,  23
+	db 10, DODUO, 	     20,  23
+	db  0, DODUO, 	     20,  23
 
 	; nite
 	;  %, species,		min, max

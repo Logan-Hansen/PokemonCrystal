@@ -11,7 +11,7 @@ bin/
 # Compiled executables
 *.exe
 *.elf
-*.bin
+/*.bin
 *.out
 
 # Log files
@@ -44,3 +44,33 @@ Thumbs.db
 *.1bpp
 *.2bpp.lz
 *.lz
+
+# Generated Pokemon graphics
+/gfx/pokemon/**/bitmask.asm
+/gfx/pokemon/**/frames.asm
+/gfx/pokemon/**/front.animated.tilemap
+/gfx/pokemon/**/front.dimensions
+/gfx/**/*.gbcpal
+/gfx/**/*.sgb.tilemap
+
+# Preserve Unown source files
+!/gfx/pokemon/unown/bitmask.asm
+!/gfx/pokemon/unown/frames.asm
+
+# ROMs and linker outputs
+/pokecrystal*.gbc
+/pokecrystal*.map
+/pokecrystal*.sym
+/pokecrystal11.patch
+/vc/*.constants.sym
+
+# Compiled build tools
+/tools/bpp2png
+/tools/lzcomp
+/tools/gfx
+/tools/make_patch
+/tools/png_dimensions
+/tools/pokemon_animation
+/tools/pokemon_animation_graphics
+/tools/scan_includes
+/tools/stadium

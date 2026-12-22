@@ -221,10 +221,10 @@ JohtoWaterWildMons:
 	def_water_wildmons ROUTE_41
 	db 6 percent ; encounter rate
 	;  %, species,		min, max
-	db 60, TENTACOOL,  	  26, 29
+	db 50, TENTACOOL,  	  26, 29
 	db 20, TENTACRUEL, 	  30, 34
 	db 20, HORSEA,	 	  18, 20
-	db  0, TENTACRUEL,	  20, 22 
+	db 10, MANTINE,	      20, 22 
 	end_water_wildmons
 
 	def_water_wildmons ROUTE_42

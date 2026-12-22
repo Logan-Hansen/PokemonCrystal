@@ -209,7 +209,7 @@ Pokemon Availability
     - [X] Houndour - route 36, 37 and burned tower basement night 
     - [X] Misdreavus - burned tower at night
     - [X] Slugma - burned tower basement M/D/N
-    - [X] Larvitar - 4% chance M/D/N in Dark cave
+    - [X] Larvitar - 10% chance M/D/N in Dark cave
     - [X] Marill and Cubone in Union Cave
     - [X] Machop on route 34 so you don't have to trade for one
     - [X] Heracross and Chansey replace cubone and wobuffet in game corner

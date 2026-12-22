@@ -2066,14 +2066,18 @@ VaporeonEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, TACKLE
 	db 1, TAIL_WHIP
-	db 1, WATER_GUN
+	db 1, WATER_GUN ;evolution move
 	db 8, SAND_ATTACK
+	db 10, HEADBUTT
+	db 16, GROWL
+	db 18, GROWTH
+	db 20, BATON_PASS
 	db 23, QUICK_ATTACK
-	db 27, BUBBLEBEAM ;added
+	db 27, BUBBLEBEAM
 	db 30, BITE
 	db 36, AURORA_BEAM
 	db 42, HAZE
-	db 44, MIST ;added
+	db 44, MIST
 	db 47, ACID_ARMOR
 	db 52, HYDRO_PUMP
 	db 0 ; no more level-up moves
@@ -2082,10 +2086,14 @@ JolteonEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, TACKLE
 	db 1, TAIL_WHIP
-	db 1, THUNDERSHOCK
+	db 1, THUNDERSHOCK ;evolution move
 	db 8, SAND_ATTACK
+	db 10, HEADBUTT
+	db 16, GROWL
+	db 18, GROWTH
+	db 20, BATON_PASS
 	db 23, QUICK_ATTACK
-	db 27, SPARK ;added
+	db 27, SPARK
 	db 30, DOUBLE_KICK
 	db 36, PIN_MISSILE
 	db 42, THUNDER_WAVE
@@ -2097,14 +2105,18 @@ FlareonEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, TACKLE
 	db 1, TAIL_WHIP
-	db 1, EMBER
+	db 1, EMBER ;evolution move
 	db 8, SAND_ATTACK
+	db 10, HEADBUTT
+	db 16, GROWL
+	db 18, GROWTH
+	db 20, BATON_PASS
 	db 23, QUICK_ATTACK
-	db 27, FLAME_WHEEL ;added
+	db 27, FLAME_WHEEL
 	db 30, BITE
 	db 36, FIRE_SPIN
 	db 42, SMOG
-	db 47, LEER
+	db 47, SUNNY_DAY ;replacing LEER
 	db 52, FLAMETHROWER
 	db 0 ; no more level-up moves
 
@@ -3021,12 +3033,16 @@ EspeonEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, TACKLE
 	db 1, TAIL_WHIP
-	db 1, CONFUSION
+	db 1, CONFUSION ;evolution move
 	db 8, SAND_ATTACK
+	db 10, HEADBUTT
+	db 16, GROWL
+	db 18, GROWTH
+	db 20, BATON_PASS
 	db 23, QUICK_ATTACK
-	db 27, PSYWAVE ;added
+	db 27, PSYBEAM ;added
 	db 30, SWIFT
-	db 36, PSYBEAM
+	db 36, FUTURE_SIGHT ;added
 	db 42, PSYCH_UP
 	db 47, PSYCHIC_M
 	db 52, MORNING_SUN
@@ -3036,15 +3052,19 @@ UmbreonEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, TACKLE
 	db 1, TAIL_WHIP
-	db 1, BITE
+	db 1, BITE ;evolution move
 	db 8, SAND_ATTACK
+	db 10, HEADBUTT
+	db 16, GROWL
+	db 18, GROWTH
+	db 20, BATON_PASS
 	db 23, QUICK_ATTACK
 	db 27, PURSUIT
 	db 30, CONFUSE_RAY
 	db 36, FAINT_ATTACK
 	db 42, MEAN_LOOK
 	db 43, SCREECH
-	db 47, CRUNCH ;added
+	db 47, CRUNCH
 	db 52, MOONLIGHT
 	db 0 ; no more level-up moves
 

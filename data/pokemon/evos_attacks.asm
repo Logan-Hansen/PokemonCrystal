@@ -1402,13 +1402,17 @@ ShellderEvosAttacks:
 
 CloysterEvosAttacks:
 	db 0 ; no more evolutions
+	db 1, TACKLE
 	db 1, WITHDRAW
-	db 1, EXPLOSION ;added
-	db 1, AURORA_BEAM
-	db 1, PROTECT
+	db 1, EXPLOSION ;evolution move
+	db 9, SUPERSONIC
+	db 17, AURORA_BEAM
+	db 25, PROTECT
+	db 29, CLAMP
 	db 33, SPIKES
-	db 39, HAIL ;added
+	db 39, HAIL
 	db 41, SPIKE_CANNON
+	db 49, ICE_BEAM
 	db 0 ; no more level-up moves
 
 GastlyEvosAttacks:

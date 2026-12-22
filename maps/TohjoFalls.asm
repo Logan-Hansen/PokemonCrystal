@@ -9,20 +9,20 @@ TohjoFalls_MapScripts:
 	callback MAPCALLBACK_OBJECTS, TohjoFallsGiovanniCallback
 
 TohjoFallsGiovanniCallback:
+	disappear TOHJOFALL_GIOVANNI
+	endcallback
+
+TohjoFallsCelebiEvent:
 	checkevent EVENT_BEAT_GIOVANNI_TOHJO
-	iftrue .NoAppear
-	iffalse .CheckCelebi
-	sjump .NoAppear
-	
-.CheckCelebi:
+	iftrue .Done
+
 	setval CELEBI
 	special FindPartyMonThatSpecies
-	iftrue .Appear
-	sjump .NoAppear
+	iffalse .Done
 
-.Appear:
 	pause 10
 	cry CELEBI
+	waitsfx
 	special FadeOutToBlack
 	appear TOHJOFALL_GIOVANNI
 	pause 15
@@ -31,11 +31,30 @@ TohjoFallsGiovanniCallback:
 	writetext CelebiTimeText
 	waitbutton
 	closetext
-	endcallback
 
-.NoAppear:
-	disappear TOHJOFALL_GIOVANNI
-	endcallback
+	readvar VAR_XCOORD
+	ifequal 2, .LeftLanding
+	applymovement PLAYER, .RightMovement
+	sjump .StartEncounter
+
+.LeftLanding:
+	applymovement PLAYER, .LeftMovement
+
+.StartEncounter:
+	setlasttalked TOHJOFALL_GIOVANNI
+	sjump GiovanniScript
+
+.Done:
+	end
+
+.LeftMovement:
+	step RIGHT
+	step UP
+	step_end
+
+.RightMovement:
+	step UP
+	step_end
 
 GiovanniScript:
 	faceplayer
@@ -43,12 +62,14 @@ GiovanniScript:
 	writetext GiovanniBeforeText1
 	waitbutton
 	closetext
-	playmusic MUSIC_ROCKET_ENCOUNTER
+	playmusic MUSIC_ROCKET_OVERTURE
 	opentext
-	writetext RadioText 
+	writetext RadioText
 	waitbutton
 	closetext
 	showemote EMOTE_SHOCK, PLAYER, 10
+	pause 20
+	playmusic MUSIC_ROCKET_ENCOUNTER
 	opentext
 	writetext GiovanniBeforeText2
 	waitbutton
@@ -62,7 +83,7 @@ GiovanniScript:
 	sjump .AfterBattle
 
 .AfterBattle:
-    playmusic MUSIC_ROCKET_ENCOUNTER
+	playmusic MUSIC_ROCKET_ENCOUNTER
 	opentext
 	writetext GiovanniAfterText
 	waitbutton
@@ -75,14 +96,20 @@ GiovanniScript:
 	closetext
 	turnobject TOHJOFALL_GIOVANNI, DOWN
 	
+	pause 30
+	cry CELEBI
+	waitsfx
 	special FadeOutToBlack
 	disappear TOHJOFALL_GIOVANNI
-	pause 10
-	playsound SFX_EXIT_BUILDING
-	special FadeInFromBlack
-	setevent EVENT_BEAT_GIOVANNI_TOHJO
-	waitsfx
+	pause 30
 	playmapmusic
+	special FadeInFromBlack
+	pause 15
+	opentext
+	writetext CelebiReturnText
+	waitbutton
+	closetext
+	setevent EVENT_BEAT_GIOVANNI_TOHJO
 	end
 
 
@@ -188,6 +215,20 @@ CelebiTimeText:
 	cont "you must do?"
 	done
 
+CelebiReturnText:
+	text "CELEBI has brought"
+	line "you back to the"
+	cont "present."
+
+	para "It seems pleased"
+	line "with you."
+
+	para "So that's what"
+	line "GIOVANNI meant"
+	cont "back at the RADIO"
+	cont "TOWER..."
+	done
+
 TohjoFalls_MapEvents:
 	db 0, 0 ; filler
 
@@ -196,6 +237,8 @@ TohjoFalls_MapEvents:
 	warp_event 25, 15, ROUTE_27, 3
 
 	def_coord_events
+	coord_event  2,  9, -1, TohjoFallsCelebiEvent
+	coord_event  3,  9, -1, TohjoFallsCelebiEvent
 
 	def_bg_events
 

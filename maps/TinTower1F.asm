@@ -122,6 +122,11 @@ TinTower1FSuicuneBattleScript:
 	dontrestartmapmusic
 	disappear TINTOWER1F_SUICUNE
 	setevent EVENT_FOUGHT_SUICUNE
+	special InitRoamMons    	;Raikou and Entei start roaming now instead
+	setval RAIKOU				
+	special UnusedSetSeenMon    ;Mark Raikou as seen in pokedex for easy tracking
+	setval ENTEI				
+	special UnusedSetSeenMon	;Mark Entei as seen in pokedex for easy tracking
 	setevent EVENT_SAW_SUICUNE_ON_ROUTE_42
 	setmapscene ROUTE_42, SCENE_ROUTE42_NOOP
 	setevent EVENT_SAW_SUICUNE_ON_ROUTE_36

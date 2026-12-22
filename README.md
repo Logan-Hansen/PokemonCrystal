@@ -118,7 +118,6 @@ Other Updates & Changes
 - [X] daycare man appears outside the fence
 - [X] Slight buff to some trainer types (and fix Rival getting weaker DVs in some fights)
 - [X] Goldenrod Move Tutor now there every day once you beat elite four, allows unlimited purchases, and charges money instead of coins
-- [X] Dex entries for Raikou, Entei, and Suicune marked as seen by Eusine when you wake them up to make tracking them easier.
 - [X] Nurse joy turns you to face the other way when done
 - [X] Haircuts and grooming now twice as effective at raising happiness. Younger brother also now has 40/30/30 chances for better haircuts instead of 60/30/10 and works mondays
 - [X] Walking raised happiness twice as fast -> now 2 happiness every other step cycle
@@ -153,6 +152,7 @@ Other Updates & Changes
 - [ ] Add more officers to Johto and Kanto
 - [X] Conversation with Giovanni in the Radio Tower
 - [X] Celebi event from HGSS to fight Giovanni and stop his return
+- [X] Entei and Raikou don't start roaming until after Suicune fight, but pokedex marks as seen to make easier to track
 
 Known Bugs
 --------------------

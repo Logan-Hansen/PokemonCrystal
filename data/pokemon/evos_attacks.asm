@@ -463,11 +463,21 @@ NidorinaEvosAttacks:
 
 NidoqueenEvosAttacks:
 	db 0 ; no more evolutions
+	db 1, GROWL
 	db 1, TACKLE
 	db 1, SCRATCH
 	db 1, DOUBLE_KICK
 	db 1, TAIL_WHIP
+	db 1, DIG ;added
+	db 14, SWEET_KISS ;added
+	db 19, POISON_STING
 	db 23, BODY_SLAM
+	db 29, LOVELY_KISS ;added
+	db 30, MOONLIGHT ;added
+	db 36, BITE
+	db 42, SLUDGE_BOMB ;added
+	db 46, CRUNCH ;replacing FURY_SWIPES
+	db 50, EARTHQUAKE ;added
 	db 0 ; no more level-up moves
 
 NidoranMEvosAttacks:

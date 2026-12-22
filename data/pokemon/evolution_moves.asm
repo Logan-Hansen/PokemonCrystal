@@ -30,7 +30,7 @@ EvolutionMoves::
     db NO_MOVE      ; SANDSLASH
     db NO_MOVE      ; NIDORAN_F
     db NO_MOVE      ; NIDORINA
-    db NO_MOVE      ; NIDOQUEEN
+    db DIG          ; NIDOQUEEN
     db NO_MOVE      ; NIDORAN_M
     db NO_MOVE      ; NIDORINO
     db NO_MOVE      ; NIDOKING

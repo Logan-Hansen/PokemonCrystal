@@ -943,12 +943,18 @@ PoliwhirlEvosAttacks:
 
 PoliwrathEvosAttacks:
 	db 0 ; no more evolutions
-	db 1, WATER_GUN
-	db 1, HYPNOSIS
-	db 1, DOUBLESLAP
-	db 29, LOVELY_KISS ;added
-	db 29, SWEET_KISS ;added
+	db 1, BUBBLE
+	db 1, DYNAMICPUNCH ;evolution move
+	db 7, HYPNOSIS
+	db 13, WATER_GUN
+	db 19, DOUBLESLAP
+	db 22, GROWTH
+	db 27, RAIN_DANCE
+	db 29, LOVELY_KISS
+	db 29, SWEET_KISS
+	db 34, BODY_SLAM
 	db 35, SUBMISSION
+	db 38, ICE_PUNCH
 	db 43, BELLY_DRUM
 	db 51, HYDRO_PUMP
 	db 54, MIND_READER

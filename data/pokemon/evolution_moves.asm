@@ -61,7 +61,7 @@ EvolutionMoves::
     db DRAGONBREATH ; ARCANINE
     db NO_MOVE      ; POLIWAG
     db NO_MOVE      ; POLIWHIRL
-	db NO_MOVE      ; POLIWRATH
+	db DYNAMICPUNCH ; POLIWRATH
     db NO_MOVE      ; ABRA
 	db NO_MOVE      ; KADABRA
 	db NO_MOVE      ; ALAKAZAM

@@ -1083,12 +1083,20 @@ WeepinbellEvosAttacks:
 
 VictreebelEvosAttacks:
 	db 0 ; no more evolutions
-	db 1,  VINE_WHIP
-	db 1,  SLEEP_POWDER
-	db 1,  SWEET_SCENT
-	db 1,  RAZOR_LEAF
-	db 1,  SLUDGE_BOMB ;evolution move
-	db 54, NASTY_PLOT ;added
+	db 1, VINE_WHIP
+	db 1, SLUDGE_BOMB ;evolution move
+	db 6, GROWTH
+	db 11, WRAP
+	db 15, SLEEP_POWDER
+	db 17, POISONPOWDER
+	db 19, STUN_SPORE
+	db 23, RAZOR_LEAF
+	db 24, ACID
+	db 29, LOVELY_KISS
+	db 29, SWEET_KISS
+	db 33, SWEET_SCENT
+	db 42, MEGA_DRAIN
+	db 54, NASTY_PLOT ;replacing SLAM
 	db 0 ; no more level-up moves
 
 TentacoolEvosAttacks:

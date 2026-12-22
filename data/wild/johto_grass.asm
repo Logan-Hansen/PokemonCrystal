@@ -536,27 +536,27 @@ JohtoGrassWildMons:
 	;  %, species,		min, max
 	db 10, SANDSHREW, 	  8,   9
 	db 20, MARILL,	 	  8,   9
-	db 30, GEODUDE, 	  8,   9
+	db 25, GEODUDE, 	  8,   9
 	db 10, ONIX, 		  8,   9
 	db 20, ZUBAT,	 	  8,   9
 	db 10, MARILL, 		  8,   9
-	db  0, MARILL,	 	  8,   9
+	db  5, DIGLETT,	 	  8,   9
 
 	; day
 	;  %, species,		min, max
 	db 20, SANDSHREW, 	  8,   9
 	db 20, MARILL,	 	  8,   9
-	db 30, GEODUDE, 	  8,   9
+	db 25, GEODUDE, 	  8,   9
 	db 10, ONIX, 		  8,   9
 	db 10, ZUBAT,	 	  8,   9
 	db 10, MARILL, 		  8,   9
-	db  0, MARILL, 		  8,   9
+	db  5, DIGLETT,	 	  8,   9
 
 	; nite
 	;  %, species,		min, max
-	db  0, SANDSHREW, 	  8,   9
+	db  5, DIGLETT,	 	  8,   9
 	db 20, MARILL,	 	  8,   9
-	db 30, GEODUDE, 	  8,   9
+	db 25, GEODUDE, 	  8,   9
 	db 10, ONIX, 		  8,   9
 	db 20, ZUBAT,	 	  8,   9
 	db 10, MARILL, 		  8,   9
@@ -689,9 +689,9 @@ JohtoGrassWildMons:
 	db 12, PARAS, 		 10,  13
 	db 20, PSYDUCK, 	 10,  13
 	db 28, VENONAT, 	 10,  13
-	db 36, ODDISH, 		 10,  13
+	db 31, ODDISH, 		 10,  13
 	db  4, HOOTHOOT, 	 10,  12
-	db  0, ODDISH, 	 	 10,  11
+	db  5, TANGELA,	 	 10,  11
 	db  0, ODDISH, 		 10,  11	
 	end_grass_wildmons
 
@@ -738,7 +738,7 @@ JohtoGrassWildMons:
 	db 25, GOLBAT, 		 22,  22
 	db 20, MACHOP, 		 20,  22
 	db 10, CUBONE, 	     20,  22
-	db  0, RATICATE, 	 20,  22
+	db  0, GEODUDE, 	 20,  22
 
 	; day
 	;  %, species,		min, max
@@ -755,10 +755,10 @@ JohtoGrassWildMons:
 	db 20, GEODUDE, 	 20,  22
 	db 15, AZUMARILL, 	 20,  22
 	db 10, ZUBAT, 		 20,  21
-	db 25, GOLBAT, 		 22,  22
+	db 20, GOLBAT, 		 22,  22
 	db 20, RHYHORN,		 20,  22
 	db 10, CUBONE, 	     20,  22
-	db  0, RATICATE, 	 20,  22	
+	db  5, SNEASEL, 	 20,  22	
 	end_grass_wildmons
 
 	def_grass_wildmons MOUNT_MORTAR_2F_INSIDE
@@ -788,10 +788,10 @@ JohtoGrassWildMons:
 	db 20, GRAVELER, 	 30,  32
 	db 15, AZUMARILL, 	 30,  32
 	db 20, MACHOKE,		 30,  32
-	db 15, GOLBAT, 		 32,  32
+	db 10, GOLBAT, 		 32,  32
 	db 20, RHYHORN,		 30,  32
 	db 10, MAROWAK, 	 30,  32
-	db  0, RATICATE, 	 30,  32	
+	db  5, SNEASEL, 	 30,  32	
 	end_grass_wildmons
 
 	def_grass_wildmons MOUNT_MORTAR_B1F
@@ -1615,9 +1615,9 @@ JohtoGrassWildMons:
 	;  %, species,		min, max
 	db 20, GEODUDE, 	  9,   11
 	db 20, RATTATA, 	  9,   11
-	db 40, ZUBAT, 		  9,   11
+	db 35, ZUBAT, 		  9,   11
 	db 20, MANKEY,	 	  9,   11
-	db  0, RATTATA, 	  9,   11
+	db  5, GLIGAR,   	  9,   11
 	db  0, RATTATA, 	  9,   11
 	db  0, RATTATA, 	  9,   11	
 	end_grass_wildmons
@@ -1638,22 +1638,22 @@ JohtoGrassWildMons:
 	; day
 	;  %, species,		min, max
 	db  6, PIDGEY, 	  	 12,  15
-	db 25, SNUBBULL, 	 12,  15
+	db 20, SNUBBULL, 	 12,  15
 	db 13, ABRA, 		 12,  15
 	db 25, MANKEY, 		 12,  15
 	db  8, DITTO, 		 12,  15
 	db 23, JIGGLYPUFF, 	 12,  15
-	db  0, GRIMER, 	 	 12,  15
+	db  5, LICKITUNG, 	 12,  15
 
 	; nite
 	;  %, species,		min, max
 	db  8, ABRA, 		 12,  15
 	db 16, DITTO, 		 12,  15
 	db 23, JIGGLYPUFF, 	 12,  15
-	db 27, DROWZEE, 	 12,  15
+	db 22, DROWZEE, 	 12,  15
 	db  6, HOOTHOOT, 	 12,  15
 	db 20, GRIMER, 	 	 12,  15
-	db  0, MANKEY, 		 12,  15	
+	db  5, WOBBUFFET,	 12,  15	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_35

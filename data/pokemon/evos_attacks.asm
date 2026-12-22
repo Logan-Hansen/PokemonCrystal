@@ -2973,15 +2973,15 @@ SunkernEvosAttacks:
 SunfloraEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, ABSORB
-	db 1, POUND
+	db 1, HIDDEN_POWER ;evolution move
 	db 4, GROWTH
-	db 10, MEGA_DRAIN ;added
+	db 10, MEGA_DRAIN
 	db 15, RAZOR_LEAF
 	db 19, SUNNY_DAY
 	db 21, SYNTHESIS
 	db 31, PETAL_DANCE
 	db 36, SOLARBEAM
-	db 42, GIGA_DRAIN ;added
+	db 42, GIGA_DRAIN
 	db 0 ; no more level-up moves
 
 YanmaEvosAttacks:

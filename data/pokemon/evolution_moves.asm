@@ -191,7 +191,7 @@ EvolutionMoves::
     db NO_MOVE      ; JUMPLUFF
     db NO_MOVE      ; AIPOM
     db NO_MOVE      ; SUNKERN
-    db POUND        ; SUNFLORA
+    db HIDDEN_POWER ; SUNFLORA
     db NO_MOVE      ; YANMA
     db NO_MOVE      ; WOOPER
     db NO_MOVE      ; QUAGSIRE

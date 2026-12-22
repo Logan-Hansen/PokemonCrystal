@@ -181,7 +181,7 @@ EvolutionMoves::
     db NO_MOVE      ; MAREEP
     db NO_MOVE      ; FLAAFFY
 	db NO_MOVE      ; AMPHAROS
-    db NO_MOVE      ; BELLOSSOM
+    db SUNNY_DAY    ; BELLOSSOM
     db NO_MOVE      ; MARILL
     db NO_MOVE      ; AZUMRILL
     db NO_MOVE      ; SUDOWOODO

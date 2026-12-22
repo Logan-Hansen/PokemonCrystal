@@ -879,6 +879,7 @@ GrowlitheEvosAttacks:
 	db EVOLVE_ITEM, FIRE_STONE, ARCANINE
 	db 0 ; no more evolutions
 	db 1, BITE
+	db 1, DRAGONBREATH ;evolution move
 	db 9, EMBER
 	db 14, ROAR
 	db 16, DOUBLE_KICK ;added, normally later gen egg move

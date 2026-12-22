@@ -894,9 +894,7 @@ MoonBallMultiplier:
 	pop bc
 	ret nz
 
-	inc hl
-	inc hl
-	inc hl
+	inc hl ; advance from evolution method to required item
 
 	push bc
 	ld a, BANK("Evolutions and Attacks")

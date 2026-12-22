@@ -1634,16 +1634,15 @@ JohtoGrassWildMons:
 	db 23, JIGGLYPUFF, 	 12,  15
 	db  0, GRIMER, 	 	 12,  15
 	
-
 	; day
 	;  %, species,		min, max
 	db  6, PIDGEY, 	  	 12,  15
-	db 20, SNUBBULL, 	 12,  15
+	db 25, SNUBBULL, 	 12,  15
 	db 13, ABRA, 		 12,  15
 	db 25, MANKEY, 		 12,  15
 	db  8, DITTO, 		 12,  15
 	db 23, JIGGLYPUFF, 	 12,  15
-	db  5, LICKITUNG, 	 12,  15
+	db  0, JIGGLYPUFF, 	 12,  15
 
 	; nite
 	;  %, species,		min, max
@@ -1651,9 +1650,9 @@ JohtoGrassWildMons:
 	db 16, DITTO, 		 12,  15
 	db 23, JIGGLYPUFF, 	 12,  15
 	db 22, DROWZEE, 	 12,  15
-	db  6, HOOTHOOT, 	 12,  15
+	db 11, HOOTHOOT, 	 12,  15
 	db 20, GRIMER, 	 	 12,  15
-	db  5, WOBBUFFET,	 12,  15	
+	db  0, GRIMER,	     12,  15	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_35

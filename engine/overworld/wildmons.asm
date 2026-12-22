@@ -749,7 +749,7 @@ RandomUnseenWildMon:
 
 .GetGrassmon:
 	push hl
-	ld bc, 5 + 4 * 4 ; Location of the level of the 5th wild Pokemon in that map
+	ld bc, 5 + 4 * 4 ; Probability byte of the 5th wild Pokemon
 	add hl, bc
 	ld a, [wTimeOfDay]
 	ld bc, NUM_GRASSMON * 4
@@ -761,6 +761,8 @@ RandomUnseenWildMon:
 	dec a
 	ld c, a
 	ld b, 0
+	add hl, bc
+	add hl, bc
 	add hl, bc
 	add hl, bc
 ; We now have the pointer to one of the last (rarest) three wild Pokemon found in that area.

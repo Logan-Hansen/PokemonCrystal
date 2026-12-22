@@ -683,9 +683,6 @@ GetPreEvolution:
     inc hl
 .not_tyrogue
     inc hl
-
-
-
 	ld a, [wCurPartySpecies]
 	cp [hl]
 	jr z, .found_preevo

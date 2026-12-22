@@ -120,7 +120,7 @@ EvolutionMoves::
     db NO_MOVE      ; GOLDEEN
     db DOUBLE_EDGE  ; SEAKING
     db NO_MOVE      ; STARYU
-    db NO_MOVE      ; STARMIE
+    db ICY_WIND     ; STARMIE
     db NO_MOVE      ; MR. MIME
     db NO_MOVE      ; SCYTHER
     db NO_MOVE      ; JYNX

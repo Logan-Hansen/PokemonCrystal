@@ -1825,33 +1825,33 @@ JohtoGrassWildMons:
 	db 10 percent, 10 percent, 10 percent ; encounter rates: morn/day/nite
 	; morn
 	;  %, species,		min, max
-	db 25, FEAROW,	 	 20,  22
+	db 20, FEAROW,	 	 20,  22
 	db 15, EKANS, 		 20,  21
 	db 10, ARBOK, 		 22,  22
 	db 20, MANKEY,	 	 20,  22
 	db 10, RATICATE, 	 20,  22
 	db 20, FLAAFFY,	 	 20,  22
-	db  0, FEAROW, 		 20,  22
+	db  5, SUDOWOODO,	 20,  22
 
 	; day
 	;  %, species,		min, max
-	db 25, FEAROW,	 	 20,  22
+	db 20, FEAROW,	 	 20,  22
 	db 15, EKANS, 		 20,  21
 	db 10, ARBOK, 		 22,  22
 	db 20, MANKEY,	 	 20,  22
 	db 10, RATICATE, 	 20,  22
 	db 20, FLAAFFY,	 	 20,  22
-	db  0, FEAROW, 		 20,  22
+	db  5, SUDOWOODO,	 20,  22
 
 	; nite
 	;  %, species,		min, max
 	db 20, RATICATE, 	 20,  22
-	db 10, AZUMARILL, 	 20,  22
-	db 25, ZUBAT, 		 20,  21
+	db 15, AZUMARILL, 	 20,  22
+	db 15, NOCTOWL,		 20,  21
 	db 15, GOLBAT, 		 22,  22
 	db 20, MANKEY,	 	 20,  22
 	db 10, FLAAFFY,	 	 20,  22	
-	db  0, RATICATE, 	 20,  22
+	db  5, SUDOWOODO,	 20,  22
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_43

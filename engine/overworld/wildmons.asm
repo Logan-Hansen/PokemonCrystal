@@ -771,12 +771,21 @@ RandomUnseenWildMon:
 	pop hl
 	ld de, 5 + 0 * 4
 	add hl, de
-	inc hl ; Species index of the most common Pokemon on that route
+
+	push bc
+	ld a, [wTimeOfDay]
+	ld bc, NUM_GRASSMON * 4
+	call AddNTimes
+	pop bc
+
+	inc hl
 	ld b, 4
 .loop2
 	ld a, [hli]
-	cp c ; Compare this most common Pokemon with the rare one stored in c.
+	cp c
 	jr z, .done
+	inc hl
+	inc hl
 	inc hl
 	dec b
 	jr nz, .loop2
@@ -836,6 +845,8 @@ RandomPhoneWildMon:
 	and %11
 	ld c, a
 	ld b, 0
+	add hl, bc
+	add hl, bc
 	add hl, bc
 	add hl, bc
 	inc hl

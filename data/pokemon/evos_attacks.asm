@@ -1313,11 +1313,11 @@ MukEvosAttacks:
 	db 1, POISON_GAS
 	db 1, POUND
 	db 1, HARDEN
+	db 23, MINIMIZE
+	db 31, SCREECH
 	db 33, HARDEN
 	db 37, DISABLE
 	db 45, SLUDGE
-	db 23, MINIMIZE
-	db 31, SCREECH
 	db 45, ACID_ARMOR
 	db 60, SLUDGE_BOMB
 	db 0 ; no more level-up moves
@@ -1764,7 +1764,6 @@ SeakingEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, PECK
 	db 1, TAIL_WHIP
-	db 1, TAIL_WHIP
 	db 10, SUPERSONIC
 	db 15, HORN_ATTACK
 	db 19, BUBBLEBEAM ;added
@@ -1972,6 +1971,7 @@ EeveeEvosAttacks:
 	db 1, TACKLE
 	db 1, TAIL_WHIP
 	db 8, SAND_ATTACK
+	db 10, HEADBUTT
 	db 16, GROWL
 	db 18, GROWTH ;added
 	db 20, BATON_PASS ; was 36
@@ -3523,8 +3523,8 @@ HitmontopEvosAttacks:
 	db 13, PURSUIT
 	db 19, QUICK_ATTACK
 	db 25, RAPID_SPIN
-	db 37, FAINT_ATTACK ;added
 	db 31, COUNTER
+	db 37, FAINT_ATTACK ;added
 	db 37, AGILITY
 	db 43, DETECT
 	db 49, TRIPLE_KICK
@@ -3583,8 +3583,8 @@ MiltankEvosAttacks:
 	db 13, STOMP
 	db 19, MILK_DRINK
 	db 26, BIDE
-	db 34, ROLLOUT
 	db 28, MEGA_KICK ;added
+	db 34, ROLLOUT
 	db 43, BODY_SLAM
 	db 53, HEAL_BELL
 	db 0 ; no more level-up moves

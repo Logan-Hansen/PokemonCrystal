@@ -1,8 +1,8 @@
 	db SCIZOR ; 212
 
-	db  70, 130, 100,  65,  55,  80
+	db  75, 130, 105,  65,  60,  80
 	;   hp  atk  def  spd  sat  sdf
-
+	;   70, 130, 100,  65,  55,  80
 	db BUG, STEEL ; type
 	db 25 ; catch rate
 	db 200 ; base exp

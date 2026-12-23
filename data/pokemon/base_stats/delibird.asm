@@ -1,8 +1,8 @@
 	db DELIBIRD ; 225
 
-	db  45,  55,  45,  75,  65,  45
+	db  60,  70,  55, 105,  90,  55
 	;   hp  atk  def  spd  sat  sdf
-
+	;   45,  55,  45,  75,  65,  45
 	db ICE, FLYING ; type
 	db 45 ; catch rate
 	db 183 ; base exp

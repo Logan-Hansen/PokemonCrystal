@@ -1,8 +1,8 @@
 	db HITMONCHAN ; 107
 
-	db  50, 105,  79,  76,  35, 110
+	db  50, 105,  79,  76,  75, 110
 	;   hp  atk  def  spd  sat  sdf
-
+	;   50, 105,  79,  76,  35, 110
 	db FIGHTING, FIGHTING ; type
 	db 45 ; catch rate
 	db 140 ; base exp

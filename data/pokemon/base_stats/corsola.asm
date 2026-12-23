@@ -1,8 +1,8 @@
 	db CORSOLA ; 222
 
-	db  55,  55,  85,  35,  65,  85
+	db  80,  55,  95,  35,  80,  95
 	;   hp  atk  def  spd  sat  sdf
-
+	;   55,  55,  85,  35,  65,  85
 	db WATER, ROCK ; type
 	db 60 ; catch rate
 	db 113 ; base exp

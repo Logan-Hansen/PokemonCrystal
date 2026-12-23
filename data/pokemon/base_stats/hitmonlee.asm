@@ -1,8 +1,8 @@
 	db HITMONLEE ; 106
 
-	db  50, 120,  53,  87,  35, 110
+	db  60, 125,  60,  90,  50, 110
 	;   hp  atk  def  spd  sat  sdf
-
+	;   50, 120,  53,  87,  35, 110
 	db FIGHTING, FIGHTING ; type
 	db 45 ; catch rate
 	db 139 ; base exp

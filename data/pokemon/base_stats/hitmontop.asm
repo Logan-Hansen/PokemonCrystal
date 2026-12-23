@@ -1,8 +1,8 @@
 	db HITMONTOP ; 237
 
-	db  50,  95,  95,  70,  35, 110
+	db  70, 105, 105,  70,  35, 110
 	;   hp  atk  def  spd  sat  sdf
-
+	;   50,  95,  95,  70,  35, 110
 	db FIGHTING, FIGHTING ; type
 	db 45 ; catch rate
 	db 138 ; base exp

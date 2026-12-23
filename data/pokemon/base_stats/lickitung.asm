@@ -1,8 +1,8 @@
 	db LICKITUNG ; 108
 
-	db  90,  55,  75,  30,  60,  75
+	db  100, 65,  80,  30,  80,  80
 	;   hp  atk  def  spd  sat  sdf
-
+	;   90,  55,  75,  30,  60,  75
 	db NORMAL, NORMAL ; type
 	db 45 ; catch rate
 	db 127 ; base exp

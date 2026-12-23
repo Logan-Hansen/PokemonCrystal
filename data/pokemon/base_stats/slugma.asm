@@ -1,6 +1,6 @@
 	db SLUGMA ; 218
 
-	db  40,  40,  50,  20,  70,  40
+	db  50,  45,  50,  20,  70,  40
 	;   hp  atk  def  spd  sat  sdf
 	;	40,  40,  40,  20,  70,  40
 	db FIRE, FIRE ; type

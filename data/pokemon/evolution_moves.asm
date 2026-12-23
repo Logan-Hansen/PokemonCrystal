@@ -93,7 +93,7 @@ EvolutionMoves::
     db EXPLOSION    ; CLOYSTER
     db NO_MOVE      ; GASTLY
     db NO_MOVE      ; HAUNTER
-    db NO_MOVE      ; GENGAR
+    db SHADOW_BALL  ; GENGAR
     db NO_MOVE      ; ONIX
     db NO_MOVE      ; DROWZEE
     db NO_MOVE      ; HYPNO
@@ -123,7 +123,7 @@ EvolutionMoves::
     db ICY_WIND     ; STARMIE
     db NO_MOVE      ; MR. MIME
     db NO_MOVE      ; SCYTHER
-    db NO_MOVE      ; JYNX
+    db ICE_PUNCH    ; JYNX
     db NO_MOVE      ; ELECTABUZZ
     db NO_MOVE      ; MAGMAR
     db NO_MOVE      ; PINSIR
@@ -204,7 +204,7 @@ EvolutionMoves::
     db NO_MOVE      ; WOBBUFFET
     db NO_MOVE      ; GIRAFARIG
     db NO_MOVE      ; PINECO
-    db NO_MOVE      ; FORRETRESS
+    db SPIKE_CANNON ; FORRETRESS
     db NO_MOVE      ; DUNSPARCE
     db NO_MOVE      ; GLIGAR
 	db IRON_TAIL    ; STEELIX
@@ -216,23 +216,23 @@ EvolutionMoves::
     db NO_MOVE      ; HERACROSS
     db NO_MOVE      ; SNEASEL
     db NO_MOVE      ; TEDDIURSA
-    db NO_MOVE      ; URSARING
+    db SLASH        ; URSARING
     db NO_MOVE      ; SLUGMA
-    db NO_MOVE      ; MAGCARGO
+    db RECOVER      ; MAGCARGO
     db NO_MOVE      ; SWINUB
 	db ICY_WIND     ; PILOSWINE
     db NO_MOVE      ; CORSOLA
-    db NO_MOVE      ; REMORAID
+    db OCTAZOOKA    ; REMORAID
 	db NO_MOVE      ; OCTILLERY
     db NO_MOVE      ; DELIBIRD
     db NO_MOVE      ; MANTINE
     db NO_MOVE      ; SKARMORY
     db NO_MOVE      ; HOUNDOUR
-    db NO_MOVE      ; HOUNDOOM
-    db NO_MOVE      ; KINGDRA
+    db PURSUIT      ; HOUNDOOM
+    db DRAGONBREATH ; KINGDRA
     db NO_MOVE      ; PHANPY
-	db NO_MOVE      ; DONPHAN
-    db NO_MOVE      ; PORGYON2
+	db ROLLOUT      ; DONPHAN
+    db BARRIER      ; PORYGON2
     db NO_MOVE      ; STANTLER
     db NO_MOVE      ; SMEARGLE
     db NO_MOVE      ; TYROGUE
@@ -241,13 +241,13 @@ EvolutionMoves::
     db NO_MOVE      ; ELEKID
     db NO_MOVE      ; MAGBY
     db NO_MOVE      ; MILTANK
-    db NO_MOVE      ; BLISSEY
+    db SOFTBOILED   ; BLISSEY
     db NO_MOVE      ; RAIKOU
     db NO_MOVE      ; ENTEI
     db NO_MOVE      ; SUICUNE
     db NO_MOVE      ; LARVITAR
-    db NO_MOVE      ; PUPITAR
-    db NO_MOVE      ; TYRANNITAR
+    db MAGNITUDE    ; PUPITAR
+    db EARTHQUAKE   ; TYRANITAR
     db NO_MOVE      ; LUGIA
     db NO_MOVE      ; HO-OH
 	db NO_MOVE      ; CELEBI

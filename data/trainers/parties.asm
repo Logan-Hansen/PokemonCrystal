@@ -1669,13 +1669,9 @@ GruntMGroup:
 	db 37, MACHAMP
 	db -1 ; end
 
-	; GRUNTM (12) ?
+	; GRUNTM (12) unused
 	db "EXECUTIVE@", TRAINERTYPE_NORMAL
-	db 37, MUK
-	db 37, MURKROW
-	db 37, WEEZING
-	db 37, HOUNDOOM
-	db 37, MOLTRES
+	db 33, HOUNDOUR
 	db -1 ; end
 
 	; GRUNTM (13) Goldenrod Tunnel
@@ -1739,20 +1735,14 @@ GruntMGroup:
 	db 28, RATICATE
 	db -1 ; end
 
-	; GRUNTM (22) ?
+	; GRUNTM (22) unused
 	db "EXECUTIVE@", TRAINERTYPE_NORMAL
 	db 36, GOLBAT
-	db 36, ARTICUNO
 	db -1 ; end
 
-	; GRUNTM (23) ?
+	; GRUNTM (23) unused
 	db "EXECUTIVE@", TRAINERTYPE_NORMAL
-	db 35, WEEZING
-	db 35, HYPNO
-	db 35, MURKROW
-	db 35, MUK
-	db 35, WEEZING
-	db 35, ZAPDOS
+	db 30, KOFFING
 	db -1 ; end
 
 	; GRUNTM (24) Goldenrod Tunnel

@@ -662,6 +662,7 @@ OddishEvosAttacks:
 	db 14, POISONPOWDER
 	db 16, STUN_SPORE
 	db 18, SLEEP_POWDER
+	db 19, MEGA_DRAIN ;added
 	db 23, ACID
 	db 32, MOONLIGHT
 	db 39, PETAL_DANCE
@@ -678,6 +679,7 @@ GloomEvosAttacks:
 	db 14, POISONPOWDER
 	db 16, STUN_SPORE
 	db 18, SLEEP_POWDER
+	db 19, MEGA_DRAIN ;added
 	db 24, ACID
 	db 35, MOONLIGHT
 	db 44, PETAL_DANCE
@@ -691,6 +693,7 @@ VileplumeEvosAttacks:
 	db 14, POISONPOWDER
 	db 16, STUN_SPORE
 	db 18, SLEEP_POWDER
+	db 19, MEGA_DRAIN ;added
 	db 24, ACID
 	db 30, SLUDGE
 	db 35, MOONLIGHT
@@ -922,8 +925,8 @@ PoliwagEvosAttacks:
 	db 22, GROWTH ;added
 	db 25, RAIN_DANCE
 	db 27, LOVELY_KISS ;added
-	db 27, SWEET_KISS ;added
-	db 31, BODY_SLAM
+	db 28, SWEET_KISS ;added
+	db 29, BODY_SLAM
 	db 37, BELLY_DRUM
 	db 43, HYDRO_PUMP
 	db 0 ; no more level-up moves
@@ -941,9 +944,9 @@ PoliwhirlEvosAttacks:
 	db 19, DOUBLESLAP
 	db 22, GROWTH ;added
 	db 27, RAIN_DANCE
-	db 29, LOVELY_KISS ;added
+	db 28, LOVELY_KISS ;added
 	db 29, SWEET_KISS ;added
-	db 32, BODY_SLAM
+	db 30, BODY_SLAM
 	db 38, ICE_PUNCH ;added
 	db 43, BELLY_DRUM
 	db 51, HYDRO_PUMP
@@ -960,7 +963,7 @@ PoliwrathEvosAttacks:
 	db 27, RAIN_DANCE
 	db 29, LOVELY_KISS
 	db 29, SWEET_KISS
-	db 32, BODY_SLAM
+	db 30, BODY_SLAM
 	db 35, SUBMISSION
 	db 38, ICE_PUNCH
 	db 43, BELLY_DRUM
@@ -1389,14 +1392,13 @@ MukEvosAttacks:
 	; moves are not sorted by level
 	db 1, POISON_GAS
 	db 1, POUND
-	db 1, HARDEN
+	db 5, HARDEN
+	db 10, DISABLE
+	db 16, SLUDGE
 	db 23, MINIMIZE
 	db 31, SCREECH
-	db 33, HARDEN
-	db 37, DISABLE
-	db 45, SLUDGE
-	db 45, ACID_ARMOR
-	db 60, SLUDGE_BOMB
+	db 42, ACID_ARMOR
+	db 54, SLUDGE_BOMB
 	db 0 ; no more level-up moves
 
 ShellderEvosAttacks:
@@ -2630,6 +2632,7 @@ LedianEvosAttacks:
 	db 22, BARRIER ;added
 	db 24, SAFEGUARD
 	db 26, BATON_PASS
+	db 27, WING_ATTACK ;added
 	db 31, AGILITY
 	db 42, SWIFT
 	db 50, DOUBLE_EDGE
@@ -2958,7 +2961,7 @@ SkiploomEvosAttacks:
 	db 15, STUN_SPORE
 	db 17, SLEEP_POWDER
 	db 22, LEECH_SEED
-	db 27, GUST ;added
+	db 26, GUST ;added
 	db 29, COTTON_SPORE
 	db 36, MEGA_DRAIN
 	db 40, AGILITY ;added
@@ -2978,7 +2981,7 @@ JumpluffEvosAttacks:
 	db 15, STUN_SPORE
 	db 17, SLEEP_POWDER
 	db 22, LEECH_SEED
-	db 27, GUST ;added
+	db 26, GUST ;added
 	db 33, COTTON_SPORE
 	db 37, MEGA_DRAIN
 	db 42, AGILITY ;added
@@ -3051,10 +3054,11 @@ WooperEvosAttacks:
 	db 11, SLAM
 	db 17, SCARY_FACE ;added
 	db 21, AMNESIA
+	db 27, MIST
+	db 30, SURF
 	db 31, EARTHQUAKE
 	db 41, RAIN_DANCE
 	db 47, BELLY_DRUM ;added
-	db 51, MIST
 	db 51, HAZE
 	db 0 ; no more level-up moves
 
@@ -3065,11 +3069,12 @@ QuagsireEvosAttacks:
 	db 11, SLAM
 	db 17, SCARY_FACE ;added
 	db 23, AMNESIA
+	db 29, MIST
+	db 32, SURF
 	db 35, EARTHQUAKE
 	db 47, RAIN_DANCE
 	db 52, BELLY_DRUM ;added
-	db 59, MIST
-	db 59, HAZE
+	db 62, HAZE
 	db 0 ; no more level-up moves
 
 EspeonEvosAttacks:

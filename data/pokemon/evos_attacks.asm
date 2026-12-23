@@ -204,6 +204,7 @@ ButterfreeEvosAttacks:
 	db 23, WHIRLWIND
 	db 25, GUST
 	db 28, PSYBEAM
+	db 32, LEECH_LIFE ;added
 	db 35, SAFEGUARD
 	db 40, RAZOR_WIND ;added
 	db 0 ; no more level-up moves
@@ -942,7 +943,7 @@ PoliwhirlEvosAttacks:
 	db 27, RAIN_DANCE
 	db 29, LOVELY_KISS ;added
 	db 29, SWEET_KISS ;added
-	db 34, BODY_SLAM
+	db 32, BODY_SLAM
 	db 38, ICE_PUNCH ;added
 	db 43, BELLY_DRUM
 	db 51, HYDRO_PUMP
@@ -959,7 +960,7 @@ PoliwrathEvosAttacks:
 	db 27, RAIN_DANCE
 	db 29, LOVELY_KISS
 	db 29, SWEET_KISS
-	db 34, BODY_SLAM
+	db 32, BODY_SLAM
 	db 35, SUBMISSION
 	db 38, ICE_PUNCH
 	db 43, BELLY_DRUM
@@ -1277,6 +1278,7 @@ MagnemiteEvosAttacks:
 	db 33, SWIFT
 	db 37, EXPLOSION ;added
 	db 39, SCREECH
+	db 43, SPIKE_CANNON ;added
 	db 45, ZAP_CANNON
 	db 0 ; no more level-up moves
 
@@ -1296,6 +1298,7 @@ MagnetonEvosAttacks:
 	db 35, TRI_ATTACK
 	db 39, EXPLOSION ;added
 	db 43, SCREECH
+	db 47, SPIKE_CANNON ;added
 	db 53, ZAP_CANNON
 	db 0 ; no more level-up moves
 
@@ -1498,8 +1501,8 @@ DrowzeeEvosAttacks:
 	db 31, POISON_GAS
 	db 33, AMNESIA ;added
 	db 36, MEDITATE
-	db 38, NASTY_PLOT ;added
-	db 40, PSYCHIC_M
+	db 38, PSYCHIC_M
+	db 40, NASTY_PLOT ;added
 	db 43, PSYCH_UP
 	db 45, FUTURE_SIGHT
 	db 0 ; no more level-up moves
@@ -1516,8 +1519,8 @@ HypnoEvosAttacks:
 	db 33, POISON_GAS
 	db 35, AMNESIA ;added
 	db 40, MEDITATE
-	db 44, NASTY_PLOT ;added
-	db 49, PSYCHIC_M
+	db 44, PSYCHIC_M
+	db 47, NASTY_PLOT ;added
 	db 55, PSYCH_UP
 	db 60, FUTURE_SIGHT
 	db 0 ; no more level-up moves
@@ -1624,7 +1627,7 @@ CuboneEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, GROWL
 	db 5, TAIL_WHIP
-	db 9, BONE_CLUB
+	db 7, BONE_CLUB
 	db 13, HEADBUTT
 	db 17, LEER
 	db 21, FOCUS_ENERGY
@@ -1642,7 +1645,7 @@ MarowakEvosAttacks:
 	db 1, BONE_CLUB
 	db 1, HEADBUTT
 	db 5, TAIL_WHIP
-	db 9, BONE_CLUB
+	db 7, BONE_CLUB
 	db 13, HEADBUTT
 	db 17, LEER
 	db 21, FOCUS_ENERGY
@@ -2159,6 +2162,7 @@ PorygonEvosAttacks:
 	db 12, PSYBEAM
 	db 20, RECOVER
 	db 24, SHARPEN
+	db 27, BARRIER
 	db 32, LOCK_ON
 	db 36, TRI_ATTACK
 	db 44, ZAP_CANNON
@@ -2607,8 +2611,9 @@ LedybaEvosAttacks:
 	db 20, LIGHT_SCREEN
 	db 20, REFLECT
 	db 22, BARRIER ;added
-	db 22, SAFEGUARD
+	db 23, SAFEGUARD
 	db 24, BATON_PASS
+	db 27, WING_ATTACK ;added
 	db 31, AGILITY
 	db 36, SWIFT
 	db 40, DOUBLE_EDGE
@@ -2725,15 +2730,15 @@ PichuEvosAttacks:
 	db 6, TAIL_WHIP
 	db 8, THUNDER_WAVE
 	db 11, SWEET_KISS
+	db 14, SPARK 
 	db 15, DOUBLE_TEAM
-	db 20, SPARK 
 	db 0 ; no more level-up moves
 
 CleffaEvosAttacks:
 	db EVOLVE_HAPPINESS, TR_ANYTIME, CLEFAIRY
 	db 0 ; no more evolutions
-	db 1, POUND
 	db 1, CHARM
+	db 1, POUND
 	db 4, ENCORE
 	db 8, SING
 	db 13, SWEET_KISS
@@ -2953,6 +2958,7 @@ SkiploomEvosAttacks:
 	db 15, STUN_SPORE
 	db 17, SLEEP_POWDER
 	db 22, LEECH_SEED
+	db 27, GUST ;added
 	db 29, COTTON_SPORE
 	db 36, MEGA_DRAIN
 	db 40, AGILITY ;added
@@ -2972,6 +2978,7 @@ JumpluffEvosAttacks:
 	db 15, STUN_SPORE
 	db 17, SLEEP_POWDER
 	db 22, LEECH_SEED
+	db 27, GUST ;added
 	db 33, COTTON_SPORE
 	db 37, MEGA_DRAIN
 	db 42, AGILITY ;added
@@ -3176,6 +3183,7 @@ GirafarigEvosAttacks:
 	db 30, BATON_PASS
 	db 35, NASTY_PLOT ;added
 	db 41, CRUNCH ;lowered from 54
+	db 49, PSYCHIC_M ;added
 	db 0 ; no more level-up moves
 
 PinecoEvosAttacks:
@@ -3185,6 +3193,7 @@ PinecoEvosAttacks:
 	db 1, PROTECT
 	db 8, SELFDESTRUCT
 	db 15, TAKE_DOWN
+	db 19, PIN_MISSILE ;added
 	db 22, RAPID_SPIN
 	db 29, BIDE
 	db 31, SPIKES
@@ -3201,6 +3210,7 @@ ForretressEvosAttacks:
 	db 1, SPIKE_CANNON ;evolution move
 	db 8, SELFDESTRUCT
 	db 15, TAKE_DOWN
+	db 19, PIN_MISSILE ;added
 	db 22, RAPID_SPIN
 	db 29, BIDE
 	db 33, SPIKES
@@ -3525,11 +3535,11 @@ DelibirdEvosAttacks:
 	db 1, PECK ;added
 	db 1, ICY_WIND ;added - tm
 	db 1, PRESENT
-	db 10, HAIL ;added
 	db 20, PAY_DAY ;added
 	db 25, RAPID_SPIN ;egg move
 	db 30, AURORA_BEAM ;added from egg moves
 	db 35, WING_ATTACK ;added
+	db 37, HAIL ;added
 	db 40, SPIKES ;added
 	db 45, FUTURE_SIGHT ;added from egg moves
 	db 50, BLIZZARD ;added
@@ -3621,11 +3631,11 @@ PhanpyEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, TACKLE
 	db 1, GROWL
+	db 7, ENCORE ;event
 	db 9, DEFENSE_CURL
-	db 12, MAGNITUDE ;added
-	db 15, ABSORB ;added
+	db 12, ABSORB ;added
+	db 15, MAGNITUDE ;added
 	db 17, FLAIL
-	db 21, ENCORE ;event
 	db 25, TAKE_DOWN
 	db 33, ROLLOUT
 	db 41, ENDURE
@@ -3637,11 +3647,11 @@ DonphanEvosAttacks:
 	db 1, HORN_ATTACK
 	db 1, GROWL
 	db 1, ROLLOUT ;evolution
+	db 7, ENCORE ;event
 	db 9, DEFENSE_CURL
-	db 12, MAGNITUDE ;added
-	db 15, ABSORB ;added
+	db 12, ABSORB ;added
+	db 15, MAGNITUDE ;added
 	db 17, FLAIL
-	db 21, ENCORE ;event
 	db 28, FURY_ATTACK
 	db 41, RAPID_SPIN
 	db 43, EARTHQUAKE

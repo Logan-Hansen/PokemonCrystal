@@ -207,6 +207,8 @@ ButterfreeEvosAttacks:
 	db 32, LEECH_LIFE ;added
 	db 35, SAFEGUARD
 	db 40, RAZOR_WIND ;added
+	db 42, GIGA_DRAIN ;added
+	db 46, PSYCHIC_M ;added
 	db 0 ; no more level-up moves
 
 WeedleEvosAttacks:
@@ -719,12 +721,14 @@ ParasectEvosAttacks:
 	db 1, SCRATCH
 	db 1, STUN_SPORE
 	db 1, POISONPOWDER
+	db 1, FALSE_SWIPE ;evolution
 	db 7, STUN_SPORE
 	db 13, POISONPOWDER
 	db 19, LEECH_LIFE
 	db 28, SPORE
 	db 37, SLASH
 	db 46, GROWTH
+	db 50, SWORDS_DANCE ;added
 	db 55, GIGA_DRAIN
 	db 0 ; no more level-up moves
 
@@ -757,7 +761,9 @@ VenomothEvosAttacks:
 	db 28, STUN_SPORE
 	db 31, GUST
 	db 36, PSYBEAM
+	db 39, GIGA_DRAIN ;added
 	db 42, SLEEP_POWDER
+	db 47, NASTY_PLOT ;added
 	db 52, PSYCHIC_M
 	db 0 ; no more level-up moves
 
@@ -1307,15 +1313,17 @@ MagnetonEvosAttacks:
 
 FarfetchDEvosAttacks:
 	db 0 ; no more evolutions
+	db 1, LEER	
 	db 1, PECK
 	db 7, SAND_ATTACK
-	db 13, LEER
+	db 15, CUT
 	db 19, FURY_ATTACK
 	db 25, SWORDS_DANCE
+	db 29, FALSE_SWIPE
 	db 31, AGILITY
+	db 33, WING_ATTACK ;added
 	db 37, SLASH
-	db 44, FALSE_SWIPE
-	db 48, WHIRLWIND ;added
+	db 42, WHIRLWIND ;added
 	db 0 ; no more level-up moves
 
 DoduoEvosAttacks:
@@ -1369,8 +1377,10 @@ DewgongEvosAttacks:
 	db 21, REST
 	db 32, TAKE_DOWN
 	db 33, HAIL ;evolution move
+	db 38, ENCORE ;added
 	db 43, ICE_BEAM
-	db 60, SAFEGUARD
+	db 48, SAFEGUARD
+	db 53, BLIZZARD ;added
 	db 0 ; no more level-up moves
 
 GrimerEvosAttacks:
@@ -2550,7 +2560,9 @@ SentretEvosAttacks:
 	db 17, FURY_SWIPES
 	db 22, DIZZY_PUNCH ;added
 	db 25, SLAM
+	db 31, BATON_PASS ;added
 	db 33, REST
+	db 37, EXTREMESPEED ;added
 	db 41, AMNESIA
 	db 0 ; no more level-up moves
 
@@ -2564,7 +2576,9 @@ FurretEvosAttacks:
 	db 18, FURY_SWIPES
 	db 25, DIZZY_PUNCH ;added
 	db 28, SLAM
+	db 33, BATON_PASS ;added
 	db 38, REST
+	db 43, EXTREMESPEED ;added
 	db 48, AMNESIA
 	db 0 ; no more level-up moves
 
@@ -2617,6 +2631,7 @@ LedybaEvosAttacks:
 	db 24, BATON_PASS
 	db 27, WING_ATTACK ;added
 	db 31, AGILITY
+	db 34, ENCORE ;added
 	db 36, SWIFT
 	db 40, DOUBLE_EDGE
 	db 0 ; no more level-up moves
@@ -2634,6 +2649,7 @@ LedianEvosAttacks:
 	db 26, BATON_PASS
 	db 27, WING_ATTACK ;added
 	db 31, AGILITY
+	db 36, ENCORE ;added
 	db 42, SWIFT
 	db 50, DOUBLE_EDGE
 	db 0 ; no more level-up moves
@@ -2668,6 +2684,7 @@ AriadosEvosAttacks:
 	db 21, GROWTH ;added
 	db 33, SPIDER_WEB
 	db 36, FURY_SWIPES
+	db 39, SLUDGE_BOMB ;added
 	db 43, PSYCHIC_M
 	db 53, AGILITY
 	db 0 ; no more level-up moves
@@ -3164,6 +3181,9 @@ MisdreavusEvosAttacks:
 UnownEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, HIDDEN_POWER
+	db 13, ANCIENTPOWER ;added
+	db 26, PSYCHIC_M ;added
+	db 39, FUTURE_SIGHT ;added
 	db 0 ; no more level-up moves
 
 WobbuffetEvosAttacks:

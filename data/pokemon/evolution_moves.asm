@@ -46,7 +46,7 @@ EvolutionMoves::
     db NO_MOVE      ; GLOOM
     db TOXIC        ; VILEPLUME
     db NO_MOVE      ; PARAS
-    db NO_MOVE      ; PARASECT
+    db FALSE_SWIPE  ; PARASECT
     db NO_MOVE      ; VENONAT
 	db NO_MOVE      ; VENOMOTH
     db NO_MOVE      ; DIGLETT

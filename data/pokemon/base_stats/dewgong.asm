@@ -1,8 +1,8 @@
 	db DEWGONG ; 087
 
-	db  90,  70,  80,  70,  70,  95
+	db  90,  70,  80,  85,  70, 110
 	;   hp  atk  def  spd  sat  sdf
-
+	;   90,  70,  80,  70,  70,  95
 	db WATER, ICE ; type
 	db 75 ; catch rate
 	db 176 ; base exp

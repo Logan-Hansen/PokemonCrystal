@@ -1,8 +1,8 @@
 	db PARASECT ; 047
 
-	db  60,  95,  80,  30,  60,  80
+	db  75,  95,  80,  30,  60,  80
 	;   hp  atk  def  spd  sat  sdf
-
+	;   60,  95,  80,  30,  60,  80
 	db BUG, GRASS ; type
 	db 75 ; catch rate
 	db 128 ; base exp

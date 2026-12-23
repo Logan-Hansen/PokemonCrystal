@@ -328,13 +328,15 @@ FearowEvosAttacks:
 	db 1, PECK
 	db 1, GROWL
 	db 1, LEER
-	db 1, FURY_ATTACK
-	db 7, LEER
 	db 13, FURY_ATTACK
+	db 22, WING_ATTACK ;added
 	db 26, PURSUIT
 	db 32, MIRROR_MOVE
+	db 36, FAINT_ATTACK ;added
 	db 40, DRILL_PECK
+	db 44, STEEL_WING ;added
 	db 47, AGILITY
+	db 51, DOUBLE_EDGE ;added
 	db 0 ; no more level-up moves
 
 EkansEvosAttacks:
@@ -625,6 +627,8 @@ WigglytuffEvosAttacks:
 	db 29, REST
 	db 34, BODY_SLAM
 	db 39, DOUBLE_EDGE
+	db 44, DREAM_EATER ;added
+	db 49, PERISH_SONG ;added
 	db 0 ; no more level-up moves
 
 ZubatEvosAttacks:
@@ -782,7 +786,7 @@ DiglettEvosAttacks:
 
 DugtrioEvosAttacks:
 	db 0 ; no more evolutions
-	db 1, TRI_ATTACK
+	db 1, TRI_ATTACK ;evolution
 	db 1, SCRATCH
 	db 1, GROWL
 	db 1, MAGNITUDE
@@ -790,9 +794,11 @@ DugtrioEvosAttacks:
 	db 9, MAGNITUDE
 	db 17, DIG
 	db 25, SAND_ATTACK
+	db 31, ANCIENTPOWER ;added
 	db 37, SLASH
-	db 49, EARTHQUAKE
-	db 61, FISSURE
+	db 43, EARTHQUAKE
+	db 48, ROCK_SLIDE ;added
+	db 55, FISSURE
 	db 0 ; no more level-up moves
 
 MeowthEvosAttacks:
@@ -886,10 +892,12 @@ PrimeapeEvosAttacks:
 	db 21, FURY_SWIPES
 	db 27, FOCUS_ENERGY
 	db 28, RAGE
+	db 32, ROCK_SLIDE ;added
 	db 36, SEISMIC_TOSS
-	db 45, CROSS_CHOP
-	db 54, SCREECH
-	db 63, THRASH
+	db 42, CROSS_CHOP
+	db 46, SCREECH
+	db 50, THRASH
+	db 55, REVERSAL ;added
 	db 0 ; no more level-up moves
 
 GrowlitheEvosAttacks:
@@ -2882,9 +2890,11 @@ BellossomEvosAttacks:
 	db 14, POISONPOWDER
 	db 16, STUN_SPORE
 	db 18, SLEEP_POWDER
+	db 19, MEGA_DRAIN
 	db 24, ACID
-	db 30, MEGA_DRAIN
-	db 35, SYNTHESIS ;replacing MOONLIGHT
+	db 30, LEECH_SEED ;added
+	db 35, SYNTHESIS
+	db 39, GIGA_DRAIN ;added
 	db 44, PETAL_DANCE
 	db 55, SOLARBEAM
 	db 0 ; no more level-up moves

@@ -1,8 +1,8 @@
 	db FEAROW ; 022
 
-	db  65,  90,  65, 100,  61,  61
+	db  65,  90,  65, 115,  61,  61
 	;   hp  atk  def  spd  sat  sdf
-
+	;   65,  90,  65, 100,  61,  61
 	db NORMAL, FLYING ; type
 	db 90 ; catch rate
 	db 162 ; base exp

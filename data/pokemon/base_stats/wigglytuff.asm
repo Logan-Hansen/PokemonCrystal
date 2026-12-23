@@ -1,8 +1,8 @@
 	db WIGGLYTUFF ; 040
 
-	db 140,  70,  45,  45,  75,  50
+	db 140,  85,  50,  45,  85,  50
 	;   hp  atk  def  spd  sat  sdf
-
+	;  140,  70,  45,  45,  75,  50
 	db NORMAL, FAIRY ; type
 	db 50 ; catch rate
 	db 109 ; base exp

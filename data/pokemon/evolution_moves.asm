@@ -50,7 +50,7 @@ EvolutionMoves::
     db NO_MOVE      ; VENONAT
 	db NO_MOVE      ; VENOMOTH
     db NO_MOVE      ; DIGLETT
-	db NO_MOVE      ; DUGTRIO
+	db TRI_ATTACK   ; DUGTRIO
     db NO_MOVE      ; MEOWTH
 	db NO_MOVE      ; PERSIAN
     db NO_MOVE      ; PSYDUCK

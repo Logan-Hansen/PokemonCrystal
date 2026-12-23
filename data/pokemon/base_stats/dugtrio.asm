@@ -1,8 +1,8 @@
 	db DUGTRIO ; 051
 
-	db  35,  80,  50, 120,  50,  70
+	db  35,  95,  50, 120,  50,  70
 	;   hp  atk  def  spd  sat  sdf
-
+	;   35,  80,  50, 120,  50,  70
 	db GROUND, GROUND ; type
 	db 50 ; catch rate
 	db 153 ; base exp

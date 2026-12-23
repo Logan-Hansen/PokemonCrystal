@@ -105,8 +105,8 @@ EvolutionMoves::
 	db EXPLOSION    ; EXEGGUTOR
     db NO_MOVE      ; CUBONE
     db NO_MOVE      ; MAROWAK
-	db NO_MOVE      ; HITMONLEE
-	db NO_MOVE      ; HITMONCHAN
+	db DOUBLE_KICK  ; HITMONLEE
+	db MACH_PUNCH   ; HITMONCHAN
     db NO_MOVE      ; LICKITUNG
     db NO_MOVE      ; KOFFING
     db NO_MOVE      ; WEEZING
@@ -236,7 +236,7 @@ EvolutionMoves::
     db NO_MOVE      ; STANTLER
     db NO_MOVE      ; SMEARGLE
     db NO_MOVE      ; TYROGUE
-	db NO_MOVE      ; HITMONTOP
+	db ROLLING_KICK ; HITMONTOP
     db NO_MOVE      ; SMOOCHUM
     db NO_MOVE      ; ELEKID
     db NO_MOVE      ; MAGBY

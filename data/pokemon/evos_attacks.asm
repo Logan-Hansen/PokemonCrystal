@@ -3642,7 +3642,7 @@ DonphanEvosAttacks:
 	db 15, ABSORB ;added
 	db 17, FLAIL
 	db 21, ENCORE ;event
-	db 25, FURY_ATTACK
+	db 28, FURY_ATTACK
 	db 41, RAPID_SPIN
 	db 43, EARTHQUAKE
 	db 45, ROCK_SLIDE ;added

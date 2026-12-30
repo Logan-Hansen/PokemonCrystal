@@ -377,7 +377,7 @@ SwarmRareText:
 	line "What did the news"
 	para "say?"
 
-	para "How could I forget!"
+	para "I remember now!"
 	para "Rare #MON"
 	line "on ROUTE 39!"
 	done
@@ -609,7 +609,7 @@ GoldenrodCityMoveTutorAskTeachAMoveText:
 GoldenrodCityMoveTutorAsk4000CoinsOkayText:
 	text "It will cost you"
 	;line "4000 coins. Okay?"
-	line "4000 ¥@. Okay?"
+	line "¥4000. Okay?"
 	done
 
 GoldenrodCityMoveTutorAwwButTheyreAmazingText:
@@ -642,7 +642,7 @@ GoldenrodCityMoveTutorIfYouUnderstandYouveMadeItText:
 
 GoldenrodCityMoveTutorFarewellKidText:
 	text "Wahahah!"
-	text "Thanks, kid!"
+	line "Thanks, kid!"
 	;line "Farewell, kid!"
 	done
 
@@ -653,7 +653,7 @@ GoldenrodCityMoveTutorBButText:
 GoldenrodCityMoveTutorYouDontHaveEnoughCoinsText:
 	text "…You don't have"
 	;line "enough coins here…"
-	line "enough money here..."
+	line "enough money…"
 	done
 
 GoldenrodCityMoveTutorMoveText:

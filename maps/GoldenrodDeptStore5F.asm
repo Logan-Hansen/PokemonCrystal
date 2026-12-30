@@ -153,7 +153,7 @@ GoldenrodDeptStore5FElevatorButton:
 	jumpstd ElevatorButtonScript
 
 GoldenrodMikeGiveMachopText: ;added
-	text "I got an MACHOP,"
+	text "I got a MACHOP,"
 	line "but I don't use"
 	cont "it very often."
 	

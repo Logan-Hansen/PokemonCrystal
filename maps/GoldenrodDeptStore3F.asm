@@ -63,8 +63,8 @@ GoldenrodDeptStore3FDirectoryText:
 	text "For Victory"
 	line "Seekers"
 
-	para "3F EVOLUTION"
-	line "   COLLECTION"
+	para "3F BATTLE ITEMS"
+	line "   AND STONES"
 	done
 
 GoldenrodDeptStore3F_MapEvents:

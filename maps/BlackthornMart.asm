@@ -22,7 +22,7 @@ BlackthornMartBlackBeltScript:
 
 BlackthornMartCooltrainerMText:
 	text "Our dragon-user"
-	line "clan sponsers"
+	line "clan sponsors"
 	cont "this store."
 
 	para "That is why they"

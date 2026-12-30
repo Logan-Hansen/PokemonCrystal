@@ -42,7 +42,7 @@ Mewtwo:
 	end
 
 MewtwoText:
-	text "Mew!"
+	text "Gyaoo!"
 	done
 
 

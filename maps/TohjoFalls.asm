@@ -140,7 +140,7 @@ RadioText:
 	
 	para "GIOVANNI!"
 	line "Can you hear?"
-	cont " We did it!"
+	cont "We did it!"
 
 	para "Where is our boss?"
 	done

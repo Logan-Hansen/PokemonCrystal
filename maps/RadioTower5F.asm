@@ -549,7 +549,7 @@ RadioTower5FRocketBossAfterText:
 
 RadioTower5FGiovanniText1:
 	text "???:"
-	line "such conviction."
+	line "Such conviction."
 
 	para "Perhaps in another"
 	line "timeline it could"
@@ -582,8 +582,8 @@ RadioTower5FGiovanniText3:
 	
 
 RadioTower5FGiovanniText4:
-	text "but years later"
-	line "look at us now?"
+	text "But years later…"
+	line "look at us now."
 
 	para "We are a shadow"
 	line "of what we thought"

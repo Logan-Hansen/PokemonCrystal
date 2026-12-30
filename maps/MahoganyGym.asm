@@ -235,9 +235,9 @@ PryceText_CherishYourPokemon:
 	done
 
 BoarderRonaldSeenText:
-	text "I'll frostbite"
-	line "your #MON, so you"
-	cont "can't do a thing!"
+	text "Frostbite cuts"
+	line "your SPCL.ATK"
+	cont "in half!"
 	done
 
 BoarderRonaldBeatenText:

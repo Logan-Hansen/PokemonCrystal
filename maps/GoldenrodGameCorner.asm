@@ -30,11 +30,12 @@ GoldenrodGameCornerMoveTutorCallback:
 	iffalse .finish
 	checkitem COIN_CASE
 	iffalse .move_tutor_inside
-	readvar VAR_WEEKDAY
-	ifequal WEDNESDAY, .move_tutor_outside
-	ifequal SATURDAY, .move_tutor_outside
+	disappear GOLDENRODGAMECORNER_MOVETUTOR
+	endcallback
+
 .move_tutor_inside
 	appear GOLDENRODGAMECORNER_MOVETUTOR
+.finish
 	endcallback
 
 .move_tutor_outside

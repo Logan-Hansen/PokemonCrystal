@@ -206,7 +206,7 @@ FossilScientistNoText:
 FossilScientistPartyFullText:
 	text "I would give it"
 	line "to you, but"
-	para "Your party is"
+	para "your party is"
 	line "already full!"
 	done
 

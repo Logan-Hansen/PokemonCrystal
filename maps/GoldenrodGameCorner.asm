@@ -38,13 +38,6 @@ GoldenrodGameCornerMoveTutorCallback:
 .finish
 	endcallback
 
-.move_tutor_outside
-	checkflag ENGINE_DAILY_MOVE_TUTOR
-	iftrue .finish
-	disappear GOLDENRODGAMECORNER_MOVETUTOR
-.finish
-	endcallback
-
 MoveTutorInsideScript:
 	faceplayer
 	opentext

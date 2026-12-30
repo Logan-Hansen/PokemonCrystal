@@ -751,12 +751,12 @@ WasBurnedText:
 
 DefrostedOpponentText:
 	text "<TARGET>"
-	line "was defrosted!"
+	line "was cured!"
 	prompt
 
 GotAFrostbiteText:
 	text "<TARGET>"
-	line "got a frostbite!"
+	line "got frostbite!"
 	prompt
 
 WontRiseAnymoreText:
@@ -994,7 +994,7 @@ StartedNightmareText:
 
 WasDefrostedText:
 	text "<USER>"
-	line "was defrosted!"
+	line "was cured!"
 	prompt
 
 PutACurseText:

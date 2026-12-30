@@ -3,8 +3,14 @@ ArniePhoneCalleeScript:
 	checkflag ENGINE_ARNIE_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	farscall PhoneScript_AnswerPhone_Male
+	checkflag ENGINE_ARNIE_TUESDAY_MORNING
+	iftrue .NormalCall
+	readvar VAR_WEEKDAY
+	ifnotequal TUESDAY, .NormalCall
 	checktime MORN
 	iftrue ArnieTuesdayMorning
+
+.NormalCall:
 	farsjump ArnieHangUpScript
 
 .WantsBattle:
@@ -14,8 +20,14 @@ ArniePhoneCalleeScript:
 ArniePhoneCallerScript:
 	gettrainername STRING_BUFFER_3, BUG_CATCHER, ARNIE1
 	farscall PhoneScript_GreetPhone_Male
+	checkflag ENGINE_ARNIE_READY_FOR_REMATCH
+	iftrue .Generic
+	checkflag ENGINE_ARNIE_TUESDAY_MORNING
+	iftrue .Generic
 	farscall PhoneScript_Random2
 	ifequal 0, ArnieWantsBattle
+
+.Generic:
 	farsjump Phone_GenericCall_Male
 
 ArnieTuesdayMorning:

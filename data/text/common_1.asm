@@ -627,12 +627,12 @@ _OPT_AddictivelyText::
 
 _OPT_LooksInWaterText::
 	text_start
-	line "looks in water is"
+	line "surprisingly"
 	done
 
 _OPT_EvolutionMustBeText::
 	text_start
-	line "evolution must be"
+	line "actually quite"
 	done
 
 _OPT_ProvocativelyText::

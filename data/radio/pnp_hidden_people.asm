@@ -23,4 +23,6 @@ PnP_HiddenPeople_BeatKanto:
 	db CAL
 	db RIVAL2
 	db RED
+	db MYSTICALMAN
+	db ROCKETBOSS
 	db -1

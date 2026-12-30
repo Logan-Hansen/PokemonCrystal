@@ -323,6 +323,8 @@ SwarmGrampsScript:
 .qwilfish
 	setflag ENGINE_SWARM
 	swarm ROUTE_32
+	setval FISHSWARM_QWILFISH
+	special ActivateFishingSwarm
 	writetext SwarmQwilfishText
 	waitbutton
 	closetext

@@ -123,6 +123,13 @@ endr
 rept 4
 	ld [hli], a
 endr
+	; End yesterday's swarm
+	xor a
+	ld [wSwarmMapGroup], a
+	ld [wSwarmMapNumber], a
+	ld [wFishingSwarmFlag], a
+	farcall LoadWildMonData
+	; Ending the swarm
 	ld hl, wKenjiBreakTimer
 	ld a, [hl]
 	and a

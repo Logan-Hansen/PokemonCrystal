@@ -367,11 +367,12 @@ GoldenrodGymGuideText:
 	cont "against them!"
 
 	para "But watch out for"
-	line "fairy-type #MON!"
+	line "fairy types!"
 
 	para "They resist"
 	line "fighting-type"
 	cont "moves."
+	done
 
 GoldenrodGymGuideWinText:
 	text "You won? Great! I"

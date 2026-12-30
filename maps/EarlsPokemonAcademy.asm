@@ -334,7 +334,7 @@ AcademyFrostbiteText:
 	para "Its SPCL.ATK will"
 	line "also be halved."
 
-	para "Thaw it out with"
+	para "Treat it with"
 	line "an ICE HEAL."
 	done
 

@@ -362,10 +362,16 @@ GoldenrodGymGuideText:
 	line "to normal-type"
 	cont "#MON trainers."
 
-	para "I recommend you"
-	line "use fighting-type"
-	cont "#MON."
-	done
+	para "Fighting-type"
+	line "moves work great"
+	cont "against them!"
+
+	para "But watch out for"
+	line "fairy-type #MON!"
+
+	para "They resist"
+	line "fighting-type"
+	cont "moves."
 
 GoldenrodGymGuideWinText:
 	text "You won? Great! I"

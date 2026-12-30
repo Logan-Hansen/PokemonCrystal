@@ -235,9 +235,9 @@ CeladonCityTrainerTipsText:
 	para "GUARD SPEC."
 	line "protects #MON"
 
-	para "against SPECIAL"
-	line "attacks such as"
-	cont "fire and water."
+	para "from having their"
+	line "stats lowered by"
+	cont "the opponent."
 
 	para "Get your items at"
 	line "CELADON DEPT."

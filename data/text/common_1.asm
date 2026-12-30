@@ -93,7 +93,7 @@ _BurnWasHealedText::
 _WasDefrostedText::
 	text_ram wStringBuffer1
 	text_start
-	line "was defrosted."
+	line "was cured."
 	done
 
 _WokeUpText::

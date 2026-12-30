@@ -170,7 +170,7 @@ Route13TrainerTipsText:
 	text "TRAINER TIPS"
 
 	para "Look! Right there,"
-	line "at the left side"
+	line "at the right side"
 	cont "of the post."
 	done
 

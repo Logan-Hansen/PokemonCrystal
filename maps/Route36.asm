@@ -646,13 +646,10 @@ Route36TrainerTips2Text:
 
 	para "Use DIG to return"
 	line "to the entrance of"
-	cont "any place."
+	cont "a cave or forest."
 
-	para "It is convenient"
-	line "for exploring"
-
-	para "caves and other"
-	line "landmarks."
+	para "It's handy when"
+	line "you get lost!"
 	done
 
 Route36_MapEvents:

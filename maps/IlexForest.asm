@@ -429,7 +429,19 @@ IlexForestSignpost:
 IlexForestShrineScript:
 	checkevent EVENT_FOREST_IS_RESTLESS
 	iftrue .ForestIsRestless
-	sjump .DontDoCelebiEvent
+	checkevent EVENT_CELEBI_REMATCH_AVAILABLE
+	iffalse .DontDoCelebiEvent
+	opentext
+	writetext Text_CelebiRematch
+	yesorno
+	iftrue .CelebiRematch
+	closetext
+	end
+
+.CelebiRematch:
+	clearevent EVENT_CELEBI_REMATCH_AVAILABLE
+	closetext
+	sjump .SummonCelebi
 
 .ForestIsRestless:
 	checkitem GS_BALL
@@ -454,6 +466,8 @@ IlexForestShrineScript:
 	writetext Text_InsertGSBall
 	waitbutton
 	closetext
+
+.SummonCelebi:
 	pause 20
 	showemote EMOTE_SHOCK, PLAYER, 20
 	special FadeOutMusic
@@ -861,6 +875,15 @@ Text_IlexForestShrine:
 	para "It's in honor of"
 	line "the forest's"
 	cont "protector…"
+	done
+
+Text_CelebiRematch:
+	text "The GS BALL is"
+	line "shaking inside"
+	cont "the SHRINE!"
+
+	para "Would you like to"
+	line "investigate?"
 	done
 
 Text_ShrineCelebiEvent:

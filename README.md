@@ -166,7 +166,7 @@ These are ideas and unfinished changes. The links here are references for future
 - [ ] Add a [Kanto tutor](https://github.com/pret/pokecrystal/wiki/Move-Tutor-and-Tutor-Moves) for Generation I transfer moves.
 - [ ] Improve [trainer rematches](https://github.com/pret/pokecrystal/wiki/Improve-the-trainer-rematch-system), add Gym Leader rematches after Red.
 - [ ] Let players retry uncaught roaming and stationary Pokémon.
-    - currently setup for Articuno, Zapdos, Moltres, Lugia, Ho-Oh, Suicune, Mewtwo, and Mew
+    - currently setup for Articuno, Zapdos, Moltres, Lugia, Ho-Oh, Suicune, Celebi, Mewtwo, and Mew
 - [X] Recalculate stat experience at Pokémon Centers.
 
 ### Johto and Kanto

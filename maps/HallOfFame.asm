@@ -82,11 +82,23 @@ HallOfFameEnterScript:
 
 .CheckSuicune:
 	checkevent EVENT_FOUGHT_SUICUNE
-	iffalse .DoneRespawns
+	iffalse .CheckCelebi
 	setval SUICUNE
 	callasm CheckLegendaryCaught
-	iftrue .DoneRespawns
+	iftrue .CheckCelebi
 	clearevent EVENT_TIN_TOWER_1F_SUICUNE
+
+.CheckCelebi:
+	checkevent EVENT_GOT_GS_BALL_FROM_GOLDENROD_POKEMON_CENTER
+	iffalse .DoneRespawns
+	checkevent EVENT_CAN_GIVE_GS_BALL_TO_KURT
+	iftrue .DoneRespawns
+	checkevent EVENT_FOREST_IS_RESTLESS
+	iftrue .DoneRespawns
+	setval CELEBI
+	callasm CheckLegendaryCaught
+	iftrue .DoneRespawns
+	setevent EVENT_CELEBI_REMATCH_AVAILABLE
 
 .DoneRespawns:
 	special HealParty

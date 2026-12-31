@@ -510,7 +510,8 @@
 	const EVENT_GOT_ODD_EGG
 	const EVENT_GOT_A_XATU_FROM_EMY ; was unused skip, now mine
 	const EVENT_GOT_GS_BALL_FROM_GOLDENROD_POKEMON_CENTER
-; Unused: next 167 events
+	const EVENT_CELEBI_REMATCH_AVAILABLE
+; Unused: next 166 events
 	
 
 

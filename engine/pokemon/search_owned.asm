@@ -56,15 +56,28 @@ CheckOwnMonAnywhere:
 	and a
 	ret z
 
+	; Check the Day Care Man's Pokémon if occupied.
+	ld a, [wDayCareMan]
+	bit DAYCAREMAN_HAS_MON_F, a
+	jr z, .check_daycare_lady
+
 	ld hl, wBreedMon1Species
 	ld bc, wBreedMon1OT
 	call CheckOwnMon
 	ret c ; found!
 
+.check_daycare_lady
+	; Check the Day Care Lady's Pokémon if occupied.
+	ld a, [wDayCareLady]
+	bit DAYCARELADY_HAS_MON_F, a
+	jr z, .check_party
+
 	ld hl, wBreedMon2Species
 	ld bc, wBreedMon2OT
 	call CheckOwnMon
 	ret c ; found!
+
+.check_party
 
 	ld a, [wPartyCount]   ;should correctly load the correct party size instead of the species ID of the legendary
 	ld d, a

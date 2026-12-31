@@ -149,7 +149,7 @@ ItemEffects:
 	dw BasementKeyEffect   ; BASEMENT_KEY
 	dw NoEffect            ; PASS
 	dw NoEffect            ; ITEM_87
-	dw NoEffect            ; ITEM_88
+	dw DvMaxerEffect       ; SHINY_COAT
 	dw NoEffect            ; ITEM_89
 	dw NoEffect            ; CHARCOAL
 	dw RestoreHPEffect     ; BERRY_JUICE
@@ -1137,23 +1137,76 @@ DvMaxerEffect:
 	call UseItem_SelectMon
 	jp c, RareCandy_StatBooster_ExitMenu
 
-	call RareCandy_StatBooster_GetParameters
-
-	; Set DVs to 15/15/15/15
+	; Check whether the selected Pokémon is shiny.
 	ld a, MON_DVS
 	call GetPartyParamLocation
-	ld [hl], $FF      ; Atk/Def
-	inc hl
-	ld [hl], $FF      ; Spe/Spc
+	ld b, h
+	ld c, l
+	farcall CheckShininess
+	ld a, [wCurItem]
+	jr c, .shiny
 
-	; Optional: Update stats after DV change
-	; If you're recalculating stats from IVs, include:
-	call UpdateStatsAfterItem
+	; Non-shiny Pokémon.
+	cp SHINY_COAT
+	jr nz, .apply
+	ld hl, .CoatPrompt
+	jr .confirm
 
-	ld hl, AllDVsMaxedText
+.shiny
+	; Don't waste a Shiny Coat on a shiny Pokémon.
+	cp SHINY_COAT
+	jp z, NoEffectMessage
+
+	; Warn before removing shininess.
+	ld hl, .MaxerPrompt
+
+.confirm
 	call PrintText
+	call YesNoBox
+	jp c, RareCandy_StatBooster_ExitMenu
 
+.apply
+	call RareCandy_StatBooster_GetParameters
+	ld a, MON_DVS
+	call GetPartyParamLocation
+	ld a, [wCurItem]
+	cp SHINY_COAT
+	jr z, .coat
+
+	; DV Maxer: 15/15/15/15
+	ld [hl], $ff
+	inc hl
+	ld [hl], $ff
+	call UpdateStatsAfterItem
+	ld hl, AllDVsMaxedText
+	jr .done
+
+.coat
+	; Shiny Coat: 15/10/10/10
+	ld [hl], $fa
+	inc hl
+	ld [hl], $aa
+	call UpdateStatsAfterItem
+	ld hl, .CoatText
+
+.done
+	call PrintText
 	jp UseDisposableItem
+
+.CoatPrompt:
+	text "Change DVs to make"
+	line "this #MON shiny?"
+	done
+
+.MaxerPrompt:
+	text "This will remove"
+	line "shininess. OK?"
+	done
+
+.CoatText:
+	text "Your #MON is"
+	line "now shiny!"
+	prompt
 
 AllDVsMaxedText:
 	text_far _AllDVsMaxedText

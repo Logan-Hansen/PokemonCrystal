@@ -74,6 +74,7 @@ I expanded [Poké Mart inventories](https://github.com/pret/pokecrystal/wiki/Add
 | Blackthorn City | Dragon Scale |
 | Celadon Department Store, 4F | Fire, Water, Thunder, Leaf, Moon and Sun Stones, Up-Grade, Metal Coat, King’s Rock, Everstone |
 | Saffron City | DV Maxer, which raises all four DVs to 15 |
+| Celadon Game Corner | Shiny Coat, which changes DVs to make a Pokemon shiny |
 
 ### Moves and training
 

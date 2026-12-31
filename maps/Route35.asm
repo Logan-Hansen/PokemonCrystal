@@ -135,10 +135,13 @@ TrainerBugCatcherArnie:
 	opentext
 	checkflag ENGINE_ARNIE_READY_FOR_REMATCH
 	iftrue .WantsBattle
+	checkcellnum PHONE_BUG_CATCHER_ARNIE
+	iffalse .AskForContact
 	checkflag ENGINE_YANMA_SWARM
 	iftrue .YanmaSwarming
-	checkcellnum PHONE_BUG_CATCHER_ARNIE
-	iftrue Route35NumberAcceptedM
+	sjump Route35NumberAcceptedM
+
+.AskForContact:
 	checkevent EVENT_ARNIE_ASKED_FOR_PHONE_NUMBER
 	iftrue .AskedAlready
 	writetext BugCatcherArnieAfterBattleText

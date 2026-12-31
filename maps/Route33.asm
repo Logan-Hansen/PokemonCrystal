@@ -20,10 +20,13 @@ TrainerHikerAnthony:
 	opentext
 	checkflag ENGINE_ANTHONY_READY_FOR_REMATCH
 	iftrue .Rematch
+	checkcellnum PHONE_HIKER_ANTHONY
+	iffalse .AskForContact
 	checkflag ENGINE_DUNSPARCE_SWARM
 	iftrue .Swarm
-	checkcellnum PHONE_HIKER_ANTHONY
-	iftrue .NumberAccepted
+	sjump .NumberAccepted
+
+.AskForContact:
 	checkevent EVENT_ANTHONY_ASKED_FOR_PHONE_NUMBER
 	iftrue .AskAgain
 	writetext HikerAnthony2AfterText

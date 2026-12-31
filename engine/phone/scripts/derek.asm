@@ -35,8 +35,12 @@ DerekPhoneCallerScript:
 	ifequal SATURDAY, .ContestToday
 
 .NoContest:
+	checkflag ENGINE_DEREK_HAS_NUGGET
+	iftrue .Generic
 	farscall PhoneScript_Random4
 	ifequal 0, .Nugget
+
+.Generic:
 	farsjump Phone_GenericCall_Male
 
 .ContestToday:

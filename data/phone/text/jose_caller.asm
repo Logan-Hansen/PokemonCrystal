@@ -1,8 +1,6 @@
 JoseMonsStickHasADeliciousAromaText:
 	text "Hey listen, my"
-	line "@"
-	text_ram wStringBuffer4
-	text "'s stick"
+	line "FARFETCH'D's stick"
 
 	para "has this really"
 	line "delicious aroma."

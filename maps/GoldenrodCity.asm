@@ -307,6 +307,7 @@ SwarmGrampsScript:
 .dunsparce
 	setflag ENGINE_SWARM
 	swarm DARK_CAVE_VIOLET_ENTRANCE
+	setflag ENGINE_DUNSPARCE_SWARM
 	writetext SwarmDunsparceText
 	waitbutton
 	closetext
@@ -315,6 +316,7 @@ SwarmGrampsScript:
 .yanma
 	setflag ENGINE_SWARM
 	swarm ROUTE_35
+	setflag ENGINE_YANMA_SWARM
 	writetext SwarmYanmaText
 	waitbutton
 	closetext

@@ -6083,13 +6083,13 @@ LoadEnemyMon:
 	call GetRoamMonDVs
 	inc hl
 	;call BattleRandom
+	ld a, $FF ; perfect Speed and Special DVs
 	ld [hld], a
-	;ld c, a
-	ld c, $FF ; give them perfect ATK and DEF DVs
+	ld c, a
 	;call BattleRandom
+	ld a, $FF ; perfect Attack and Defense DVs
 	ld [hl], a
-	;ld b, a
-	ld b, $FF ; give them perfect SPD and DEF DVs
+	ld b, a
 ; We're done with DVs
 	jr .UpdateDVs
 

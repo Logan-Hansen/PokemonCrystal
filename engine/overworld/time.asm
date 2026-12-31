@@ -137,6 +137,9 @@ endr
 	dec [hl]
 	jr nz, .DontRestartKenjiBreakCountdown
 .RestartKenjiBreakCountdown:
+	ld de, EVENT_KENJI_ON_BREAK
+	ld b, RESET_FLAG
+	call EventFlagAction
 	call SampleKenjiBreakCountdown
 .DontRestartKenjiBreakCountdown:
 	jr RestartDailyResetTimer

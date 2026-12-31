@@ -173,6 +173,7 @@ KenjiAnswerPhoneScript:
 	sjump PhoneScript_HangUpText_Male
 
 .Morning:
+	setevent EVENT_KENJI_ON_BREAK
 	farwritetext KenjiHangUpMorningText
 	promptbutton
 	sjump PhoneScript_HangUpText_Male

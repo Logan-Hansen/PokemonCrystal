@@ -178,7 +178,7 @@ These are ideas and unfinished changes. The links here are references for future
 - [ ] Restore the Safari Zone and Cinnabar Gym. Add a Mr. Fuji sidequest and new Celadon Game Corner prizes, including a Master Ball.
 - [X] Allow cross-region Fly after reaching Mt. Silver.
 - [X] Let the Name Rater rename traded Pokémon.
-- [ ] Distinguish TM and HM item balls by color.
+- [X] Distinguish TM and HM item balls by color - blue overworld sprite color.
 
 <details>
 <summary>Other ideas and technical references</summary>

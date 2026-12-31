@@ -25,6 +25,8 @@ The starter Poké Balls are color-coded. A [password system](https://github.com/
 
 - `KANTO` - switch starters to Bulbasaur, Charmander and Squirtle
 
+Traded pokemon can be renamed now, no more forced nicknames!
+
 ### Where to look
 
 These are selected encounters. Time of day can affect what appears. See the full [Johto](data/wild/johto_grass.asm) and [Kanto](data/wild/kanto_grass.asm) tables for levels and encounter rates.

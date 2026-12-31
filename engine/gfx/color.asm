@@ -1285,6 +1285,37 @@ LoadMapPals:
 	ld a, BANK(wOBPals1)
 	call FarCopyWRAM
 
+; Give the Dance Theater three extra kimono colors.
+	ld a, [wMapGroup]
+	cp GROUP_DANCE_THEATER
+	jr nz, .check_outdoors
+	ld a, [wMapNumber]
+	cp MAP_DANCE_THEATER
+	jr nz, .check_outdoors
+
+	; Replace the green palette
+	ld hl, .SayoPalette
+	ld de, wOBPals1 palette PAL_OW_GREEN
+	ld bc, 1 palettes
+	ld a, BANK(wOBPals1)
+	call FarCopyWRAM
+
+	; Replace the tree and rock palettes
+	ld hl, .ZukiPalette
+	ld de, wOBPals1 palette PAL_OW_TREE
+	ld bc, 2 palettes
+	ld a, BANK(wOBPals1)
+	jp FarCopyWRAM
+
+.SayoPalette
+	RGB 27,31,27, 31,19,10, 22,13,28, 00,00,00 ; Espeon
+.ZukiPalette
+	RGB 27,31,27, 31,19,10, 08,08,12, 00,00,00 ; Umbreon
+.MikiPalette
+	RGB 27,31,27, 31,19,10, 29,22,03, 00,00,00 ; Jolteon
+
+.check_outdoors
+
 	ld a, [wEnvironment]
 	cp TOWN
 	jr z, .outside

@@ -104,7 +104,7 @@ JohtoWaterWildMons:
 	def_water_wildmons WHIRL_ISLAND_B2F
 	db 4 percent ; encounter rate
 	;  %, species,		min, max
-	db  0, TENTACOOL,  	  18, 19
+	db  0, TENTACRUEL, 	  18, 19
 	db 20, TENTACRUEL, 	  21, 22
 	db 80, HORSEA,	 	  20, 22
 	db  0, TENTACRUEL, 	  5,   5

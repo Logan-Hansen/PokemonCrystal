@@ -77,7 +77,7 @@ KantoGrassWildMons:
 	db 20, MACHAMP,	 	 52,  55
 	db 25, PRIMEAPE, 	 52,  55
 	db 10, STEELIX, 	 52,  55
-	db  0, GENGAR, 		 52,  55
+	db  0, PRIMEAPE, 	 52,  55
 	db 10, ONIX,	 	 52,  55
 
 	; day
@@ -87,7 +87,7 @@ KantoGrassWildMons:
 	db 20, MACHAMP,	 	 52,  55
 	db 15, PRIMEAPE, 	 52,  55
 	db 10, STEELIX, 	 52,  55
-	db  0, GENGAR, 		 52,  55
+	db  0, MAROWAK, 	 52,  55
 	db 20, ONIX,	 	 52,  55
 
 	; nite
@@ -95,7 +95,7 @@ KantoGrassWildMons:
 	db 45, GOLEM, 	 	 52,  55
 	db 10, MAROWAK, 	 52,  55
 	db 10, MACHAMP,	 	 52,  55
-	db  0, PRIMEAPE, 	 52,  55
+	db  0, GOLEM, 	 	 52,  55
 	db 10, STEELIX, 	 52,  55
 	db 15, GENGAR, 		 52,  55
 	db 10, ONIX,	 	 52,  55	
@@ -110,7 +110,7 @@ KantoGrassWildMons:
 	db 20, MACHAMP,	 	 52,  55
 	db 25, KANGASKHAN, 	 52,  55
 	db 10, STEELIX, 	 52,  55
-	db  0, GENGAR, 		 52,  55
+	db  0, KANGASKHAN, 	 52,  55
 	db 10, ONIX,	 	 52,  55
 
 	; day
@@ -120,7 +120,7 @@ KantoGrassWildMons:
 	db 20, MACHAMP,	 	 52,  55
 	db 15, KANGASKHAN, 	 52,  55
 	db 10, STEELIX, 	 52,  55
-	db  0, GENGAR, 		 52,  55
+	db  0, KANGASKHAN, 	 52,  55
 	db 20, ONIX,	 	 52,  55
 
 	; nite
@@ -128,7 +128,7 @@ KantoGrassWildMons:
 	db 45, GOLEM, 	 	 52,  55
 	db 10, MAROWAK, 	 52,  55
 	db 10, MACHAMP,	 	 52,  55
-	db  0, KANGASKHAN, 	 52,  55
+	db  0, GENGAR, 		 52,  55
 	db 10, STEELIX, 	 52,  55
 	db 15, GENGAR, 		 52,  55
 	db 10, ONIX,	 	 52,  55	
@@ -208,9 +208,9 @@ KantoGrassWildMons:
 	db 15, FURRET,	 	 48,  58
 	db 25, TAUROS,	 	 48,  58
 	db 20, RATICATE, 	 48,  58
-	db  0, NOCTOWL, 	 48,  58
+	db  0, TAUROS,	 	 48,  58
 	db 20, JUMPLUFF, 	 48,  58
-	db  0, MURKROW, 	 48,  58
+	db  0, TAUROS,	 	 48,  58
 
 	; day
 	;  %, species,		min, max
@@ -218,18 +218,18 @@ KantoGrassWildMons:
 	db 15, FURRET,	 	 48,  58
 	db 25, TAUROS,	 	 48,  58
 	db 20, RATICATE, 	 48,  58
-	db  0, NOCTOWL, 	 48,  58
+	db  0, TAUROS,	 	 48,  58
 	db 20, JUMPLUFF, 	 48,  58
-	db  0, MURKROW, 	 48,  58
+	db  0, TAUROS,	 	 48,  58
 
 	; nite
 	;  %, species,		min, max
-	db  0, PIDGEOT,	 	 48,  58
+	db  0, PERSIAN,	 	 48,  58
 	db 15, ARIADOS,	 	 48,  58
 	db 25, PERSIAN,	 	 48,  58
 	db 20, RATICATE, 	 48,  58
 	db 20, NOCTOWL, 	 48,  58
-	db  0, JUMPLUFF, 	 48,  58
+	db  0, PERSIAN,	 	 48,  58
 	db 20, MURKROW, 	 48,  58	
 	end_grass_wildmons
 
@@ -263,7 +263,7 @@ KantoGrassWildMons:
 	db 20, MURKROW, 	 45,  49
 	db 20, ARIADOS, 	 45,  49
 	db 10, PIKACHU, 	 45,  49
-	db  0, FEAROW,	 	 45,  49	
+	db  0, NIDORINO,   	 45,  49	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_3
@@ -296,7 +296,7 @@ KantoGrassWildMons:
 	db 20, MURKROW, 	 45,  49
 	db 20, ARIADOS, 	 45,  49
 	db 10, JIGGLYPUFF, 	 45,  49
-	db  0, FEAROW,	 	 45,  49	
+	db  0, NIDORINO,   	 45,  49	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_4
@@ -329,7 +329,7 @@ KantoGrassWildMons:
 	db 20, NOCTOWL, 	 45,  49
 	db 20, ARIADOS, 	 45,  49
 	db 10, JIGGLYPUFF, 	 45,  49
-	db  0, FEAROW,	 	 45,  49	
+	db  0, NIDORINO,   	 45,  49	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_5
@@ -373,8 +373,8 @@ KantoGrassWildMons:
 	db 10, ALAKAZAM, 	 45,  48
 	db 30, RATICATE, 	 45,  48
 	db 20, WEEPINBELL,   45,  48
-	db  0, PERSIAN, 	 45,  48
-	db  0, GLOOM, 		 45,  48
+	db  0, PIDGEOT,	  	 45,  48
+	db  0, PIDGEOT,	  	 45,  48
 	db 10, GOLDUCK, 	 45,  48
 
 	; day
@@ -383,8 +383,8 @@ KantoGrassWildMons:
 	db 10, ALAKAZAM, 	 45,  48
 	db 30, RATICATE, 	 45,  48
 	db 20, WEEPINBELL,   45,  48
-	db  0, PERSIAN, 	 45,  48
-	db  0, GLOOM, 		 45,  48
+	db  0, PIDGEOT,	  	 45,  48
+	db  0, PIDGEOT,	  	 45,  48
 	db 10, GOLDUCK, 	 45,  48
 
 	; nite
@@ -392,7 +392,7 @@ KantoGrassWildMons:
 	db 30, NOCTOWL,	  	 45,  48
 	db 10, HYPNO,	 	 45,  48
 	db 10, RATICATE, 	 45,  48
-	db  0, WEEPINBELL,   45,  48
+	db  0, NOCTOWL,	  	 45,  48
 	db 20, PERSIAN, 	 45,  48
 	db 20, GLOOM, 		 45,  48
 	db 10, GOLDUCK, 	 45,  48	
@@ -670,7 +670,7 @@ KantoGrassWildMons:
 	db 40, MUK, 	  	 50,  56
 	db 15, MAGCARGO,   	 50,  56
 	db  0, MAGCARGO,  	 50,  56
-	db  0, MURKROW, 	 50,  56
+	db  0, MAGCARGO,   	 50,  56
 	db 20, DODRIO,	 	 50,  56
 	db  0, DODRIO,	 	 50,  56
 
@@ -680,7 +680,7 @@ KantoGrassWildMons:
 	db 40, MUK, 	  	 50,  56
 	db 15, MAGCARGO,   	 50,  56
 	db  0, MAGCARGO,  	 50,  56
-	db  0, MURKROW, 	 50,  56
+	db  0, MAGCARGO,   	 50,  56
 	db 20, DODRIO,	 	 50,  56
 	db  0, DODRIO,	 	 50,  56
 
@@ -691,8 +691,8 @@ KantoGrassWildMons:
 	db 15, MAGCARGO,   	 50,  56
 	db 10, MISDREAVUS, 	 50,  56
 	db 25, MURKROW, 	 50,  56
-	db  0, DODRIO,	 	 50,  56
-	db  0, DODRIO,	 	 50,  56
+	db  0, MUK, 	  	 50,  56
+	db  0, MUK, 	  	 50,  56
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_17
@@ -703,7 +703,7 @@ KantoGrassWildMons:
 	db 40, MUK, 	  	 50,  56
 	db 15, MAGCARGO,   	 50,  56
 	db  0, MAGCARGO,  	 50,  56
-	db  0, MURKROW, 	 50,  56
+	db  0, MUK, 	  	 50,  56
 	db 20, DODRIO,	 	 50,  56
 	db  0, DODRIO,	 	 50,  56
 
@@ -713,7 +713,7 @@ KantoGrassWildMons:
 	db 40, MUK, 	  	 50,  56
 	db 15, MAGCARGO,   	 50,  56
 	db  0, MAGCARGO,  	 50,  56
-	db  0, MURKROW, 	 50,  56
+	db  0, MUK, 	  	 50,  56
 	db 20, DODRIO,	 	 50,  56
 	db  0, DODRIO,	 	 50,  56
 
@@ -724,8 +724,8 @@ KantoGrassWildMons:
 	db 15, MAGCARGO,   	 50,  56
 	db 10, MISDREAVUS, 	 50,  56
 	db 25, MURKROW, 	 50,  56
-	db  0, DODRIO,	 	 50,  56
-	db  0, DODRIO,	 	 50,  56	
+	db  0, MUK, 	  	 50,  56
+	db  0, MUK, 	  	 50,  56	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_18
@@ -736,7 +736,7 @@ KantoGrassWildMons:
 	db 40, MUK, 	  	 50,  56
 	db 15, MAGCARGO,   	 50,  56
 	db  0, MAGCARGO,  	 50,  56
-	db  0, MURKROW, 	 50,  56
+	db  0, MUK, 	  	 50,  56
 	db 20, DODRIO,	 	 50,  56
 	db  0, DODRIO,	 	 50,  56
 
@@ -746,7 +746,7 @@ KantoGrassWildMons:
 	db 40, MUK, 	  	 50,  56
 	db 15, MAGCARGO,   	 50,  56
 	db  0, MAGCARGO,  	 50,  56
-	db  0, MURKROW, 	 50,  56
+	db  0, MUK, 	  	 50,  56
 	db 20, DODRIO,	 	 50,  56
 	db  0, DODRIO,	 	 50,  56
 
@@ -757,8 +757,8 @@ KantoGrassWildMons:
 	db 15, MAGCARGO,   	 50,  56
 	db  0, MAGCARGO,  	 50,  56
 	db 25, MURKROW, 	 50,  56
-	db  0, DODRIO,	 	 50,  56
-	db  0, DODRIO,	 	 50,  56	
+	db  0, MUK, 	  	 50,  56
+	db  0, MUK, 	  	 50,  56	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_21
@@ -969,7 +969,7 @@ KantoGrassWildMons:
 	db 15, DONPHAN,	  	 58,  60
 	db 25, DODRIO, 	  	 58,  60
 	db 10, TANGELA, 	 58,  60
-	db  0, QUAGSIRE, 	 58,  60
+	db  0, DODRIO, 	  	 58,  60
 
 	; day
 	;  %, species,		min, max
@@ -979,12 +979,12 @@ KantoGrassWildMons:
 	db 15, DONPHAN,	  	 58,  60
 	db 25, DODRIO, 	  	 58,  60
 	db 10, TANGELA, 	 58,  60
-	db  0, QUAGSIRE, 	 58,  60
+	db  0, DODRIO, 	  	 58,  60
 
 	; nite
 	;  %, species,		min, max
 	db 15, ARBOK, 	  	 58,  60
-	db  0, RAPIDASH,  	 58,  60
+	db  0, GOLBAT, 	  	 58,  60
 	db 15, POLIWRATH, 	 58,  60
 	db 15, SNEASEL,	  	 58,  60
 	db 25, GOLBAT, 	  	 58,  60

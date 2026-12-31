@@ -1195,7 +1195,7 @@ DvMaxerEffect:
 
 .CoatPrompt:
 	text "Change DVs to make"
-	line "this #MON shiny?"
+	line "it shiny?"
 	done
 
 .MaxerPrompt:

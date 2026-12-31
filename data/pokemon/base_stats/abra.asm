@@ -6,7 +6,7 @@
 	db PSYCHIC_TYPE, PSYCHIC_TYPE ; type
 	db 255 ; catch rate 200
 	db 73 ; base exp
-	db NO_ITEM, NO_ITEM ; items
+	db TWISTEDSPOON, NO_ITEM ; items
 	db GENDER_F25 ; gender ratio
 	db 100 ; unknown 1
 	db 10 ; step cycles to hatch 20

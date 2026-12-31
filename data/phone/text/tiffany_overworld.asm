@@ -26,6 +26,13 @@ TiffanyAskNumber2Text:
 TiffanyNumberAcceptedText:
 	text "Isn't my CLEFAIRY"
 	line "super-adorable?"
+
+	para "Call me Tuesday"
+	line "afternoons for a"
+	cont "rematch!"
+
+	para "It's even cuter"
+	line "when it wins!"
 	done
 
 TiffanyNumberDeclinedText:

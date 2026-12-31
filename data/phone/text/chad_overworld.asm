@@ -37,6 +37,16 @@ ChadNumberAcceptedText:
 	text "You must listen to"
 	line "PROF.OAK'S #MON"
 	cont "TALK, right?"
+
+	para "Call me Friday"
+	line "mornings for a"
+	cont "rematch!"
+
+	para "Maybe someday"
+	line "PROF.OAK will"
+
+	para "talk about us on"
+	line "his show!"
 	done
 
 ChadNumberDeclinedText:

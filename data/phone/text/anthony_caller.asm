@@ -100,13 +100,13 @@ AnthonySwarmText:
 	done
 
 AnthonyWasntPayingAttentionText:
-	text "Rare #MON?"
+	text "A battle?"
 
-	para "Hey, sorry! I was"
-	line "too focused on my"
+	para "I'm halfway up a"
+	line "mountain here!"
 
-	para "hike, so I wasn't"
-	line "paying attention."
+	para "Call me back on"
+	line "Friday night!"
 	done
 
 AnthonyReminderText:

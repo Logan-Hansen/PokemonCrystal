@@ -30,6 +30,14 @@ GinaAskNumber2Text:
 GinaNumberAcceptedText:
 	text "I'll call as soon"
 	line "as I get anything!"
+
+	para "Call me on Sunday"
+	line "afternoons for a"
+	cont "rematch!"
+
+	para "But if we battle,"
+	line "who am I supposed"
+	cont "to cheer for?"
 	done
 
 GinaNumberDeclinedText:

@@ -21,6 +21,13 @@ ParryNumberAcceptedText:
 	text "I'll call you"
 	line "whenever I feel"
 	cont "like battling!"
+
+	para "Call me Friday"
+	line "afternoons for a"
+	cont "rematch!"
+
+	para "No holding back,"
+	line "kid!"
 	done
 
 ParryNumberDeclinedText:

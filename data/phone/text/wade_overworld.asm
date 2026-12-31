@@ -34,6 +34,15 @@ WadeNumberAcceptedText:
 
 	para "find anything that"
 	line "you might like."
+
+	para "Oh! Call me on"
+	line "Tuesday nights!"
+
+	para "My bugs are really"
+	line "active then!"
+
+	para "We could have"
+	line "another battle!"
 	done
 
 WadeNumberDeclinedText:

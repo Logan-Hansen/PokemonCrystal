@@ -12,22 +12,23 @@ RalphAskNumber1Text:
 	para "Want to trade"
 	line "phone numbers?"
 
-	para "I'll let you know"
-	line "if I see anything."
+	para "We could battle"
+	line "while I wait for"
+	cont "a bite!"
 	done
 
 RalphAskNumber2Text:
 	text "Hm? So you do want"
-	line "me to phone if I"
-	cont "see rare #MON?"
+	line "another battle?"
 	done
 
 RalphNumberAcceptedText:
-	text "Yep, phone if I"
-	line "see rare #MON."
+	text "Call me Wednesday"
+	line "morning, kid!"
 
-	para "Don't worry, I"
-	line "won't forget!"
+	para "I'll bring my rod."
+	line "You bring your"
+	cont "best #MON!"
 	done
 
 RalphNumberDeclinedText:

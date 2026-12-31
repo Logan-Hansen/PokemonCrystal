@@ -30,6 +30,13 @@ TullyNumberAcceptedText:
 	text "You'll be hearing"
 	line "from me if I find"
 	cont "something good."
+
+	para "Call me on Sunday"
+	line "nights for a"
+	cont "rematch!"
+
+	para "Even comrades can"
+	line "be rivals!"
 	done
 
 TullyNumberDeclinedText:

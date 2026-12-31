@@ -5,30 +5,30 @@ AnthonyAskNumber1Text:
 	para "go to mountains"
 	line "and caves."
 
-	para "I occasionally see"
-	line "rare #MON."
+	para "Climbing keeps my"
+	line "#MON in shape."
 
-	para "I could call you"
-	line "the next time I"
-	cont "see one."
+	para "Want to battle"
+	line "again sometime?"
 
 	para "Feel like swapping"
 	line "phone numbers?"
 	done
 
 AnthonyAskNumber2Text:
-	text "I could call you"
-	line "when I see some"
-	cont "rare #MON."
+	text "Up for another"
+	line "battle sometime?"
 
 	para "Feel like swapping"
 	line "phone numbers?"
 	done
 
 AnthonyNumberAcceptedText:
-	text "Be patient. I'll"
-	line "find some rare"
-	cont "#MON for you!"
+	text "Call me Friday"
+	line "night!"
+
+	para "I'll be back from"
+	line "my hike by then!"
 	done
 
 AnthonyNumberDeclinedText:

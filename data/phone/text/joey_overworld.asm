@@ -25,6 +25,12 @@ JoeyNumberAcceptedText:
 	text "I'll ring you"
 	line "whenever I get the"
 	cont "urge to battle!"
+
+	para "Or call me on"
+	line "Monday afternoons!"
+
+	para "My RATTATA and I"
+	line "will be ready!"
 	done
 
 JoeyNumberDeclinedText:

@@ -37,6 +37,15 @@ BrentNumberAcceptedText:
 	line "like him someday…"
 
 	para "That's my dream."
+
+	para "Call me Monday"
+	line "mornings for a"
+	cont "rematch!"
+
+	para "Winner gets to"
+	line "talk about BILL!"
+
+	para "So does the loser!"
 	done
 
 BrentNumberDeclinedText:

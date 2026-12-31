@@ -24,6 +24,14 @@ WiltonNumberAcceptedText:
 	text "If I snag anything"
 	line "good, I'll be sure"
 	cont "to let you know."
+
+	para "Call me Thursday"
+	line "mornings for a"
+	cont "rematch!"
+
+	para "Just try not to"
+	line "scare the fish"
+	cont "away this time!"
 	done
 
 WiltonNumberDeclinedText:

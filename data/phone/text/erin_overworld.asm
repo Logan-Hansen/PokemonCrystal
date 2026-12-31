@@ -24,6 +24,14 @@ ErinNumberAcceptedText:
 	text "I'll remember to"
 	line "call when I want"
 	cont "to battle again!"
+
+	para "Call me Saturday"
+	line "nights for a"
+	cont "rematch!"
+
+	para "I'm going to keep"
+	line "training until I"
+	cont "beat you!"
 	done
 
 ErinNumberDeclinedText:

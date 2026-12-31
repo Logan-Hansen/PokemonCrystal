@@ -30,6 +30,13 @@ ToddNumberAcceptedText:
 	para "day, so I know"
 	line "when there's a"
 	cont "sale."
+
+	para "Call me Saturday"
+	line "morning for a"
+	cont "rematch!"
+
+	para "I could use some"
+	line "shopping money!"
 	done
 
 ToddNumberDeclinedText:

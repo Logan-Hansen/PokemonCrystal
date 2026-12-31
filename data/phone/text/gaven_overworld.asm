@@ -36,6 +36,13 @@ GavenNumberAcceptedText:
 
 	para "by those thoughts"
 	line "all the time…"
+
+	para "Call me Thursday"
+	line "mornings for a"
+	cont "rematch."
+
+	para "I'll figure it"
+	line "out eventually!"
 	done
 
 GavenNumberDeclinedText:

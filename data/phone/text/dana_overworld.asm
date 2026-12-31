@@ -32,6 +32,13 @@ DanaNumberAcceptedText:
 
 	para "Does that make me"
 	line "bad?"
+
+	para "Call me Thursday"
+	line "nights for a"
+	cont "rematch!"
+
+	para "You don't have to"
+	line "bring me anything!"
 	done
 
 DanaNumberDeclinedText:

@@ -36,6 +36,13 @@ JoseNumberAcceptedText:
 	text "I'll call you as"
 	line "soon as I get"
 	cont "something pretty."
+
+	para "Call me Saturday"
+	line "nights for a"
+	cont "rematch!"
+
+	para "That stick isn't"
+	line "just for show!"
 	done
 
 JoseNumberDeclinedText:

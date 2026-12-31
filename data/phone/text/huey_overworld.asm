@@ -27,6 +27,14 @@ HueyAskNumber2Text:
 HueyNumberAcceptedText:
 	text "Hey, let's battle"
 	line "again!"
+
+	para "Call me Wednesday"
+	line "nights for a"
+	cont "rematch!"
+
+	para "I'll be on the"
+	line "second floor of"
+	cont "the LIGHTHOUSE!"
 	done
 
 HueyNumberDeclinedText:

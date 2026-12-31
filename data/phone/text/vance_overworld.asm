@@ -28,6 +28,12 @@ VanceNumberAcceptedText:
 	text "Don't forget to"
 	line "come see me when I"
 	cont "challenge you!"
+
+	para "Or beat me to it!"
+
+	para "Call me Wednesday"
+	line "nights for a"
+	cont "rematch!"
 	done
 
 VanceNumberDeclinedText:

@@ -32,6 +32,14 @@ AlanNumberAcceptedText:
 
 	para "something. You can"
 	line "count on it!"
+
+	para "Call me Wednesday"
+	line "afternoons for a"
+	cont "rematch!"
+
+	para "I could use a"
+	line "break from all"
+	cont "this studying!"
 	done
 
 AlanNumberDeclinedText:

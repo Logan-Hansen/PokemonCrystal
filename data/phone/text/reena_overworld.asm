@@ -26,6 +26,12 @@ ReenaNumberAcceptedText:
 	line "about beating me!"
 
 	para "It was a fluke!"
+
+	para "Call me Sunday"
+	line "mornings for a"
+	cont "rematch!"
+
+	para "I'll prove it!"
 	done
 
 ReenaNumberDeclinedText:

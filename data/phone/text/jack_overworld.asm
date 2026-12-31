@@ -28,6 +28,14 @@ JackAskNumber2Text:
 JackNumberAcceptedText:
 	text "I'll call you if I"
 	line "hear anything!"
+
+	para "Call me on Monday"
+	line "mornings for a"
+	cont "rematch!"
+
+	para "Let's put those"
+	line "battle tips to"
+	cont "the test!"
 	done
 
 JackNumberDeclinedText:

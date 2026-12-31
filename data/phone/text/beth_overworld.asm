@@ -36,6 +36,14 @@ BethAskNumber2Text:
 BethNumberAcceptedText:
 	text "Let's battle again"
 	line "sometime!"
+
+	para "Call me Friday"
+	line "afternoons for a"
+	cont "rematch!"
+
+	para "Every time we"
+	line "battle, I learn"
+	cont "something new!"
 	done
 
 BethNumberDeclinedText:

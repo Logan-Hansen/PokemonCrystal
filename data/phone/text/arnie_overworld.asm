@@ -9,31 +9,28 @@ ArnieAskNumber1Text:
 	line "are, so I look all"
 	cont "the time."
 
-	para "If I find one, I"
-	line "want to share the"
-
-	para "good news with"
-	line "everyone I know."
+	para "If I catch one,"
+	line "I want to try it"
+	cont "out in battle!"
 
 	para "I know! Give me"
 	line "your phone number."
 	done
 
 ArnieAskNumber2Text:
-	text "I want to let"
-	line "people know if I"
-	cont "see rare #MON."
+	text "I want to show you"
+	line "my bugs in battle!"
 
 	para "Please give me"
 	line "your phone number!"
 	done
 
 ArnieNumberAcceptedText:
-	text "If I spot any"
-	line "awesome #MON,"
+	text "Call me Tuesday"
+	line "morning!"
 
-	para "I'll be sure to"
-	line "give you a call!"
+	para "My bugs and I"
+	line "will be ready!"
 	done
 
 ArnieNumberDeclinedText:

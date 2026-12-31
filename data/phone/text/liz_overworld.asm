@@ -26,6 +26,13 @@ LizNumberAcceptedText:
 	text "I'll telephone you"
 	line "if I hear anything"
 	cont "interesting."
+
+	para "Call me Thursday"
+	line "afternoons!"
+
+	para "We can battle and"
+	line "you can tell me"
+	cont "about your trip!"
 	done
 
 LizNumberDeclinedText:

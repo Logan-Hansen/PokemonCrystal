@@ -66,6 +66,7 @@ CheckOwnMonAnywhere:
 	call CheckOwnMon
 	ret c ; found!
 
+	ld a, [wPartyCount]   ;should correctly load the correct party size instead of the species ID of the legendary
 	ld d, a
 	ld e, 0
 	ld hl, wPartyMon1Species

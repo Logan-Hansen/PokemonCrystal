@@ -23,6 +23,34 @@ HallOfFameEnterScript:
 	opentext
 	writetext HallOfFame_LanceText
 	waitbutton
+
+	; Award the Silver Trophy for the first League victory.
+	checkevent EVENT_GOT_NORMAL_BOX
+	iftrue .CheckGold
+	writetext HallOfFame_SilverText
+	promptbutton
+	verbosegiveitem NORMAL_BOX
+	iffalse .BagFull
+	setevent EVENT_GOT_NORMAL_BOX
+
+.CheckGold:
+	; Award the Gold Trophy for defeating the stronger teams.
+	checkevent EVENT_OBTAINED_ALL_BADGES
+	iffalse .Continue
+	checkevent EVENT_GOT_GORGEOUS_BOX
+	iftrue .Continue
+	writetext HallOfFame_GoldText
+	promptbutton
+	verbosegiveitem GORGEOUS_BOX
+	iffalse .BagFull
+	setevent EVENT_GOT_GORGEOUS_BOX
+	sjump .Continue
+
+.BagFull:
+	writetext HallOfFame_BagFullText
+	waitbutton
+
+.Continue:
 	closetext
 	turnobject HALLOFFAME_LANCE, UP
 	applymovement PLAYER, HallOfFame_SlowlyApproachMachine
@@ -208,6 +236,34 @@ HallOfFame_LanceText:
 
 	para "and your partners"
 	line "as CHAMPIONS!"
+	done
+
+HallOfFame_SilverText:
+	text "LANCE: To mark"
+	line "your first LEAGUE"
+	cont "victory, I'd like"
+
+	para "you to have this"
+	line "SILVER TROPHY!"
+	done
+
+HallOfFame_GoldText:
+	text "LANCE: This time,"
+	line "we gave you all"
+	cont "we had."
+
+	para "You and your"
+	line "#MON earned"
+	cont "this GOLD TROPHY!"
+	done
+
+HallOfFame_BagFullText:
+	text "LANCE: I'll keep"
+	line "it safe for you."
+
+	para "Leave room in your"
+	line "PACK next time you"
+	cont "beat the LEAGUE!"
 	done
 
 HallOfFame_MapEvents:

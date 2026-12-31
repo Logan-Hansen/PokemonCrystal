@@ -305,9 +305,9 @@
 	const EVENT_WADE_ASKED_FOR_PHONE_NUMBER
 	const_skip ; unused in Crystal
 	const EVENT_RALPH_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_GOT_NORMAL_BOX			;mine
 	const EVENT_LIZ_ASKED_FOR_PHONE_NUMBER
-	const_skip ; unused in Crystal
+	const EVENT_GOT_GORGEOUS_BOX		;mine
 	const EVENT_ANTHONY_ASKED_FOR_PHONE_NUMBER
 	const EVENT_OBTAINED_ALL_BADGES		;mine
 	const EVENT_TODD_ASKED_FOR_PHONE_NUMBER

@@ -250,7 +250,7 @@ MonMenuIconPals:
 	icon_pals BROWN, BROWN  ; RAIKOU
 	icon_pals RED, RED      ; ENTEI
 	icon_pals BLUE, BLUE    ; SUICUNE
-	icon_pals GREEN, GREEN  ; LARVITAR
+	icon_pals GREEN, GRAY  ; LARVITAR
 	icon_pals BLUE, PURPLE  ; PUPITAR
 	icon_pals GREEN, PURPLE ; TYRANITAR
 	icon_pals BLUE, PINK    ; LUGIA

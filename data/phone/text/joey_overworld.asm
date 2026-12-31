@@ -29,7 +29,7 @@ JoeyNumberAcceptedText:
 	para "Or call me on"
 	line "Monday afternoons!"
 
-	para "My RATTATA and I"
+	para "My partner and I"
 	line "will be ready!"
 	done
 

@@ -111,6 +111,12 @@ Outside battle, [poison leaves a Pokémon with 1 HP](https://github.com/pret/pok
 - Pokémon have [individual party icons](https://github.com/pret/pokecrystal/wiki/Add-a-new-party-menu-icon) with [species-specific colors](https://github.com/pret/pokecrystal/wiki/Color-party-menu-icons-by-species). [Overworld Pokémon pictures](https://github.com/pret/pokecrystal/wiki/Color-Pok%C3%A9mon-pictures-shown-in-overworld) and [thrown Poké Balls](https://github.com/pret/pokecrystal/wiki/Use-unique-colors-for-each-thrown-Pok%C3%A9-Ball) also use color.
 - The Trainer Card shows [full Gym Leader portraits](https://github.com/pret/pokecrystal/wiki/Show-the-tops-of-leaders-heads-on-the-trainer-card), [colored badges](https://github.com/pret/pokecrystal/wiki/Colored-trainer-card-badges) and a [third page for Kanto badges](https://github.com/pret/pokecrystal/wiki/Add-a-third-trainer-card-page-for-Kanto-badges).
 - Team Rocket has its own [battle transition](https://github.com/pret/pokecrystal/wiki/Add-a-new-battle-transition). Lance’s overworld hair color now matches his portrait.
+- Kimono Girls wear colored robes matching their Pokémon in both battle and the overworld.
+  - **Development note:** Maps containing `SPRITE_KIMONO_GIRL` automatically override the following overworld sprite palettes, even when the Kimono Girls are hidden by event flags:
+    - `PAL_NPC_GREEN` — Lavender (Espeon)
+    - `PAL_NPC_TREE` — Charcoal (Umbreon)
+    - `PAL_NPC_ROCK` — Gold (Jolteon)
+  - Avoid placing Kimono Girls on maps with green NPCs, fruit trees, Strength boulders, Rock Smash rocks, or animations that use these palettes (Cut, Headbutt and rustling grass). Background tiles are unaffected.
 
 ## Story and postgame
 

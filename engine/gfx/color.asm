@@ -1285,14 +1285,25 @@ LoadMapPals:
 	ld a, BANK(wOBPals1)
 	call FarCopyWRAM
 
-; Give the Dance Theater three extra kimono colors.
-	ld a, [wMapGroup]
-	cp GROUP_DANCE_THEATER
-	jr nz, .check_outdoors
-	ld a, [wMapNumber]
-	cp MAP_DANCE_THEATER
-	jr nz, .check_outdoors
+; Reserve GREEN, TREE and ROCK on maps with a Kimono Girl.
+	; This includes objects hidden by event flags.
+	ld a, [wCurMapObjectEventCount]
+	and a
+	jr z, .check_outdoors
+	ld b, a
+	ld hl, wMap1ObjectSprite
+	ld de, MAPOBJECT_LENGTH
 
+.find_kimono
+	ld a, [hl]
+	cp SPRITE_KIMONO_GIRL
+	jr z, .kimono_pals
+	add hl, de
+	dec b
+	jr nz, .find_kimono
+	jr .check_outdoors
+
+.kimono_pals
 	; Replace the green palette
 	ld hl, .SayoPalette
 	ld de, wOBPals1 palette PAL_OW_GREEN
@@ -1305,7 +1316,8 @@ LoadMapPals:
 	ld de, wOBPals1 palette PAL_OW_TREE
 	ld bc, 2 palettes
 	ld a, BANK(wOBPals1)
-	jp FarCopyWRAM
+	call FarCopyWRAM
+	jr .check_outdoors
 
 .SayoPalette
 	RGB 27,31,27, 31,19,10, 22,13,28, 00,00,00 ; Espeon
@@ -1313,6 +1325,13 @@ LoadMapPals:
 	RGB 27,31,27, 31,19,10, 08,08,12, 00,00,00 ; Umbreon
 .MikiPalette
 	RGB 27,31,27, 31,19,10, 29,22,03, 00,00,00 ; Jolteon
+
+; Maps containing SPRITE_KIMONO_GIRL reserve the following
+; overworld sprite palettes, even when hidden by event flags:
+; PAL_NPC_GREEN - Lavender (Espeon)
+; PAL_NPC_TREE  - Charcoal (Umbreon)
+; PAL_NPC_ROCK  - Gold (Jolteon)
+; Avoid other objects using these palettes on the same map.
 
 .check_outdoors
 

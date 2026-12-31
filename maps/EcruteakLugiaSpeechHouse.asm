@@ -1,6 +1,7 @@
 	object_const_def
 	const ECRUTEAKLUGIASPEECHHOUSE_GRAMPS
 	const ECRUTEAKLUGIASPEECHHOUSE_YOUNGSTER
+	const ECRUTEAKLUGIASPEECHHOUSE_GRANNY
 
 EcruteakLugiaSpeechHouse_MapScripts:
 	def_scene_scripts
@@ -12,6 +13,22 @@ EcruteakLugiaSpeechHouseGrampsScript:
 
 EcruteakLugiaSpeechHouseYoungsterScript:
 	jumptextfaceplayer EcruteakLugiaSpeechHouseYoungsterText
+
+EcruteakGrannyMoveReminderScript:
+	faceplayer
+	opentext
+	writetext EcruteakGrannyMoveReminderText
+	promptbutton
+	special MoveReminder
+	waitbutton
+	closetext
+	end
+
+EcruteakGrannyMoveReminderText:
+	text "My husband recalls"
+	line "the past. I help"
+	cont "#MON do the same!"
+	done
 
 LugiaSpeechHouseRadio:
 	jumpstd Radio2Script
@@ -57,3 +74,4 @@ EcruteakLugiaSpeechHouse_MapEvents:
 	def_object_events
 	object_event  2,  3, SPRITE_GRAMPS, SPRITEMOVEDATA_SPINRANDOM_SLOW, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, EcruteakLugiaSpeechHouseGrampsScript, -1
 	object_event  5,  4, SPRITE_YOUNGSTER, SPRITEMOVEDATA_STANDING_LEFT, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, EcruteakLugiaSpeechHouseYoungsterScript, -1
+	object_event  2,  5, SPRITE_GRANNY, SPRITEMOVEDATA_STANDING_DOWN, 0, 0, -1, -1, 0, OBJECTTYPE_SCRIPT, 0, EcruteakGrannyMoveReminderScript, -1

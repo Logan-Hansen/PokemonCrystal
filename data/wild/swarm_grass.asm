@@ -12,28 +12,28 @@ SwarmGrassWildMons:
 	db 10, GEODUDE, 	  2,   3
 	db 10, ZUBAT, 		  2,   3
 	db  5, LARVITAR, 	  5,   5
-	db  0, RATTATA, 	  5,   5
-	db  0, RATTATA, 	  5,   5
+	db  0, DUNSPARCE, 	  2,   4
+	db  0, DUNSPARCE, 	  2,   4
 
 	; day
 	;  %, species,		min, max
 	db 70, DUNSPARCE, 	  2,   4
-	db  0, TEDDIURSA, 	  2,   3
+	db  0, DUNSPARCE, 	  2,   4
 	db 15, GEODUDE, 	  2,   3
 	db 10, ZUBAT, 		  2,   3
 	db  5, LARVITAR, 	  5,   5
-	db  0, RATTATA, 	  5,   5
-	db  0, RATTATA, 	  5,   5
+	db  0, DUNSPARCE, 	  2,   4
+	db  0, DUNSPARCE, 	  2,   4
 
 	; nite
 	;  %, species,		min, max
 	db 70, DUNSPARCE, 	  2,   4
-	db  0, TEDDIURSA, 	  2,   3
+	db  0, DUNSPARCE, 	  2,   4
 	db 10, GEODUDE, 	  2,   3
 	db 15, ZUBAT, 		  2,   3
 	db  5, LARVITAR, 	  5,   5
-	db  0, RATTATA, 	  5,   5
-	db  0, RATTATA, 	  5,   5	
+	db  0, DUNSPARCE, 	  2,   4
+	db  0, DUNSPARCE, 	  2,   4	
 
 ; Yanma swarm
 	map_id ROUTE_35
@@ -45,8 +45,8 @@ SwarmGrassWildMons:
 	db  8, NIDORAN_M, 	 12,  15
 	db  8, DITTO, 		 12,  15
 	db  6, PIDGEY,	 	 12,  15
-	db  0, RATTATA, 	 12,  15
-	db  0, RATTATA, 	 12,  15
+	db  0, YANMA, 	 	 12,  15
+	db  0, YANMA, 	 	 12,  15
 
 	; day
 	;  %, species,		min, max
@@ -55,8 +55,8 @@ SwarmGrassWildMons:
 	db  8, NIDORAN_M, 	 12,  15
 	db  8, DITTO, 		 12,  15
 	db  6, PIDGEY,	 	 12,  15
-	db  0, RATTATA, 	 12,  15
-	db  0, RATTATA, 	 12,  15
+	db  0, YANMA, 	 	 12,  15
+	db  0, YANMA, 	 	 12,  15
 
 	; nite
 	;  %, species,		min, max
@@ -66,7 +66,7 @@ SwarmGrassWildMons:
 	db  5, DITTO, 		 12,  15
 	db  9, MURKROW, 	 12,  15
 	db  2, HOOTHOOT, 	 12,  15
-	db  0, RATTATA, 	 12,  15	
+	db  0, YANMA, 	 	 12,  15	
 
 ; Rare swarm
 	map_id ROUTE_39
@@ -85,8 +85,8 @@ SwarmGrassWildMons:
 	;  %, species,		min, max
 	db 20, EEVEE,	 	 14,  16
 	db 30, PICHU,	 	 14,  16
-	db  0, IGGLYBUFF, 	 14,  16
-	db  0, CLEFFA, 		 14,  16
+	db  0, EEVEE,	 	 14,  16
+	db  0, EEVEE,	 	 14,  16
 	db 20, TYROGUE, 	 14,  16
 	db 10, TOGEPI,	 	 14,  16
 	db 20, AIPOM, 		 14,  16
@@ -98,7 +98,7 @@ SwarmGrassWildMons:
 	db 20, MURKROW, 	 14,  16
 	db 20, MEOWTH, 	  	 14,  16
 	db 20, GRIMER,	 	 14,  16
-	db  0, RATTATA, 	 14,  16
-	db  0, RATTATA, 	 14,  16	
+	db  0, MURKROW, 	 14,  16
+	db  0, MURKROW, 	 14,  16	
 
 	db -1 ; end

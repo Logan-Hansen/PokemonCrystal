@@ -59,9 +59,7 @@ JoeyGenericText:
 	text "How are your"
 	line "#MON doing?"
 
-	para "My @"
-	text_ram wStringBuffer4
-	text "'s"
+	para "My partner's"
 	line "raring to go, just"
 	cont "like always."
 

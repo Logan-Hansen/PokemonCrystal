@@ -2,9 +2,7 @@ RalphNeglectingKidsText:
 	text "I've been spending"
 	line "more time with my"
 
-	para "@"
-	text_ram wStringBuffer4
-	text " than I"
+	para "#MON than I"
 	line "have with my kids."
 
 	para "That's a bit sad,"

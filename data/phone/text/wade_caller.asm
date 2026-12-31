@@ -8,13 +8,10 @@ WadeAreYourMonGrowingText:
 	para "quickly for me."
 	line "It's overwhelming!"
 
-	para "@"
-	text_ram wStringBuffer4
-	text "'s grow-"
-	line "ing especially"
+	para "That's the thing"
+	line "about BUG #MON."
 
-	para "quickly. I think"
-	line "it'll get tough."
+	para "They grow so fast!"
 	done
 
 WadeDefeatedMonText:

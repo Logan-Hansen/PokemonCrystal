@@ -1,7 +1,5 @@
 JoeyMonLookingSharperText:
-	text "My @"
-	text_ram wStringBuffer4
-	text "'s"
+	text "My partner's"
 	line "looking sharper"
 	cont "than before!"
 
@@ -65,9 +63,7 @@ JoeyHangUpText:
 
 JoeyDevisingStrategiesText:
 	text "I'm checking out"
-	line "@"
-	text_ram wStringBuffer4
-	text "'s moves"
+	line "my partner's moves"
 
 	para "and devising some"
 	line "strategies."

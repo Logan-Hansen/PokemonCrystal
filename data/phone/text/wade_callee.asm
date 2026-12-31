@@ -66,11 +66,9 @@ WadeGenericText:
 	para "burn. It gets to"
 	line "be a problem."
 
-	para "Of all my #MON,"
-	line "@"
-	text_ram wStringBuffer4
-	text " is the"
-	cont "hardest to handle."
+	para "One of them is"
+	line "especially hard"
+	cont "to handle."
 
 	para "Working with it is"
 	line "exhausting."

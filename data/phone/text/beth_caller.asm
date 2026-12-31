@@ -1,12 +1,8 @@
 BethExhilaratingRideText:
 	text "Do you remember my"
-	line "sweet @"
-	text_ram wStringBuffer4
-	text "?"
+	line "sweet RAPIDASH?"
 
-	para "@"
-	text_ram wStringBuffer4
-	text " runs"
+	para "RAPIDASH runs"
 	line "very fast."
 
 	para "It's exhilarating"

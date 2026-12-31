@@ -1,13 +1,11 @@
 DanaTakingPhotosText:
-	text "My @"
-	text_ram wStringBuffer4
-	text " is"
+	text "My #MON are"
 	line "getting prettier!"
 
 	para "I've been taking"
 	line "photos galore!"
 	done
-
+	
 DanaDefeatedMonText:
 	text "It took only an"
 	line "instant to KO a"

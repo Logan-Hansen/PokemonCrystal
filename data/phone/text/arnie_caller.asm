@@ -1,8 +1,6 @@
 ArnieMonIsSoCuteText:
 	text "I'm always with my"
-	line "@"
-	text_ram wStringBuffer4
-	text "!"
+	line "little buddy!"
 
 	para "It's so cute!"
 	line "I just love it!"

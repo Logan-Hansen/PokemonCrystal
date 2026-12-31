@@ -62,10 +62,8 @@ ParryGenericText:
 	text "Are your #MON"
 	line "looking good?"
 
-	para "My @"
-	text_ram wStringBuffer4
-	text " and"
-	line "me--we're looking"
+	para "My #MON and I"
+	line "are looking"
 
 	para "mighty dandy!"
 	line "Hahahah!"

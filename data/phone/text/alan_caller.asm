@@ -1,7 +1,5 @@
 AlanGettingStrongerText:
-	text "My @"
-	text_ram wStringBuffer4
-	text "'s"
+	text "My team is"
 	line "getting stronger,"
 
 	para "exactly as I"

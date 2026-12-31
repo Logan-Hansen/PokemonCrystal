@@ -1,8 +1,6 @@
 ParryNothingCanMatchText:
 	text "Nothing can match"
-	line "my @"
-	text_ram wStringBuffer4
-	text " now."
+	line "my partner now."
 	done
 
 ParryDefeatedMonText:

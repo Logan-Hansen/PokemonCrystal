@@ -60,7 +60,5 @@ GinaGenericText:
 	line "still tough?"
 
 	para "I train every day"
-	line "with @"
-	text_ram wStringBuffer4
-	text "."
+	line "with my team."
 	done

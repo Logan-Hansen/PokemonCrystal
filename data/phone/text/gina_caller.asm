@@ -1,8 +1,6 @@
 GinaGettingInSyncWithMonText:
-	text "My @"
-	text_ram wStringBuffer4
-	text " and"
-	line "I are getting more"
+	text "My #MON and I"
+	line "are getting more"
 
 	para "in sync with each"
 	line "other."

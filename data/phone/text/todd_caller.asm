@@ -1,7 +1,5 @@
 ToddLooksCuteLikeMeText:
-	text "My @"
-	text_ram wStringBuffer4
-	text " is"
+	text "My partner is"
 	line "looking more and"
 
 	para "more like me. It's"

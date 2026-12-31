@@ -55,9 +55,7 @@ DanaGreetNiteText:
 	done
 
 DanaGenericText:
-	text "My @"
-	text_ram wStringBuffer4
-	text " is"
+	text "My #MON are"
 	line "so full of energy,"
 
 	para "it's a little"

@@ -115,6 +115,7 @@ PokecenterNurseScript:
 	special StubbedTrainerRankings_Healings
 	turnobject LAST_TALKED, LEFT
 	pause 10
+	callasm .RecalculatePartyStats
 	special HealParty
 	playmusic MUSIC_NONE
 	setval HEALMACHINE_POKECENTER
@@ -166,6 +167,36 @@ PokecenterNurseScript:
 	setflag ENGINE_CAUGHT_POKERUS
 	specialphonecall SPECIALCALL_POKERUS
 	end
+
+.RecalculatePartyStats
+	xor a
+	ld [wCurPartyMon], a
+	ld hl, wPartySpecies
+
+.stat_loop
+	ld a, [hli]
+	cp -1
+	ret z
+	cp EGG
+	jr z, .next_mon
+
+	push hl
+	ld [wCurSpecies], a
+	call GetBaseData
+
+	ld a, MON_LEVEL
+	call GetPartyParamLocation
+	ld a, [hl]
+	ld [wCurPartyLevel], a
+
+	farcall UpdateStatsAfterItem
+	pop hl
+
+.next_mon
+	ld a, [wCurPartyMon]
+	inc a
+	ld [wCurPartyMon], a
+	jr .stat_loop
 
 DifficultBookshelfScript:
 	farjumptext DifficultBookshelfText

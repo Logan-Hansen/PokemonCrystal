@@ -37,6 +37,38 @@ HallOfFameEnterScript:
 	setevent EVENT_OLIVINE_PORT_SPRITES_BEFORE_HALL_OF_FAME
 	clearevent EVENT_OLIVINE_PORT_SPRITES_AFTER_HALL_OF_FAME
 	setmapscene SPROUT_TOWER_3F, SCENE_SPROUTTOWER3F_NOOP
+	; Respawn legendary Pokémon that have not been caught.
+	setval ARTICUNO
+	callasm CheckLegendaryCaught
+	iftrue .CheckZapdos
+	clearevent EVENT_FOUGHT_ARTICUNO
+
+.CheckZapdos:
+	setval ZAPDOS
+	callasm CheckLegendaryCaught
+	iftrue .CheckMoltres
+	clearevent EVENT_FOUGHT_ZAPDOS
+	clearevent EVENT_POWER_PLANT_ZAPDOS
+
+.CheckMoltres:
+	setval MOLTRES
+	callasm CheckLegendaryCaught
+	iftrue .CheckLugia
+	clearevent EVENT_FOUGHT_MOLTRES
+
+.CheckLugia:
+	setval LUGIA
+	callasm CheckLegendaryCaught
+	iftrue .CheckMew
+	clearevent EVENT_FOUGHT_LUGIA
+
+.CheckMew:
+	setval MEW
+	callasm CheckLegendaryCaught
+	iftrue .DoneRespawns
+	clearevent EVENT_FOUGHT_MEW
+
+.DoneRespawns:
 	special HealParty
 	checkevent EVENT_GOT_SS_TICKET_FROM_ELM
 	iftrue .SkipPhoneCall
@@ -44,6 +76,14 @@ HallOfFameEnterScript:
 .SkipPhoneCall:
 	halloffame
 	end
+
+CheckLegendaryCaught:
+; Return nonzero in wScriptVar if the species has been caught.
+	ld a, [wScriptVar]
+	dec a
+	call CheckCaughtMon
+	ld [wScriptVar], a
+	ret
 
 HallOfFame_WalkUpWithLance:
 	step UP

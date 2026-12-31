@@ -35,6 +35,8 @@ ToddPhoneCallerScript:
 	ifequal 0, ToddWantsBattle
 
 .TryForSale:
+	checkflag ENGINE_GOLDENROD_DEPT_STORE_SALE_IS_ON
+	iftrue .NoGoldenrod
 	farscall PhoneScript_Random2
 	ifequal 0, ToddDeptStoreSale
 

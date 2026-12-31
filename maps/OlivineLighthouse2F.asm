@@ -25,6 +25,8 @@ TrainerSailorHuey:
 	loadvar VAR_CALLERID, PHONE_SAILOR_HUEY
 	endifjustbattled
 	opentext
+	checkevent EVENT_HUEY_PROTEIN
+	iftrue .CollectGift
 	checkflag ENGINE_HUEY_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	checkcellnum PHONE_SAILOR_HUEY
@@ -108,6 +110,7 @@ TrainerSailorHuey:
 	opentext
 	writetext SailorHueyGiveProteinText
 	waitbutton
+.CollectGift:
 	verbosegiveitem PROTEIN
 	iffalse .PackFull
 	clearevent EVENT_HUEY_PROTEIN

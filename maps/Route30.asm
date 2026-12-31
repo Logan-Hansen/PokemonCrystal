@@ -43,6 +43,8 @@ TrainerYoungsterJoey:
 	loadvar VAR_CALLERID, PHONE_YOUNGSTER_JOEY
 	endifjustbattled
 	opentext
+	checkevent EVENT_JOEY_HP_UP
+	iftrue .CollectGift
 	checkflag ENGINE_JOEY_READY_FOR_REMATCH
 	iftrue .Rematch
 	checkcellnum PHONE_YOUNGSTER_JOEY
@@ -140,6 +142,7 @@ TrainerYoungsterJoey:
 	opentext
 	writetext YoungsterJoeyText_GiveHPUpAfterBattle
 	waitbutton
+.CollectGift:
 	verbosegiveitem HP_UP
 	iffalse .PackFull
 	clearevent EVENT_JOEY_HP_UP

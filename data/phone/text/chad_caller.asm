@@ -1,9 +1,7 @@
 ChadObservingWildText:
 	text "I recently began"
 	line "observing wild"
-	cont "@"
-	text_ram wStringBuffer4
-	text "."
+	cont "#MON."
 
 	para "I've been learning"
 	line "all sorts of new"

@@ -399,7 +399,7 @@ PrintMoveRelearnerText:
 	dw .NoMovesToLearn
 
 .Intro
-	text "Hello! I am the"
+	text "Hello! I am a"
 	line "MOVE REMINDER."
 
 	para "I know all the"

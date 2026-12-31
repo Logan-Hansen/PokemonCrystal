@@ -24,6 +24,14 @@ GoldenrodHappinessRaterTeacherScript:
 .LovesYouALot:
 	writetext GoldenrodHappinessRatingText_LovesYouALot
 	waitbutton
+	checkevent EVENT_GOT_SHINY_COAT_FROM_HAPPINESS_RATER
+	iftrue .Done
+	writetext GoldenrodHappinessRaterShinyCoatText
+	promptbutton
+	verbosegiveitem SHINY_COAT
+	iffalse .Done
+	setevent EVENT_GOT_SHINY_COAT_FROM_HAPPINESS_RATER
+.Done:
 	closetext
 	end
 
@@ -86,6 +94,14 @@ GoldenrodHappinessRatingText_LovesYouALot:
 	text "It looks really"
 	line "happy! It must"
 	cont "love you a lot."
+	done
+
+GoldenrodHappinessRaterShinyCoatText:
+	text "Look at that glow!"
+
+	para "Here, take this."
+	line "It'll make your"
+	cont "#MON shine!"
 	done
 
 GoldenrodHappinessRatingText_ReallyTrustsYou:

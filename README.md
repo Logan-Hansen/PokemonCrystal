@@ -84,6 +84,7 @@ I expanded [Poké Mart inventories](https://github.com/pret/pokecrystal/wiki/Add
 - Eggs hatch about twice as fast, with a minimum of five cycles. The Day-Care Man stands outside the fence.
 - The Odd Egg has DVs of 15/15/15/15 or a shiny spread of 15/10/10/10. The [gender calculation](https://github.com/pret/pokecrystal/wiki/Modify-existing-gender-formula) also reduces the link between gender and stats.
 - Walking, haircuts and grooming raise happiness faster. The younger Haircut Brother also works Mondays and has better odds of giving a good haircut.
+- Show the Goldenrod Happiness Rater a Pokémon with at least 250 happiness to receive a one-time Shiny Coat.
 
 ## Battles
 

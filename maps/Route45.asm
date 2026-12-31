@@ -151,6 +151,8 @@ TrainerHikerParry:
 	loadvar VAR_CALLERID, PHONE_HIKER_PARRY
 	endifjustbattled
 	opentext
+	checkevent EVENT_PARRY_IRON
+	iftrue .CollectGift
 	checkflag ENGINE_PARRY_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	checkcellnum PHONE_HIKER_PARRY
@@ -224,6 +226,7 @@ TrainerHikerParry:
 	opentext
 	writetext HikerParryGivesIronText
 	waitbutton
+.CollectGift:
 	verbosegiveitem IRON
 	iffalse HikerParryHasIron
 	clearevent EVENT_PARRY_IRON

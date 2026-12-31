@@ -23,6 +23,8 @@ TrainerBirdKeeperVance1:
 	loadvar VAR_CALLERID, PHONE_BIRDKEEPER_VANCE
 	endifjustbattled
 	opentext
+	checkevent EVENT_VANCE_CARBOS
+	iftrue .CollectGift
 	checkflag ENGINE_VANCE_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	checkcellnum PHONE_BIRDKEEPER_VANCE
@@ -96,6 +98,7 @@ TrainerBirdKeeperVance1:
 	opentext
 	writetext BirdKeeperVance2BeatenText
 	waitbutton
+.CollectGift:
 	verbosegiveitem CARBOS
 	iffalse VancePackFull
 	clearevent EVENT_VANCE_CARBOS

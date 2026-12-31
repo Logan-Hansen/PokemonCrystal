@@ -29,6 +29,8 @@ TrainerPicnickerErin1:
 	loadvar VAR_CALLERID, PHONE_PICNICKER_ERIN
 	endifjustbattled
 	opentext
+	checkevent EVENT_ERIN_CALCIUM
+	iftrue .CollectGift
 	checkflag ENGINE_ERIN_READY_FOR_REMATCH
 	iftrue .WantsBattle
 	checkcellnum PHONE_PICNICKER_ERIN
@@ -102,6 +104,7 @@ TrainerPicnickerErin1:
 	opentext
 	writetext PicnickerErin2BeatenText
 	waitbutton
+.CollectGift:
 	verbosegiveitem CALCIUM
 	iffalse ErinNoRoomForCalcium
 	clearevent EVENT_ERIN_CALCIUM

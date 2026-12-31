@@ -506,8 +506,8 @@ JohtoGrassWildMons:
 	db 15, ONIX, 		  7,   9
 	db 25, ZUBAT,	 	  7,   8
 	db 15, CUBONE,	 	  7,   8
-	db  0, SANDSHREW, 	  7,   8
-	db  0, SANDSHREW, 	  7,   8
+	db  0, ZUBAT, 	 	  7,   8
+	db  0, ZUBAT, 	  	  7,   8
 
 	; day
 	;  %, species,		min, max
@@ -516,8 +516,8 @@ JohtoGrassWildMons:
 	db 15, ONIX, 		  7,   9
 	db 20, ZUBAT,	 	  7,   8
 	db 15, CUBONE,	 	  7,   8
-	db  0, SANDSHREW, 	  7,   8
-	db  0, SANDSHREW, 	  7,   8
+	db  0, ZUBAT,	 	  7,   8
+	db  0, ZUBAT,	 	  7,   8
 
 	; nite
 	;  %, species,		min, max
@@ -526,8 +526,8 @@ JohtoGrassWildMons:
 	db 25, ZUBAT,	 	  7,   8
 	db 20, WOOPER, 		  7,   8
 	db 15, CUBONE,	 	  7,   8
-	db  0, SANDSHREW, 	  7,   8
-	db  0, SANDSHREW, 	  7,   8	
+	db  0, ZUBAT,	 	  7,   8
+	db  0, ZUBAT,	 	  7,   8	
 	end_grass_wildmons
 
 	def_grass_wildmons UNION_CAVE_B1F
@@ -823,8 +823,8 @@ JohtoGrassWildMons:
 	db 20, ZUBAT, 		 20,  21
 	db 25, GOLBAT, 		 22,  22
 	db 20, RHYHORN,		 20,  22
-	db  0, RATICATE, 	 20,  22
-	db  0, RATICATE, 	 20,  22	
+	db  0, GEODUDE, 	 20,  22
+	db  0, GEODUDE, 	 20,  22	
 	end_grass_wildmons
 
 	def_grass_wildmons ICE_PATH_1F
@@ -854,10 +854,10 @@ JohtoGrassWildMons:
 	db 25, SNEASEL,		 27,  29
 	db 35, GOLBAT,	 	 27,  29
 	db 40, DELIBIRD, 	 27,  29
-	db  0, SWINUB, 	  	 5,   5
-	db  0, SWINUB, 	  	 5,   5
-	db  0, SWINUB, 	  	 5,   5
-	db  0, SWINUB, 	  	 5,   5	
+	db  0, SNEASEL,		 5,   5
+	db  0, SNEASEL,		 5,   5
+	db  0, SNEASEL,		 5,   5
+	db  0, SNEASEL,		 5,   5	
 	end_grass_wildmons
 
 	def_grass_wildmons ICE_PATH_B1F
@@ -1266,7 +1266,7 @@ JohtoGrassWildMons:
 	db 20, STEELIX,		 60,  63
 	db 20, GOLEM,	 	 60,  63
 	db  5, GOLBAT, 		 60,  63
-	db  0, GOLDUCK, 	 60,  63
+	db  0, TYRANITAR, 	 60,  63
 
 	; day
 	;  %, species,		min, max
@@ -1276,14 +1276,14 @@ JohtoGrassWildMons:
 	db 20, STEELIX,		 60,  63
 	db 20, GOLEM,	 	 60,  63
 	db  5, GOLBAT, 		 60,  63
-	db  0, GOLDUCK, 	 60,  63
+	db  0, TYRANITAR, 	 60,  63
 
 
 	; nite
 	;  %, species,		min, max
-	db  0, TYRANITAR, 	 60,  63
+	db  0, MAGMAR, 		 60,  63
 	db 10, MAGMAR, 		 60,  63
-	db  0, URSARING, 	 60,  63
+	db  0, MAGMAR, 		 60,  63
 	db 20, STEELIX,		 60,  63
 	db 20, GOLEM,	 	 60,  63
 	db 25, GOLBAT, 		 60,  63
@@ -1300,7 +1300,7 @@ JohtoGrassWildMons:
 	db 20, STEELIX,		 60,  63
 	db 20, GOLEM,	 	 60,  63
 	db  5, GOLBAT, 		 60,  63
-	db  0, GOLDUCK, 	 60,  63
+	db  0, MISDREAVUS, 	 60,  63
 
 	; day
 	;  %, species,		min, max
@@ -1310,14 +1310,14 @@ JohtoGrassWildMons:
 	db 20, STEELIX,		 60,  63
 	db 20, GOLEM,	 	 60,  63
 	db  5, GOLBAT, 		 60,  63
-	db  0, GOLDUCK, 	 60,  63
+	db  0, MISDREAVUS, 	 60,  63
 
 
 	; nite
 	;  %, species,		min, max
 	db 10, MISDREAVUS, 	 60,  63
 	db 10, TYRANITAR,	 60,  63
-	db  0, PARASECT, 	 60,  63
+	db  0, MISDREAVUS, 	 60,  63
 	db 15, STEELIX,		 60,  63
 	db 15, GOLEM,	 	 60,  63
 	db 25, GOLBAT, 		 60,  63
@@ -1334,7 +1334,7 @@ JohtoGrassWildMons:
 	db 20, STEELIX,		 60,  63
 	db 20, GOLEM,	 	 60,  63
 	db  5, GOLBAT, 		 60,  63
-	db  0, GOLDUCK, 	 60,  63
+	db  0, MISDREAVUS, 	 60,  63
 
 	; day
 	;  %, species,		min, max
@@ -1344,14 +1344,14 @@ JohtoGrassWildMons:
 	db 20, STEELIX,		 60,  63
 	db 20, GOLEM,	 	 60,  63
 	db  5, GOLBAT, 		 60,  63
-	db  0, GOLDUCK, 	 60,  63
+	db  0, MISDREAVUS, 	 60,  63
 
 
 	; nite
 	;  %, species,		min, max
 	db 10, MISDREAVUS, 	 60,  63
 	db 10, TYRANITAR,	 60,  63
-	db  0, PARASECT, 	 60,  63
+	db  0, MISDREAVUS, 	 60,  63
 	db 15, STEELIX,		 60,  63
 	db 15, GOLEM,	 	 60,  63
 	db 25, GOLBAT, 		 60,  63
@@ -1367,8 +1367,8 @@ JohtoGrassWildMons:
 	db 20, AERODACTYL, 	 57,  61
 	db 20, OMASTAR, 	 57,  61
 	db 20, KABUTOPS, 	 57,  61
-	db  0, PARASECT, 	 57,  61
-	db  0, PARASECT, 	 57,  61
+	db  0, MISDREAVUS, 	 57,  61
+	db  0, MISDREAVUS, 	 57,  61
 
 	; day
 	;  %, species,		min, max
@@ -1377,8 +1377,8 @@ JohtoGrassWildMons:
 	db 20, AERODACTYL, 	 57,  61
 	db 20, OMASTAR, 	 57,  61
 	db 20, KABUTOPS, 	 57,  61
-	db  0, PARASECT, 	 57,  61
-	db  0, PARASECT, 	 57,  61
+	db  0, MISDREAVUS, 	 57,  61
+	db  0, MISDREAVUS, 	 57,  61
 
 	; nite
 	;  %, species,		min, max
@@ -1388,7 +1388,7 @@ JohtoGrassWildMons:
 	db 20, OMASTAR, 	 57,  61
 	db 20, KABUTOPS, 	 57,  61
 	db 10, PARASECT, 	 57,  61
-	db  0, PARASECT, 	 57,  61	
+	db  0, MISDREAVUS, 	 57,  61	
 	end_grass_wildmons
 
 	def_grass_wildmons DARK_CAVE_VIOLET_ENTRANCE
@@ -1400,8 +1400,8 @@ JohtoGrassWildMons:
 	db 30, ZUBAT, 		  2,   4
 	db 15, DUNSPARCE, 	  2,   4
 	db 10, LARVITAR, 	  5,   5 ; added
-	db  0, RATTATA, 	  5,   5
-	db  0, RATTATA, 	  5,   5
+	db  0, ZUBAT, 		  5,   5
+	db  0, ZUBAT, 		  5,   5
 
 	; day
 	;  %, species,		min, max
@@ -1410,18 +1410,18 @@ JohtoGrassWildMons:
 	db 40, ZUBAT, 		  2,   4
 	db 10, DUNSPARCE, 	  2,   4
 	db 10, LARVITAR, 	  5,   5
-	db  0, RATTATA, 	  5,   5
-	db  0, RATTATA, 	  5,   5
+	db  0, ZUBAT, 		  5,   5
+	db  0, ZUBAT, 		  5,   5
 
 	; nite
 	;  %, species,		min, max
-	db  0, TEDDIURSA, 	  2,   4
+	db  0, GEODUDE, 	  2,   4
 	db 40, GEODUDE, 	  2,   4
 	db 30, ZUBAT, 		  2,   4
 	db  5, DUNSPARCE, 	  2,   4
 	db  5, LARVITAR, 	  5,   5
 	db 20, MISDREAVUS, 	  5,   5
-	db  0, RATTATA, 	  5,   5	
+	db  0, ZUBAT, 		  5,   5	
 	end_grass_wildmons
 
 	def_grass_wildmons DARK_CAVE_BLACKTHORN_ENTRANCE
@@ -1438,7 +1438,7 @@ JohtoGrassWildMons:
 
 	; day
 	;  %, species,		min, max
-	db  0, TEDDIURSA, 	 19,  23
+	db  0, URSARING, 	 19,  23
 	db 20, URSARING, 	 31,  35
 	db 10, GEODUDE, 	 31,  35
 	db 35, GRAVELER, 	 31,  35
@@ -1449,7 +1449,7 @@ JohtoGrassWildMons:
 	; nite
 	;  %, species,		min, max
 	db  4, LARVITAR, 	 19,  23
-	db  0, URSARING, 	 31,  35
+	db  0, LARVITAR, 	 31,  35
 	db 10, GEODUDE, 	 31,  35
 	db 35, GRAVELER, 	 31,  35
 	db 11, ZUBAT, 		 31,  35
@@ -1481,13 +1481,13 @@ JohtoGrassWildMons:
 
 	; nite
 	;  %, species,		min, max
-	db  0, HOPPIP, 		  2,   3
-	db  0, SENTRET, 	  2,   3
+	db  0, AIPOM, 		  2,   3
+	db  0, AIPOM, 		  2,   3
 	db 10, AIPOM, 		  2,   3
 	db 30, RATTATA, 	  2,   3
 	db 60, HOOTHOOT, 	  2,   3
-	db  0, RATTATA, 	  5,   5
-	db  0, RATTATA, 	  5,   5	
+	db  0, AIPOM, 		  5,   5
+	db  0, AIPOM, 		  5,   5	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_30
@@ -1518,9 +1518,9 @@ JohtoGrassWildMons:
 	db 16, ZUBAT, 	 	  3,   4
 	db 16, POLIWAG, 	  3,   4
 	db 50, HOOTHOOT, 	  3,   4
-	db  0, CATERPIE, 	  5,   5
-	db  0, CATERPIE, 	  5,   5
-	db  0, CATERPIE, 	  5,   5	
+	db  0, SPINARAK, 	  5,   5
+	db  0, SPINARAK, 	  5,   5
+	db  0, SPINARAK, 	  5,   5	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_31
@@ -1537,7 +1537,7 @@ JohtoGrassWildMons:
 
 	; day
 	;  %, species,		min, max
-	db  0, LEDYBA, 	      4,   5
+	db  0, HOPPIP,	 	  4,   5
 	db 10, HOPPIP,	 	  4,   5
 	db 20, PIDGEY, 	 	  4,   5
 	db 10, WEEDLE, 	 	  4,   5
@@ -1553,7 +1553,7 @@ JohtoGrassWildMons:
 	db 25, POLIWAG, 	  4,   5
 	db 20, HOOTHOOT, 	  4,   5
 	db  5, MISDREAVUS,	  4,   5
-	db  0, PICHU,		  4,   5
+	db  0, MISDREAVUS,	  4,   5
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_32
@@ -1632,7 +1632,7 @@ JohtoGrassWildMons:
 	db 25, MANKEY, 		 12,  15
 	db  8, DITTO, 		 12,  15
 	db 23, JIGGLYPUFF, 	 12,  15
-	db  0, GRIMER, 	 	 12,  15
+	db  0, PIDGEY, 	  	 12,  15
 	
 	; day
 	;  %, species,		min, max
@@ -1697,22 +1697,22 @@ JohtoGrassWildMons:
 	db 25, GROWLITHE, 	  4,   6
 	db 15, BELLSPROUT, 	  4,   6
 	db 15, VULPIX,	 	  4,   6 ; added
-	db  0, GASTLY, 		  4,   6
-	db  0, HOOTHOOT, 	  4,   6
+	db  0, LEDYBA, 	 	  4,   6
+	db  0, LEDYBA, 	 	  4,   6
 
 	; day
 	;  %, species,		min, max
-	db  0, LEDYBA, 	 	  4,   6
+	db  0, PIDGEY, 		  4,   6
 	db 30, PIDGEY, 		  4,   6
 	db 20, GROWLITHE, 	  4,   6
 	db 30, BELLSPROUT, 	  4,   6
 	db 20, VULPIX, 		  4,   6 ; added
-	db  0, GASTLY, 		  4,   6
-	db  0, HOOTHOOT, 	  4,   6
+	db  0, PIDGEY, 		  4,   6
+	db  0, PIDGEY, 		  4,   6
 
 	; nite
 	;  %, species,		min, max
-	db  0, LEDYBA, 	 	  4,   6
+	db  0, HOUNDOUR,	  4,   6
 	db 20, HOUNDOUR,	  4,   6 ; added
 	db 10, VULPIX,	 	  4,   6 ; added
 	db 20, BELLSPROUT, 	  4,   6
@@ -1735,8 +1735,8 @@ JohtoGrassWildMons:
 
 	; day
 	;  %, species,		min, max
-	db  0, LEDYBA, 	  	 16,  17
-	db  0, LEDIAN, 	 	 18,  19
+	db  0, GROWLITHE, 	 16,  17
+	db  0, GROWLITHE, 	 18,  19
 	db 30, GROWLITHE, 	 16,  19
 	db 20, PIDGEY, 	  	 16,  19
 	db 25, PIDGEOTTO, 	 18,  19
@@ -1943,13 +1943,13 @@ JohtoGrassWildMons:
 
 	; nite
 	;  %, species,		min, max
-	db  0, URSARING, 	 34,  39
+	db  0, GRAVELER, 	 34,  39
 	db 20, MURKROW, 	 34,  39
 	db 20, GOLBAT, 	     34,  39
 	db 20, GLIGAR, 		 34,  39
 	db 20, GRAVELER, 	 34,  35
 	db 20, GOLEM,    	 36,  39
-	db  0, RHYHORN, 	 34,  39	
+	db  0, GRAVELER, 	 34,  39	
 	end_grass_wildmons
 
 	def_grass_wildmons ROUTE_46
@@ -1976,8 +1976,8 @@ JohtoGrassWildMons:
 
 	; nite
 	;  %, species,		min, max
-	db  0, PHANPY, 	 	  2,   3
-	db  0, SPEAROW, 	  2,   3
+	db  0, GEODUDE, 	  2,   3
+	db  0, GEODUDE, 	  2,   3
 	db 40, GEODUDE, 	  2,   3
 	db 60, RATTATA, 	  2,   3
 	db  0, RATTATA, 	  2,   3

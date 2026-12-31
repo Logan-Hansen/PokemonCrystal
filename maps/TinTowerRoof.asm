@@ -9,7 +9,11 @@ TinTowerRoof_MapScripts:
 
 TinTowerRoofHoOhCallback:
 	checkevent EVENT_FOUGHT_HO_OH
+	iffalse .CheckRainbowWing
+	checkevent EVENT_TIN_TOWER_ROOF_HO_OH
 	iftrue .NoAppear
+
+.CheckRainbowWing:
 	checkitem RAINBOW_WING
 	iftrue .Appear
 	sjump .NoAppear

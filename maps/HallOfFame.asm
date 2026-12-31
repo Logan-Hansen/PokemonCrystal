@@ -71,8 +71,14 @@ HallOfFameEnterScript:
 .CheckMewtwo:
 	setval MEWTWO
 	callasm CheckLegendaryCaught
-	iftrue .DoneRespawns
+	iftrue .CheckHoOh
 	clearevent EVENT_POKEMON_MANSION_MEWTWO
+
+.CheckHoOh:
+	setval HO_OH
+	callasm CheckLegendaryCaught
+	iftrue .DoneRespawns
+	clearevent EVENT_TIN_TOWER_ROOF_HO_OH
 
 .DoneRespawns:
 	special HealParty

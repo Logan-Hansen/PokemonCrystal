@@ -699,6 +699,27 @@ GetFrontpicPalettePointer:
 	and a
 	jp nz, GetMonNormalOrShinyPalettePointer
 	ld a, [wTrainerClass]
+	cp KIMONO_GIRL
+	jr nz, GetTrainerPalettePointer
+	ld a, [wOtherTrainerID]
+	sub NAOKO
+	cp MIKI - NAOKO + 1
+	jr c, .kimono
+	ld a, KIMONO_GIRL
+	jr GetTrainerPalettePointer
+
+.kimono
+	ld hl, .KimonoPalettes
+	ld bc, PAL_COLOR_SIZE * 2
+	jp AddNTimes
+
+.KimonoPalettes
+	RGB 29, 19, 15, 28,  8,  3 ; Naoko - Flareon
+	RGB 29, 19, 15, 22, 13, 28 ; Sayo  - Espeon
+	RGB 29, 19, 15,  8,  8, 12 ; Zuki  - Umbreon
+	RGB 29, 19, 15,  5, 15, 26 ; Kuni  - Vaporeon
+	RGB 29, 19, 15, 29, 22,  3 ; Miki  - Jolteon
+
 
 GetTrainerPalettePointer:
 	ld l, a

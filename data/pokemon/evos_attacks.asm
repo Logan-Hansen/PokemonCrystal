@@ -292,7 +292,7 @@ RattataEvosAttacks:
 	db 1, TAIL_WHIP
 	db 7, QUICK_ATTACK
 	db 13, HYPER_FANG
-	db 20, FOCUS_ENERGY
+	db 19, FOCUS_ENERGY
 	db 27, PURSUIT
 	db 34, SUPER_FANG
 	db 36, CRUNCH ;added
@@ -304,6 +304,7 @@ RaticateEvosAttacks:
 	db 1, TAIL_WHIP
 	db 7, QUICK_ATTACK
 	db 13, HYPER_FANG
+	db 19, FOCUS_ENERGY
 	db 20, SCARY_FACE
 	db 28, PURSUIT
 	db 35, SUPER_FANG
@@ -486,6 +487,7 @@ NidoqueenEvosAttacks:
 	db 36, BITE
 	db 42, SLUDGE_BOMB ;added
 	db 46, CRUNCH ;replacing FURY_SWIPES
+	db 48, FURY_SWIPES
 	db 50, EARTHQUAKE ;added
 	db 0 ; no more level-up moves
 
@@ -535,6 +537,7 @@ NidokingEvosAttacks:
 	db 29, LOVELY_KISS
 	db 30, MORNING_SUN
 	db 36, HORN_DRILL
+	db 38, FURY_ATTACK
 	db 42, SLUDGE_BOMB
 	db 46, MEGAHORN ;added
 	db 50, EARTHQUAKE ;added
@@ -1121,7 +1124,8 @@ VictreebelEvosAttacks:
 	db 29, SWEET_KISS
 	db 33, SWEET_SCENT
 	db 42, MEGA_DRAIN
-	db 54, NASTY_PLOT ;replacing SLAM
+	db 54, NASTY_PLOT
+	db 58, SLAM
 	db 0 ; no more level-up moves
 
 TentacoolEvosAttacks:
@@ -1638,6 +1642,7 @@ ExeggutorEvosAttacks:
 	db 22, STOMP
 	db 25, STUN_SPORE
 	db 31, EGG_BOMB
+	db 33, POISONPOWDER
 	db 37, SLEEP_POWDER
 	db 43, SOLARBEAM
 	db 0 ; no more level-up moves
@@ -1698,10 +1703,10 @@ HitmonchanEvosAttacks:
 	db 7, AGILITY
 	db 10, RAGE ;added
 	db 13, PURSUIT
-	db 26, THUNDERPUNCH
+	db 19, MACH_PUNCH
 	db 26, ICE_PUNCH
-	db 26, FIRE_PUNCH
-	db 32, MACH_PUNCH
+	db 28, THUNDERPUNCH
+	db 30, FIRE_PUNCH
 	db 38, MEGA_PUNCH
 	db 44, DETECT
 	db 50, COUNTER
@@ -2065,6 +2070,7 @@ GyaradosEvosAttacks:
 	db 23, LEER
 	db 25, DRAGON_RAGE
 	db 30, THRASH ;added
+	db 33, FLAIL
 	db 35, TWISTER
 	db 40, HYDRO_PUMP
 	db 45, RAIN_DANCE
@@ -2126,6 +2132,7 @@ VaporeonEvosAttacks:
 	db 23, QUICK_ATTACK
 	db 27, BUBBLEBEAM
 	db 30, BITE
+	db 32, TAKE_DOWN
 	db 36, AURORA_BEAM
 	db 42, HAZE
 	db 44, MIST
@@ -2144,8 +2151,10 @@ JolteonEvosAttacks:
 	db 18, GROWTH
 	db 20, BATON_PASS
 	db 23, QUICK_ATTACK
+	db 25, BITE
 	db 27, SPARK
 	db 30, DOUBLE_KICK
+	db 32, TAKE_DOWN
 	db 36, PIN_MISSILE
 	db 42, THUNDER_WAVE
 	db 47, AGILITY
@@ -2165,6 +2174,7 @@ FlareonEvosAttacks:
 	db 23, QUICK_ATTACK
 	db 27, FLAME_WHEEL
 	db 30, BITE
+	db 32, TAKE_DOWN
 	db 36, FIRE_SPIN
 	db 42, SMOG
 	db 47, SUNNY_DAY ;replacing LEER
@@ -2577,6 +2587,7 @@ SentretEvosAttacks:
 FurretEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, SCRATCH
+	db 1, TACKLE
 	db 1, DEFENSE_CURL
 	db 1, QUICK_ATTACK
 	db 5, DEFENSE_CURL
@@ -2944,13 +2955,16 @@ SudowoodoEvosAttacks:
 PolitoedEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, WATER_GUN
+	db 1, BUBBLE
 	db 1, HYPNOSIS
 	db 1, DOUBLESLAP
 	db 1, BUBBLEBEAM ;added
+	db 22, GROWTH ;added
 	db 29, LOVELY_KISS ;added
 	db 29, SWEET_KISS ;added
 	db 35, PERISH_SONG
 	db 37, ICE_PUNCH ;added
+	db 40, BODY_SLAM
 	db 43, BELLY_DRUM
 	db 47, NASTY_PLOT ;added
 	db 51, HYDRO_PUMP
@@ -3117,6 +3131,8 @@ EspeonEvosAttacks:
 	db 23, QUICK_ATTACK
 	db 27, PSYBEAM ;added
 	db 30, SWIFT
+	db 31, BITE
+	db 32, TAKE_DOWN
 	db 36, FUTURE_SIGHT ;added
 	db 42, PSYCH_UP
 	db 47, PSYCHIC_M
@@ -3136,6 +3152,7 @@ UmbreonEvosAttacks:
 	db 23, QUICK_ATTACK
 	db 27, PURSUIT
 	db 30, CONFUSE_RAY
+	db 32, TAKE_DOWN
 	db 36, FAINT_ATTACK
 	db 42, MEAN_LOOK
 	db 43, SCREECH
@@ -3168,6 +3185,7 @@ SlowkingEvosAttacks:
 	db 29, DISABLE
 	db 34, HEADBUTT
 	db 43, SWAGGER
+	db 46, AMNESIA
 	db 48, PSYCHIC_M
 	db 50, NASTY_PLOT ;added
 	db 0 ; no more level-up moves
@@ -3552,6 +3570,7 @@ OctilleryEvosAttacks:
 	db 0 ; no more evolutions
 	db 1, WATER_GUN
 	db 1, OCTAZOOKA ;evolution
+	db 1, LOCK_ON
 	db 11, CONSTRICT
 	db 22, PSYBEAM
 	db 22, AURORA_BEAM
@@ -3671,7 +3690,7 @@ PhanpyEvosAttacks:
 	db 12, ABSORB ;added
 	db 15, MAGNITUDE ;added
 	db 17, FLAIL
-	db 25, TAKE_DOWN
+	db 24, TAKE_DOWN
 	db 33, ROLLOUT
 	db 41, ENDURE
 	db 49, DOUBLE_EDGE
@@ -3687,6 +3706,7 @@ DonphanEvosAttacks:
 	db 12, ABSORB ;added
 	db 15, MAGNITUDE ;added
 	db 17, FLAIL
+	db 24, TAKE_DOWN
 	db 28, FURY_ATTACK
 	db 41, RAPID_SPIN
 	db 43, EARTHQUAKE
@@ -3897,8 +3917,8 @@ SuicuneEvosAttacks:
 LarvitarEvosAttacks:
 	db EVOLVE_LEVEL, 30, PUPITAR
 	db 0 ; no more evolutions
-	db 1, BITE
 	db 1, LEER
+	db 1, BITE
 	db 8, SANDSTORM
 	db 12, RAGE ;added
 	db 15, SCREECH
@@ -3913,8 +3933,8 @@ LarvitarEvosAttacks:
 PupitarEvosAttacks:
 	db EVOLVE_LEVEL, 55, TYRANITAR
 	db 0 ; no more evolutions
-	db 1, BITE
 	db 1, LEER
+	db 1, BITE
 	db 1, SANDSTORM
 	db 1, SCREECH
 	db 1, MAGNITUDE ;evolution
@@ -3931,10 +3951,11 @@ PupitarEvosAttacks:
 
 TyranitarEvosAttacks:
 	db 0 ; no more evolutions
-	db 1, BITE
 	db 1, LEER
+	db 1, BITE
 	db 1, SANDSTORM
 	db 1, SCREECH
+	db 1, MAGNITUDE
 	db 8, SANDSTORM
 	db 12, RAGE ;added
 	db 15, SCREECH

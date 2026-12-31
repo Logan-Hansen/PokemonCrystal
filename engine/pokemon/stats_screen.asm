@@ -993,6 +993,7 @@ StatsScreen_placeCaughtLocation:
 StatsScreen_placeCaughtTime:
 	ld a, [wTempMonCaughtTime]
 	and CAUGHT_TIME_MASK
+	ret z
 	rlca
 	rlca
 	dec a

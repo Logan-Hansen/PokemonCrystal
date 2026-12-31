@@ -157,6 +157,7 @@ Other Updates & Changes
 Known Bugs
 --------------------
 Traded NPC pokemon will crash the game when viewing 4th page stats - currently fixed by making all NPC trades as gift pokemon instead
+- Should hopefully be fixed now, believe it was because gift/trades did not have a caught time
 
 Updates to Johto to build on HGSS additions
 --------------------

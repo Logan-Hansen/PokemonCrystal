@@ -5,7 +5,13 @@ SilverCaveOutside_MapScripts:
 	callback MAPCALLBACK_NEWMAP, SilverCaveOutsideFlypointCallback
 
 SilverCaveOutsideFlypointCallback:
+	checkflag ENGINE_FLYPOINT_SILVER_CAVE
+	iftrue .Done
 	setflag ENGINE_FLYPOINT_SILVER_CAVE
+	checkphonecall
+	iftrue .Done
+	specialphonecall SPECIALCALL_MT_SILVER
+.Done:
 	endcallback
 
 MtSilverPokecenterSign:

@@ -174,7 +174,9 @@ These are ideas and unfinished changes. The links here are references for future
 
 - [ ] Add more Officer Jenny encounters, Johto swarms and Team Rocket sidequests featuring Proton, Petrel, Ariana and Archer.
 - [ ] Restore the Safari Zone and Cinnabar Gym. Add a Mr. Fuji sidequest and new Celadon Game Corner prizes, including a Master Ball.
-- [ ] Allow cross-region Fly, let the Name Rater rename traded Pokémon and distinguish TM and HM item balls by color.
+- [X] Allow cross-region Fly after reaching Mt. Silver.
+- [X] Let the Name Rater rename traded Pokémon.
+- [ ] Distinguish TM and HM item balls by color.
 
 <details>
 <summary>Other ideas and technical references</summary>

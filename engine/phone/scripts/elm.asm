@@ -99,3 +99,28 @@ ElmPhoneCallerScript:
 	farwritetext ElmPhoneGotAholdOfSomethingNeatText
 	specialphonecall SPECIALCALL_NONE
 	end
+
+ElmMtSilverCallScript:
+	writetext .Text
+	specialphonecall SPECIALCALL_NONE
+	end
+
+.Text:
+	text "Hello, <PLAY_G>?"
+
+	para "You made it to"
+	line "MT.SILVER!"
+
+	para "PROF.OAK just"
+	line "called me."
+
+	para "You can now FLY"
+	line "between JOHTO"
+	cont "and KANTO!"
+
+	para "Keep scrolling"
+	line "past the last town"
+	cont "on the map."
+
+	para "Take care!"
+	done

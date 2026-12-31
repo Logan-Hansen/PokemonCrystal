@@ -2023,6 +2023,11 @@ PokegearMap:
 	ret
 
 _FlyMap:
+	ld c, SPAWN_MT_SILVER
+	call HasVisitedSpawn
+	and a
+	jp nz, EntireFlyMap
+
 	call ClearBGPalettes
 	call ClearTilemap
 	call ClearSprites

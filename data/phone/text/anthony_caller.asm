@@ -1,10 +1,8 @@
 AnthonyMonAteSomeBerriesText:
 	text "The other day, I"
-	line "was watching my"
+	line "was watching one"
 
-	para "@"
-	text_ram wStringBuffer4
-	text " eat"
+	para "of my #MON eat"
 	line "some BERRIES."
 
 	para "It looked like it"

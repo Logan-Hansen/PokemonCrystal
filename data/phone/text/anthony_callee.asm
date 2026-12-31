@@ -60,13 +60,11 @@ AnthonyGenericText:
 	text "Are your #MON"
 	line "as feisty as ever?"
 
-	para "My @"
-	text_ram wStringBuffer4
-	text " and"
-	line "me--we have energy"
+	para "My #MON and I"
+	line "have energy to"
 
-	para "to burn. We hike"
-	line "up mountains every"
+	para "burn. We hike up"
+	line "mountains every"
 
 	para "day to work out"
 	line "all our energy."

@@ -66,15 +66,13 @@ LizGenericText:
 	line "your #MON?"
 
 	para "Me, I take my"
-	line "@"
-	text_ram wStringBuffer4
-	text " to the"
+	line "#MON to the"
 
 	para "#MON CENTER in"
 	line "VIOLET every day,"
 
-	para "so it's doing just"
-	line "fantastic!"
+	para "so they're doing"
+	line "just fantastic!"
 
 	para "I'm friends with"
 	line "the receptionist!"

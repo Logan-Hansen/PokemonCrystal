@@ -2,9 +2,7 @@ LizMonAlwaysWantsToNuzzleText:
 	text "Oh, you have to"
 	line "hear this."
 
-	para "My @"
-	text_ram wStringBuffer4
-	text " is"
+	para "My partner is"
 	line "so adorable!"
 
 	para "It always wants to"
@@ -263,9 +261,7 @@ LizForgotGossipText:
 LizFawningOverMonText:
 	text "Listen, listen!"
 
-	para "My @"
-	text_ram wStringBuffer4
-	text "…"
+	para "My little darling…"
 	line "it… so pretty…"
 
 	para "and… giggle… so"

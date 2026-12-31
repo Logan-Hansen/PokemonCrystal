@@ -9,9 +9,9 @@ PokemonMansion_MapScripts:
 
 PokemonMansionMewtwoCallback:
 	checkevent EVENT_FOUGHT_MEWTWO
-	iftrue .NoAppear
 	iffalse .CheckBadges
-	sjump .NoAppear
+	checkevent EVENT_POKEMON_MANSION_MEWTWO
+	iftrue .NoAppear
 
 .CheckBadges:
 	readvar VAR_BADGES

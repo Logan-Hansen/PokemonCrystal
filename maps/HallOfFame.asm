@@ -77,8 +77,16 @@ HallOfFameEnterScript:
 .CheckHoOh:
 	setval HO_OH
 	callasm CheckLegendaryCaught
-	iftrue .DoneRespawns
+	iftrue .CheckSuicune
 	clearevent EVENT_TIN_TOWER_ROOF_HO_OH
+
+.CheckSuicune:
+	checkevent EVENT_FOUGHT_SUICUNE
+	iffalse .DoneRespawns
+	setval SUICUNE
+	callasm CheckLegendaryCaught
+	iftrue .DoneRespawns
+	clearevent EVENT_TIN_TOWER_1F_SUICUNE
 
 .DoneRespawns:
 	special HealParty

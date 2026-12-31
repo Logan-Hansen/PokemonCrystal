@@ -1,15 +1,188 @@
-# Pokémon Crystal [![Build Status][ci-badge]][ci]
+# Pokémon Crystal
 
-## See also
+Crystal is the first video game I ever owned, and one I have enjoyed coming back to play for years. My goal with this rom hack is to add quality of life features, increase party diversity (especially early game), and add in events from HG/SS, the manga, and little easter eggs of my own.
 
-- [**FAQ**](FAQ.md)
-- [**Documentation**][docs]
-- [**Wiki**][wiki] (includes [tutorials][tutorials])
-- [**Symbols**][symbols]
+I also wanted more reasons to explore after the Pokémon League, as base Crystal is notorious for falling off after you beat the Elite Four. Viridian Forest, the Seafoam Islands, and Pokémon Mansion are back, and collecting all 16 badges unlocks new battles.
 
-You can find us on [Discord (pret, #pokecrystal)](https://discord.gg/d5dubZ3).
+This is my ROM hack of [pret’s Pokémon Crystal disassembly](https://github.com/pret/pokecrystal). I’ve linked the tutorials and code I used alongside each feature. Some links show the starting point for a change I adapted further.
 
-For other pret projects, see [pret.github.io](https://pret.github.io/).
+[Exploration](#exploration) · [Building a team](#building-a-team) · [Battles](#battles) · [Menus and graphics](#menus-and-graphics) · [Story and postgame](#story-and-postgame) · [Development](#development) · [Roadmap](#roadmap)
+
+## Exploration
+
+A Pokémon that can learn a [field move](https://github.com/pret/pokecrystal/wiki/Allow-Using-a-Field-Move-if-the-Pokemon-Can-Learn-It) can use it outside battle without giving up a move slot. You can also forget HM moves you’ve already taught.
+
+- Get around faster with [Running Shoes](https://github.com/pret/pokecrystal/wiki/Running-Shoes), [repeat Repels](https://github.com/pret/pokecrystal/wiki/Automatically-reuse-Repel), and working [bicycle brakes](https://github.com/pret/pokecrystal/wiki/Tips-and-tricks) on Cycling Road.
+- Night starts at 8 PM, as in HeartGold and SoulSilver. Check the [clock on the pause menu](https://github.com/pret/pokecrystal/wiki/Replace-Menu-Account-with-a-small-clock-in-the-corner-of-the-screen) before hunting for a nighttime encounter.
+- Forests can have [patches of tall grass](https://github.com/pret/pokecrystal/wiki/Allow-tall-grass-in-forests). You can also [Headbutt trees in Kanto](https://github.com/pret/pokecrystal/wiki/Make-the-field-move-Headbutt-work-with-Kanto-trees).
+- [Rock Smash can uncover items](https://github.com/pret/pokecrystal/wiki/Smashing-rocks-has-a-chance-to-contain-items), including fossils you can [revive into Pokémon](https://github.com/pret/pokecrystal/wiki/Reviving-Pok%C3%A9mon-from-Fossils-(Gen-I)).
+- Harvest [multiple items from fruit trees](https://github.com/pret/pokecrystal/wiki/Harvest-multiple-items-from-fruit-trees), store Berries in a [separate Pack pocket](https://github.com/pret/pokecrystal/wiki/Add-a-new-Pack-pocket), and have [Kurt make Poké Balls immediately](https://github.com/pret/pokecrystal/wiki/Kurt-Makes-Pokeballs-Instantly).
+- The Goldenrod [Lottery Corner draws a new number daily](https://github.com/pret/pokecrystal/wiki/Make-the-Lottery-Corner-generate-a-lucky-number-daily-instead-of-weekly).
+
+## Building a team
+
+The starter Poké Balls are color-coded. A [password system](https://github.com/pret/pokecrystal/wiki/Password-system) lets you change the starter choices.
+
+- `KANTO` - switch starters to Bulbasaur, Charmander and Squirtle
+
+### Where to look
+
+These are selected encounters. Time of day can affect what appears. See the full [Johto](data/wild/johto_grass.asm) and [Kanto](data/wild/kanto_grass.asm) tables for levels and encounter rates.
+
+| Location | Pokémon to look for |
+| --- | --- |
+| Route 31 | Misdreavus |
+| Dark Cave | Larvitar at either entrance, Misdreavus on the Violet City side |
+| Route 32 | Mareep in the early stretch of grass |
+| Union Cave | Cubone on 1F, Marill on B1F, Kangaskhan and Rhyhorn on B2F |
+| Routes 33 and 34 | Mankey |
+| Goldenrod Game Corner | Heracross for 800 coins, Chansey for 1,500 |
+| National Park | Scyther by morning or day, Murkrow at night |
+| Routes 35–37 | Houndour at night, Vulpix on Routes 36 and 37 |
+| Burned Tower | Slugma on 1F, Magmar and Houndour in the basement, Misdreavus on both floors |
+| Route 39 | Ponyta |
+| Mt. Mortar | Machop, Mankey, Cubone, Marill and Rhyhorn |
+| Routes 42, 43 and 45 | Mankey on 42, Mareep and Girafarig on 43, Rhyhorn on 45 |
+| Route 27 | Chikorita, Cyndaquil and Totodile |
+| Route 26 | Bulbasaur, Charmander and Squirtle |
+| Silver Cave item rooms | Omastar, Kabutops and Aerodactyl |
+
+Wild Pokémon [vary in level](https://github.com/pret/pokecrystal/wiki/Make-wild-Pok%C3%A9mon-encounter-levels-vary), with higher levels east of Ecruteak and in Kanto. I also changed [swarms](https://github.com/pret/pokecrystal/wiki/Improving-the-Swarm-System), added [another water encounter slot](https://github.com/pret/pokecrystal/wiki/Add-a-new-wild-Pok%C3%A9mon-slot), and adjusted [fishing odds](data/wild/fish.asm) so you hook fewer Magikarp.
+
+### Trade evolutions
+
+Trading still works. If you’re playing solo, check these [alternative evolution methods](data/pokemon/evos_attacks.asm). For a [held-item evolution](https://github.com/pret/pokecrystal/wiki/Evolve-while-holding-an-item), the Pokémon keeps its item when it evolves by leveling up.
+
+| Method | Evolutions |
+| --- | --- |
+| Reach level 36 | Kadabra → Alakazam, Machoke → Machamp, Graveler → Golem, Haunter → Gengar |
+| Level up holding a King’s Rock | Poliwhirl → Politoed, Slowpoke → Slowking |
+| Level up holding a Metal Coat | Onix → Steelix, Scyther → Scizor |
+| Level up holding a Dragon Scale | Seadra → Kingdra |
+| Level up holding an Up-Grade | Porygon → Porygon2 |
+
+### Where to buy items
+
+I expanded [Poké Mart inventories](https://github.com/pret/pokecrystal/wiki/Add-a-new-Mart) to make evolution items easier to find. Highlights from the [shop lists](data/items/marts.asm) include the following.
+
+| Shop | Stock |
+| --- | --- |
+| Goldenrod Department Store, 3F | Leaf Stone, Moon Stone, Sun Stone, King’s Rock, Everstone |
+| Olivine City | Metal Coat |
+| Blackthorn City | Dragon Scale |
+| Celadon Department Store, 4F | Fire, Water, Thunder, Leaf, Moon and Sun Stones, Up-Grade, Metal Coat, King’s Rock, Everstone |
+| Saffron City | DV Maxer, which raises all four DVs to 15 |
+
+### Moves and training
+
+- [TMs are reusable](https://github.com/pret/pokecrystal/wiki/Infinitely-reusable-TMs). When you receive a TM or HM, the game [shows the move’s name](https://github.com/pret/pokecrystal/wiki/Show-move-names-when-you-receive-a-TM-or-HM).
+- Pokémon can [learn moves when they evolve](https://github.com/pret/pokecrystal/wiki/Evolution-moves) and revisit past moves with the [Move Reminder](https://github.com/pret/pokecrystal/wiki/Add-a-Move-Relearner) found in Blackthorn City.
+- After you beat the Elite Four, the Goldenrod Move Tutor is available daily. You can pay with money and buy multiple lessons.
+- Eggs hatch about twice as fast, with a minimum of five cycles. The Day-Care Man stands outside the fence.
+- The Odd Egg has DVs of 15/15/15/15 or a shiny spread of 15/10/10/10. The [gender calculation](https://github.com/pret/pokecrystal/wiki/Modify-existing-gender-formula) also reduces the link between gender and stats.
+- Walking, haircuts and grooming raise happiness faster. The younger Haircut Brother also works Mondays and has better odds of giving a good haircut.
+
+## Battles
+
+Moves still use their type to determine whether they’re physical or special. **Ghost is special, Dark is physical, and Fairy is special.** Charm, Sweet Kiss and Moonlight are Fairy-type moves. There are no damaging Fairy moves yet.
+
+| Mechanic | What changed |
+| --- | --- |
+| Type matchups | Bug hits Fairy for neutral damage. Ghost and Dark hit Steel for neutral damage. |
+| Weather | [Sandstorm raises Rock types’ Special Defense by 50%](https://github.com/pret/pokecrystal/wiki/Make-Sandstorm-raise-the-Special-Defense-of-Rock-type-Pok%C3%A9mon-by-50%25). [Hail](https://github.com/pret/pokecrystal/wiki/Add-Hail-as-a-new-weather-condition) raises Ice types’ Defense by 50%. A [weather icon](https://github.com/pret/pokecrystal/wiki/Show-an-icon-for-the-current-weather) shows the current conditions. |
+| Status | [Frostbite replaces freeze](https://github.com/pret/pokecrystal/wiki/Replace-the-Freeze-status-with-Frostbite). [Grass types are immune to powder and spore moves](https://github.com/pret/pokecrystal/wiki/Grant-Grass-type-Pok%C3%A9mon-immunity-to-Powder-Spore-based-moves), [Twineedle can’t poison Steel types](https://github.com/pret/pokecrystal/wiki/Prevent-Steel%E2%80%90types-from-being-poisoned-by-Twineedle), and Electric types can’t be paralyzed. |
+| New moves | I added Hail and Nasty Plot to the [move list](https://github.com/pret/pokecrystal/wiki/Add-a-new-move) and updated learnsets. |
+| Experience | The game uses [Gen VI experience and Exp. Share mechanics](https://github.com/pret/pokecrystal/wiki/Generation-6-Experience-System). Pokémon [stop gaining experience at level 100](https://github.com/pret/pokecrystal/wiki/Don't-gain-experience-at-level-100). |
+| Trainers | I adjusted trainer DVs, corrected the rival’s weaker later teams, removed the [extra 25% failure chance for AI status moves](https://github.com/pret/pokecrystal/wiki/Remove-the-25%25-failure-chance-for-AI-status-moves), and removed [badge boosts](https://github.com/pret/pokecrystal/wiki/Remove-the-gym-badges-boosts). |
+| Losing a battle | Trainers can [speak after you lose](https://github.com/pret/pokecrystal/wiki/Print-text-when-you-lose-a-trainer-battle). The [money you lose depends on badges and level](https://github.com/pret/pokecrystal/wiki/Lose-money-proportional-to-badges-and-level). |
+
+Outside battle, [poison leaves a Pokémon with 1 HP](https://github.com/pret/pokecrystal/wiki/Survive-poisoning-with-1-HP).
+
+## Menus and graphics
+
+- The [fourth stats page](https://github.com/pret/pokecrystal/wiki/Add-a-fourth-stats-page) shows where, when and at what level you met a Pokémon. [Nayru62’s expanded stats screen](https://github.com/Nayru62/pokecrystal/commit/0d7f56453df33e35d9fa84a6ae2736bdced91a23) adds DVs, Hidden Power and happiness.
+- The [move screen](https://github.com/pret/pokecrystal/wiki/Display-more-information-on-the-move-screen) shows accuracy. The Pokédex can search Pokémon you’ve seen, and [overworld events can display Pokédex entries](https://github.com/pret/pokecrystal/wiki/Splash-a-Pok%C3%A9dex-Entry-from-an-Overworld-Event-(Generation-I)).
+- Bill calls when a box fills up so you can switch boxes. Nurse Joy turns you toward the exit after healing.
+- Choose [instant text](https://github.com/pret/pokecrystal/wiki/Add-a-new-text-scrolling-speed), save without the [artificial delay](https://github.com/pret/pokecrystal/wiki/Remove-the-artificial-save-delay), and hear a [short low-HP warning](https://github.com/pret/pokecrystal/wiki/Short-beeping-noise-for-low-HP). I also simplified the [clock reset](https://github.com/pret/pokecrystal/wiki/Simplify-the-Clock-Reset-Procedure) and changed the [default player names](https://github.com/pret/pokecrystal/wiki/Change-the-default-Player-and-Rival-names).
+- Pokémon have [individual party icons](https://github.com/pret/pokecrystal/wiki/Add-a-new-party-menu-icon) with [species-specific colors](https://github.com/pret/pokecrystal/wiki/Color-party-menu-icons-by-species). [Overworld Pokémon pictures](https://github.com/pret/pokecrystal/wiki/Color-Pok%C3%A9mon-pictures-shown-in-overworld) and [thrown Poké Balls](https://github.com/pret/pokecrystal/wiki/Use-unique-colors-for-each-thrown-Pok%C3%A9-Ball) also use color.
+- The Trainer Card shows [full Gym Leader portraits](https://github.com/pret/pokecrystal/wiki/Show-the-tops-of-leaders-heads-on-the-trainer-card), [colored badges](https://github.com/pret/pokecrystal/wiki/Colored-trainer-card-badges) and a [third page for Kanto badges](https://github.com/pret/pokecrystal/wiki/Add-a-third-trainer-card-page-for-Kanto-badges).
+- Team Rocket has its own [battle transition](https://github.com/pret/pokecrystal/wiki/Add-a-new-battle-transition). Lance’s overworld hair color now matches his portrait.
+
+## Story and postgame
+
+Officer Jenny appears as a [new trainer class](https://github.com/pret/pokecrystal/wiki/Add-a-new-trainer-class) on Route 34. After the League, you can explore the restored areas in Kanto and earn all 16 badges to face stronger Elite Four teams.
+
+<details>
+<summary>Story spoilers and legendary Pokémon locations</summary>
+
+- Giovanni appears in the Radio Tower storyline. After the Elite Four, follow the [GS Ball event](https://github.com/pret/pokecrystal/wiki/Restore-the-GS-Ball-Celebi-Event) and bring Celebi to [Tohjo Falls](maps/TohjoFalls.asm) for a battle inspired by HeartGold and SoulSilver.
+- Raikou and Entei start roaming after the [Suicune battle](maps/TinTower1F.asm). Both are marked as seen so you can track them in the Pokédex.
+- Look for Articuno in the Seafoam Islands, Zapdos outside the Power Plant and Moltres in Silver Cave.
+- Mewtwo appears in [Pokémon Mansion](maps/PokemonMansion.asm) once you have all 16 badges.
+- After battling Mewtwo, look for Mew right where everyone said it was.
+
+</details>
+
+## Development
+
+### Building from source
+
+See [INSTALL.md](INSTALL.md) for tool setup. Its clone command points to the original disassembly. To build this version, use the following commands once the tools are installed.
+
+```sh
+git clone https://github.com/Logan-Hansen/PokemonCrystal.git
+cd PokemonCrystal
+make
+```
+
+### Implementation notes
+
+- **Trainers** — [Expanded trainer parties](https://github.com/pret/pokecrystal/wiki/Allow-more-trainer-parties,-with-individual-DVs,-stat-experience,-nicknames,-variable-teams,-etc) support individual DVs, stat experience, nicknames and team variations. I also corrected [battle grammar for groups like Twins](https://github.com/pret/pokecrystal/wiki/Correct-grammar-for-plural-trainers-like-Twins).
+- **Maps and sprites** — I raised the [object limit](https://github.com/pret/pokecrystal/wiki/Allow-more-than-15-object_events-per-map) from 15 to 17 per map, updated the [outdoor sprite system](https://github.com/pret/pokecrystal/wiki/Improve-the-outdoor-sprite-system) and increased the [space for Pokémon animations](https://github.com/pret/pokecrystal/wiki/Increase-Pok%C3%A9mon-sprite-animation-size).
+- **Engine** — I [expanded the evolution and learnset data limit](https://github.com/pret/pokecrystal/wiki/Expanding-the-limit-of-evo-attacks), [simplified the command queue](https://github.com/pret/pokecrystal/wiki/Reduce-the-command-queue-system-to-just-stone-tables) and [removed a redundant move grammar table](https://github.com/pret/pokecrystal/wiki/Remove-the-redundant-move-grammar-table).
+- **Fixes** — I used pret’s lists of [bugs and glitches](https://github.com/pret/pokecrystal/blob/master/docs/bugs_and_glitches.md#rival2-has-lower-dvs-than-rival1) and [design flaws](https://github.com/pret/pokecrystal/blob/master/docs/design_flaws.md#pic-banks-are-offset-by-pics_fix) to guide fixes. The Electric-type paralysis change adapts the same [status immunity check](https://github.com/pret/pokecrystal/wiki/Prevent-Steel%E2%80%90types-from-being-poisoned-by-Twineedle) used for Twineedle.
+
+### Testing notes
+
+- Recheck the fourth stats page for gifts and NPC trades with missing encounter data. An earlier version could crash here.
+- Check accuracy in the Move Reminder after moving the calculation into the Pokémon menu.
+
+### Credits and resources
+
+Thanks to [pret](https://pret.github.io/) for the disassembly, [documentation][docs], [wiki][wiki] and [tutorials][tutorials], and to [Nayru62](https://github.com/Nayru62/pokecrystal) for the expanded stats screen.
+
+[FAQ](FAQ.md) · [Upstream symbols][symbols] · [Upstream builds][ci] ([badge][ci-badge]) · [pret Discord, #pokecrystal](https://discord.gg/d5dubZ3)
+
+## Roadmap
+
+These are ideas and unfinished changes. The links here are references for future work.
+
+### Pokémon and battles
+
+- [ ] Make room for damaging Fairy moves. Review base stats, evolution moves and egg move compatibility.
+- [ ] Show secondary effect chances on the move screen. Expand the [Pokédex](https://github.com/Nayru62/pokecrystal/commit/1c4befcb98d6d30306b8ba1bd81e263824ac39d3) with learnsets, evolutions, sprites and base stats.
+- [ ] Add a [Kanto tutor](https://github.com/pret/pokecrystal/wiki/Move-Tutor-and-Tutor-Moves) for Generation I transfer moves.
+- [ ] Improve [trainer rematches](https://github.com/pret/pokecrystal/wiki/Improve-the-trainer-rematch-system), add Gym Leader rematches after Red and let players retry uncaught roaming and stationary Pokémon.
+- [ ] Recalculate stat experience at Pokémon Centers as well as when depositing Pokémon.
+
+### Johto and Kanto
+
+- [ ] Add more Officer Jenny encounters, Johto swarms and Team Rocket sidequests featuring Proton, Petrel, Ariana and Archer.
+- [ ] Restore the Safari Zone and Cinnabar Gym. Add a Mr. Fuji sidequest and new Celadon Game Corner prizes, including a Master Ball.
+- [ ] Allow cross-region Fly, let the Name Rater rename traded Pokémon and distinguish TM and HM item balls by color.
+
+<details>
+<summary>Other ideas and technical references</summary>
+
+- **Battle options** — [Experience from catching Pokémon](https://github.com/pret/pokecrystal/wiki/Gain-experience-from-catching-Pok%C3%A9mon), [Set mode or item restrictions](https://github.com/pret/pokecrystal/wiki/Force-Set-battle-style-or-forbid-item-usage-in-battle), [badge-based level caps](https://github.com/pret/pokecrystal/wiki/Level-cap), and [map-specific weather](https://github.com/pret/pokecrystal/wiki/Automatic-battle-weather-on-certain-maps).
+- **Exploration** — [Rocket Hideout spinner tiles](https://github.com/pret/pokecrystal/wiki/Add-spinner-tiles-from-Generation-I-Rocket-Hideout), [Rock Climb](https://github.com/pret/pokecrystal/wiki/Rock-Climb), [safer ledge jumps](https://github.com/pret/pokecrystal/wiki/Disable-jumping-over-ledges-onto-obstacle-tiles-or-NPCs), and better fishing success rates.
+- **Presentation** — [SoupPotato’s sprites](https://github.com/SoupPotato/pokecrystal_SpriteBase/tree/master/gfx/pokemon), [custom Pokédex colors](https://github.com/pret/pokecrystal/wiki/Customizable-Pok%C3%A9dex-Color) and [more nighttime music](https://github.com/pret/pokecrystal/wiki/Add-more-music-that-changes-at-night).
+- **NPCs and items** — [Item gifts](https://github.com/pret/pokecrystal/wiki/Adding-an-NPC-that-gives-you-an-item), a [tradeback NPC](https://github.com/pret/pokecrystal/wiki/adding-a-tradeback-npc), and a way to obtain Mystery Gift decorations through a vendor or Mom’s purchases.
+- **Engine** — [Larger tilesets](https://github.com/pret/pokecrystal/wiki/Expand-tilesets-from-192-to-255-tiles), caught levels above 63, shared sine-wave code and a shiny calculation independent of DVs.
+
+I tried [battle palettes based on time and environment](https://github.com/pret/pokecrystal/wiki/Create-Battle-Palettes-for-Different-Times-of-Day-and-Environments) and left them out because of a visual glitch at the start of battle and the darker colors.
+
+</details>
 
 [docs]: https://pret.github.io/pokecrystal/
 [wiki]: https://github.com/pret/pokecrystal/wiki
@@ -17,234 +190,3 @@ For other pret projects, see [pret.github.io](https://pret.github.io/).
 [symbols]: https://github.com/pret/pokecrystal/tree/symbols
 [ci]: https://github.com/pret/pokecrystal/actions
 [ci-badge]: https://github.com/pret/pokecrystal/actions/workflows/main.yml/badge.svg
-
-
-Completed Tutorials
---------------------
-
-How to add a new...
-- [X] [Unique icons for each pokemon](https://github.com/pret/pokecrystal/wiki/Add-a-new-party-menu-icon)
-- [X] [Pack pocket for berries](https://github.com/pret/pokecrystal/wiki/Add-a-new-Pack-pocket)
-- [X] [Mart (with new dialog and more items)](https://github.com/pret/pokecrystal/wiki/Add-a-new-Mart)
-     - Notable inclusions are:
-        - Goldenrod City 3rd floor sells Leaf, Moon, and Sun stones along with Kings Rock
-        - Olivine City sells Metal Coat
-        - Blackthorn City sells Dragon Scale
-        - Celadon 4th floor carries all evolution items except Dragon Scale
-        - Saffron City sells the DV Maxer (raises all DVs to 15)
-- [X] [New battle transition for team rocket](https://github.com/pret/pokecrystal/wiki/Add-a-new-battle-transition)
-- [X] [Additional wild pokemon slot for water (memory overfilled if did grass too)](https://github.com/pret/pokecrystal/wiki/Add-a-new-wild-Pok%C3%A9mon-slot)
-- [X] [Instant text speed option](https://github.com/pret/pokecrystal/wiki/Add-a-new-text-scrolling-speed)
-- [X] [Allow more than 15 object events per map - I increased to 17](https://github.com/pret/pokecrystal/wiki/Allow-more-than-15-object_events-per-map)
-- [X] [Trainer class](https://github.com/pret/pokecrystal/wiki/Add-a-new-trainer-class)
-- [X] [4th Pokemon info page - show caught location/time and level met at](https://github.com/pret/pokecrystal/wiki/Add-a-fourth-stats-page)
-    - [X] [expanded stats screen page - shows DVs, hidden power, happiness](https://github.com/Nayru62/pokecrystal/commit/0d7f56453df33e35d9fa84a6ae2736bdced91a23)
-- [ ] [New Move (up to 255)](https://github.com/pret/pokecrystal/wiki/Add-a-new-move)
-- [ ] [New Move tutor and tutor moves](https://github.com/pret/pokecrystal/wiki/Move-Tutor-and-Tutor-Moves)
-- [ ] [NPC to give you items](https://github.com/pret/pokecrystal/wiki/Adding-an-NPC-that-gives-you-an-item)
-- [ ] [additional pokedex functionality - movesets, evolutions, sprites,base stats, etc](https://github.com/Nayru62/pokecrystal/commit/1c4befcb98d6d30306b8ba1bd81e263824ac39d3)
-      
-How to edit the...
-- [X] [default player name options](https://github.com/pret/pokecrystal/wiki/Change-the-default-Player-and-Rival-names)
-      
-Upgrades to existing features
-- [X] [icons colored by species](https://github.com/pret/pokecrystal/wiki/Color-party-menu-icons-by-species)
-- [X] [Color Pokemon pictures shown in the overworld](https://github.com/pret/pokecrystal/wiki/Color-Pok%C3%A9mon-pictures-shown-in-overworld)
-- [X] [Allow more trainer parties, individual DVs, stat experience, nicknames, variable teams, etc](https://github.com/pret/pokecrystal/wiki/Allow-more-trainer-parties,-with-individual-DVs,-stat-experience,-nicknames,-variable-teams,-etc)
-- [X] [correct grammar for plural trainers](https://github.com/pret/pokecrystal/wiki/Correct-grammar-for-plural-trainers-like-Twins)
-- [X] [top of gym leader heads back on trainer card](https://github.com/pret/pokecrystal/wiki/Show-the-tops-of-leaders-heads-on-the-trainer-card)
-- [X] [colored badges on trainer card](https://github.com/pret/pokecrystal/wiki/Colored-trainer-card-badges)
-- [X] [remove artificial save delay](https://github.com/pret/pokecrystal/wiki/Remove-the-artificial-save-delay)
-- [X] [GS Ball event on after elite four](https://github.com/pret/pokecrystal/wiki/Restore-the-GS-Ball-Celebi-Event)
-- [X] [multiple fruit from trees](https://github.com/pret/pokecrystal/wiki/Harvest-multiple-items-from-fruit-trees)
-- [X] [Kurt doesn't make you wait to get balls made](https://github.com/pret/pokecrystal/wiki/Kurt-Makes-Pokeballs-Instantly)
-- [X] [3rd page for Kanto Badges](https://github.com/pret/pokecrystal/wiki/Add-a-third-trainer-card-page-for-Kanto-badges)
-- [X] [Fixed Gender calculation to be fair in stats to both](https://github.com/pret/pokecrystal/wiki/Modify-existing-gender-formula)
-- [X] [Make wild encounters vary in level](https://github.com/pret/pokecrystal/wiki/Make-wild-Pok%C3%A9mon-encounter-levels-vary)
-- [X] [improve outdoor sprite system](https://github.com/pret/pokecrystal/wiki/Improve-the-outdoor-sprite-system)
-- [X] [Show icon for current weather](https://github.com/pret/pokecrystal/wiki/Show-an-icon-for-the-current-weather)
-- [X] [Unique colors for each thrown pokeball](https://github.com/pret/pokecrystal/wiki/Use-unique-colors-for-each-thrown-Pok%C3%A9-Ball)
-- [X] [Steel type can't be poisoned by twineedle](https://github.com/pret/pokecrystal/wiki/Prevent-Steel%E2%80%90types-from-being-poisoned-by-Twineedle)
-- [X] [Electric types can't be paralyzed](https://github.com/pret/pokecrystal/wiki/Prevent-Steel%E2%80%90types-from-being-poisoned-by-Twineedle)
-- [X] [Expanding the limit of evo attacks](https://github.com/pret/pokecrystal/wiki/Expanding-the-limit-of-evo-attacks)
-- [X] [Short beeping noise for low HP](https://github.com/pret/pokecrystal/wiki/Short-beeping-noise-for-low-HP)
-      
-Removing features
-- [X] [Remove AI 25% chance faliure for status moves](https://github.com/pret/pokecrystal/wiki/Remove-the-25%25-failure-chance-for-AI-status-moves)
-- [X] [Remove Badge Boosts](https://github.com/pret/pokecrystal/wiki/Remove-the-gym-badges-boosts)
-- [X] [Reduce the command queue system to just stone tables](https://github.com/pret/pokecrystal/wiki/Reduce-the-command-queue-system-to-just-stone-tables)
-- [X] [Remove redudant move grammar table](https://github.com/pret/pokecrystal/wiki/Remove-the-redundant-move-grammar-table)
-      
-features from different generations
-- [X] [Don't gain experience at level 100](https://github.com/pret/pokecrystal/wiki/Don't-gain-experience-at-level-100)
-- [X] [Lose money proportional to badges and level](https://github.com/pret/pokecrystal/wiki/Lose-money-proportional-to-badges-and-level)
-- [X] [surviving poison with 1 HP](https://github.com/pret/pokecrystal/wiki/Survive-poisoning-with-1-HP)
-- [X] [Show move names when you receive a TM or HM](https://github.com/pret/pokecrystal/wiki/Show-move-names-when-you-receive-a-TM-or-HM)
-- [X] [Infinitely reusable TMs](https://github.com/pret/pokecrystal/wiki/Infinitely-reusable-TMs)
-- [X] [Automatically reuse Repel](https://github.com/pret/pokecrystal/wiki/Automatically-reuse-Repel)
-- [X] [Learn moves upon evolution](https://github.com/pret/pokecrystal/wiki/Evolution-moves)
-- [X] [Running Shoes](https://github.com/pret/pokecrystal/wiki/Running-Shoes)
-- [X] [Make Pokedex seen from overworld event](https://github.com/pret/pokecrystal/wiki/Splash-a-Pok%C3%A9dex-Entry-from-an-Overworld-Event-(Generation-I))
-- [X] [Smashing rocks has a chance to contain items](https://github.com/pret/pokecrystal/wiki/Smashing-rocks-has-a-chance-to-contain-items)
-- [X] [Grass type immunity to powder/spore-based moves](https://github.com/pret/pokecrystal/wiki/Grant-Grass-type-Pok%C3%A9mon-immunity-to-Powder-Spore-based-moves)
-- [X] [Forest biome that allows for tall grass instead of cave style battles](https://github.com/pret/pokecrystal/wiki/Allow-tall-grass-in-forests)
-- [X] [Move Reminder](https://github.com/pret/pokecrystal/wiki/Add-a-Move-Relearner)
-- [X] [Make Sandstorm raise the special defense of rock type pokemon by 50%](https://github.com/pret/pokecrystal/wiki/Make-Sandstorm-raise-the-Special-Defense-of-Rock-type-Pok%C3%A9mon-by-50%25)
-- [X] [Add hail as a new weather condition](https://github.com/pret/pokecrystal/wiki/Add-Hail-as-a-new-weather-condition)
-- [X] Make hail boost DEF of Ice type pokemon by 50%
-- [X] Ghost and Dark hit Steel for normal effectiveness to match Gen 6 and on Type Matchups
-- [X] [Gen 6 EXP and EXP SHARE](https://github.com/pret/pokecrystal/wiki/Generation-6-Experience-System)
-- [X] [Revive pokemon from fossils](https://github.com/pret/pokecrystal/wiki/Reviving-Pok%C3%A9mon-from-Fossils-(Gen-I))
-- [X] [Replace Freeze with Frostbite](https://github.com/pret/pokecrystal/wiki/Replace-the-Freeze-status-with-Frostbite)
-- [X] Morn/Day/Night timing now matches hgss (night starts at 8 instead of 6pm)
-- [X] Added the move nasty plot
-- [X] Adding in the Fairy type as a Special type
-    - Bug is neutral vs fairy instead of fairy resisting
-  [ ] still need to add in offensive fairy type moves
-    - Only have room for 1 additional move, so will need to remove some and combine redudant to make room for them
---------------------
-Other Updates & Changes
---------------------
-- [X] Starter Pokeballs now color coded - no more guess and check to decide!
-- [X] Ghost type is now Special and Dark is now Physical
-- [X] [Improved swarm system](https://github.com/pret/pokecrystal/wiki/Improving-the-Swarm-System)
-- [X] Updated sprite and graphics for Lance so his walking sprite matches his pictured hair color
-- [X] ~~[Battle palettes for different times of day and environments - not compatible with some features](https://github.com/pret/pokecrystal/wiki/Create-Battle-Palettes-for-Different-Times-of-Day-and-Environments)~~ Decided not to implement, it glitches a little as the battle starts and I don't think the darker color palette actually looks good.
-- [X] [Allow field moves if the pokemon can learn it](https://github.com/pret/pokecrystal/wiki/Allow-Using-a-Field-Move-if-the-Pokemon-Can-Learn-It)
-    - [X] Since you don't have to know the HM, lets make it easier to forget the ones you have learned!
-- [X] Trade evolutions that require item now evolve when level up holding that item, or can still trade while holding
-- [X] Trade evolutions by level - 36 for Haunter, Machoke, Graveler, and Kadabra. Can also still trade to evolve early
-- [X] odd egg has decent dvs - will either be 15/15/15/15 or 15/10/10/10 Shiny
-- [X] daycare man appears outside the fence
-- [X] Slight buff to some trainer types (and fix Rival getting weaker DVs in some fights)
-- [X] Goldenrod Move Tutor now there every day once you beat elite four, allows unlimited purchases, and charges money instead of coins
-- [X] Nurse joy turns you to face the other way when done
-- [X] Haircuts and grooming now twice as effective at raising happiness. Younger brother also now has 40/30/30 chances for better haircuts instead of 60/30/10 and works mondays
-- [X] Walking raised happiness twice as fast -> now 2 happiness every other step cycle
-- [X] Increased wild pokemon levels for everything east of Ecruteak
-- [X] Pokedex can search for seen, instead of only caught, pokemon
-- [X] Bill calls to switch boxes when one is full
-- [X] [Print text when you lose a trainer battle](https://github.com/pret/pokecrystal/wiki/Print-text-when-you-lose-a-trainer-battle)
-- [X] Slightly improved fishing odds of getting something other than a magikarp
-- [X] [Lottery corner gives lucky number daily instead of weekly](https://github.com/pret/pokecrystal/wiki/Make-the-Lottery-Corner-generate-a-lucky-number-daily-instead-of-weekly)
-- [X] [Show clock on pause menu](https://github.com/pret/pokecrystal/wiki/Replace-Menu-Account-with-a-small-clock-in-the-corner-of-the-screen)
-- [X] [Password system to change starter options](https://github.com/pret/pokecrystal/wiki/Password-system)
-- [X] Speed up egg hatch rates (twice as fast for everything w/ min of 5 cycles)
-- [ ] [Display more information on move screen](https://github.com/pret/pokecrystal/wiki/Display-more-information-on-the-move-screen)
-    - [X] Shows accuracy - will need to double check it didn't break the move reminder, had to move function from move_reminder to mon_menu to get accuracy to calculate out of 100 instead of 256
-    - [ ] Show effect likelyhood
-- [ ] Updated movesets for Pokemon
-    - [ ] Improved egg move options (check that all are possible)
-    - [ ] More evolution move options
-    - [X] Hail and other new moves added to learnsets
-- [ ] Gen 1 transfer moves with tutor in Kanto
-- [ ] Base stat changes to rebalance and increase usability
-- [ ] Stat exp updated when you use pokecenter as well as box
-- [ ] Name rater can change traded pokemon names
-- [ ] Can fly anywhere from either region
-- [ ] Color TM/HMs when in overworld pokeball to help people know which items are worth going after
-- [X] Rematch parties Elite 4 once you have all 16 badges
-- [ ] Rematch parties for Gym leaders after beating Red
-- [ ] [improve trainer rematch system](https://github.com/pret/pokecrystal/wiki/Improve-the-trainer-rematch-system)
-- [ ] Roaming pokemon reset after beating the E4 if you have not caught them
-- [ ] Stationary pokemon can be fought again as well
-- [X] Officer Jenny now added as a trainer type, currently one on Route 34
-- [ ] Add more officers to Johto and Kanto
-- [X] Conversation with Giovanni in the Radio Tower
-- [X] Celebi event from HGSS to fight Giovanni and stop his return
-- [X] Entei and Raikou don't start roaming until after Suicune fight, but pokedex marks as seen to make easier to track
-
-Known Bugs
---------------------
-Traded NPC pokemon will crash the game when viewing 4th page stats - currently fixed by making all NPC trades as gift pokemon instead
-- Should hopefully be fixed now, believe it was because gift/trades did not have a caught time
-
-Updates to Johto to build on HGSS additions
---------------------
-- [ ] Add in Rocket Admins (Proton, Petrel, Ariana and Archer), additional Rocket sidequests, and perhaps Giovanni?
-- [X] Early grass on Route 32 (instead of having to put Mareep in route 31)
-- [ ] More swarms that focus on Johto pokemon avaliability
-
-
-Updates to Kanto to make it feel less empty
---------------------
-- [X] Increased wild pokemon levels to stay a challenge
-- [ ] Safari Zone back
-- [X] Viridian Forest back
-- [X] Seafoam Island(s) added
-- [X] Pokemon Mansion restored
-- [ ] Cinnabar Gym restored
-- [ ] master ball and other new prizes in Celadon Game Corner
-- [ ] Mr. Fuji sidequest
-- [X] [Headbutt works on Kanto trees](https://github.com/pret/pokecrystal/wiki/Make-the-field-move-Headbutt-work-with-Kanto-trees)
-
-Pokemon Availability
---------------------
-- [X] Standard Crystal avaliability 
-    - [X] johto_grass areas
-    - [X] kanto_grass areas
-    - [X] johto_water areas
-    - [X] kanto_water areas
-    - [X] swarm_grass areas
-    - [X] swarm_water areas
-
-- [X] Not avaliable in Crystal normally
-    - [X] Vulpix - route 36, and 37
-    - [X] Mankey - route 33, to give fighting type options before goldenrod and route 42 to match gold
-    - [X] Mareep - Route 32, 42, and 43 just like gold/silver.
-    - [X] Remoraid - route 44
-    - [X] Girafarig - route 43 like gold/silver
-    - [X] Kanto starters - route 26 grass (past Tohjo Falls and closer to champion road)
-        - Bulbasaur also in Viridian Forest, which is back!
-    - [X] Johto starters - route 27 grass (will have to get past Tohjo Falls)
-    - [X] Kanto fossils - Kabutops, Omastar and Aerodactyl in Silver Cave, fossils in rock smash to get earlier
-    - [X] Kanto legendaries (as static encounters)
-        - Articuno in Seafoam Islands
-        - Moltres in Silver Cave
-        - Zapdos next to Power Plant
-        - Mewtwo Pokemon Mansion after you have 16 badges
-        - Mew right where everyone said it always was, after you fought Mewtwo
-
-- [X] Improved availability of pokemon in the Johto region
-    - [X] Murkrow - national park at night, and Yanma swarm at night
-    - [X] Houndour - route 36, 37 and burned tower basement night 
-    - [X] Misdreavus - burned tower at night
-    - [X] Slugma - burned tower basement M/D/N
-    - [X] Larvitar - 10% chance M/D/N in Dark cave
-    - [X] Marill and Cubone in Union Cave
-    - [X] Machop on route 34 so you don't have to trade for one
-    - [X] Heracross and Chansey replace cubone and wobuffet in game corner
-    - [X] Rare chance for Scyther in National park M/D
-    - [X] Magmar back in the burned tower liked gold/silver
-    - [X] Ponyta on route 39 M/D/N
-    - [X] Kangaskhan and Rhyhorn added to Union Cave B2F M/D
-    - [X] Rhyhorn on route 45 M/D as well
-
-
-Miscellaneous
-- [X] [Simplified Clock Reset](https://github.com/pret/pokecrystal/wiki/Simplify-the-Clock-Reset-Procedure)
-- [X] [Tips and Tricks](https://github.com/pret/pokecrystal/wiki/Tips-and-tricks)
-    - [X] can use brakes while biking on cycling road
-- [X] [Fix bugs and glitches](https://github.com/pret/pokecrystal/blob/master/docs/bugs_and_glitches.md#rival2-has-lower-dvs-than-rival1)
-- [X] [Fix design flaws(all except for the two below as of 3.10.24)](https://github.com/pret/pokecrystal/blob/master/docs/design_flaws.md#pic-banks-are-offset-by-pics_fix)
-    - [ ] 6-bit caught level only records up to 63, fix by only using 1 bit for morning/day | night to free up a bit for level
-    - [ ] Identical sine wave code and data is repeated 5 times
-- [X] [increase pokemon sprite animation size](https://github.com/pret/pokecrystal/wiki/Increase-Pok%C3%A9mon-sprite-animation-size)
-
-Feature I may add at some point
-- [ ] [Gain exp from catching](https://github.com/pret/pokecrystal/wiki/Gain-experience-from-catching-Pok%C3%A9mon)
-- [ ] [Add Gen 1 style Rocket Hideout spinner tiles](https://github.com/pret/pokecrystal/wiki/Add-spinner-tiles-from-Generation-I-Rocket-Hideout)
-- [ ] [Expand tilesets from 192 to 255 tiles](https://github.com/pret/pokecrystal/wiki/Expand-tilesets-from-192-to-255-tiles)
-- [ ] [Update some of the sprites to use SoupPotato's improved and redesigned sprites](https://github.com/SoupPotato/pokecrystal_SpriteBase/tree/master/gfx/pokemon)
-- [ ] [Customizable pokedex colors](https://github.com/pret/pokecrystal/wiki/Customizable-Pok%C3%A9dex-Color)
-- [ ] [Force set battle style or forbid item usage in battle](https://github.com/pret/pokecrystal/wiki/Force-Set-battle-style-or-forbid-item-usage-in-battle)
-- [ ] [Rock Climb as HM08](https://github.com/pret/pokecrystal/wiki/Rock-Climb)
-- [ ] [Automatic battle weather on certain maps](https://github.com/pret/pokecrystal/wiki/Automatic-battle-weather-on-certain-maps)
-- [ ] [Disable jumping over ledges onto obstacle tiles](https://github.com/pret/pokecrystal/wiki/Disable-jumping-over-ledges-onto-obstacle-tiles-or-NPCs)
-- [ ] Way to obtain mystery gift only items - possibly decoration vendor in goldenrod, or improved purchases by mom when you earn enough money
-- [ ] [Tradeback NPC](https://github.com/pret/pokecrystal/wiki/adding-a-tradeback-npc)
-- [ ] [Add more music that changes at night](https://github.com/pret/pokecrystal/wiki/Add-more-music-that-changes-at-night)
-- [ ] [Evolve while holding an item](https://github.com/pret/pokecrystal/wiki/Evolve-while-holding-an-item)
-- [ ] [Level Caps as you get gym badges - (maybe)](https://github.com/pret/pokecrystal/wiki/Level-cap)
-- [ ] Fishing has increased success rate
-- [ ] Change shiny formula to not be dependent on DVs or be more common

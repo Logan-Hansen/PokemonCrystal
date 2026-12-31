@@ -85,8 +85,38 @@ HallOfFameEnterScript:
 	iffalse .CheckCelebi
 	setval SUICUNE
 	callasm CheckLegendaryCaught
-	iftrue .CheckCelebi
+	iftrue .CheckRaikou
 	clearevent EVENT_TIN_TOWER_1F_SUICUNE
+
+.CheckRaikou:
+	; Skip if still roaming or already caught.
+	readmem wRoamMon1Species
+	iftrue .CheckEntei
+	setval RAIKOU
+	callasm CheckLegendaryCaught
+	iftrue .CheckEntei
+
+	; Restore Raikou on Route 42.
+	loadmem wRoamMon1Species, RAIKOU
+	loadmem wRoamMon1Level, 40
+	loadmem wRoamMon1MapGroup, GROUP_ROUTE_42
+	loadmem wRoamMon1MapNumber, MAP_ROUTE_42
+	loadmem wRoamMon1HP, 0
+
+.CheckEntei:
+	; Skip if still roaming or already caught.
+	readmem wRoamMon2Species
+	iftrue .CheckCelebi
+	setval ENTEI
+	callasm CheckLegendaryCaught
+	iftrue .CheckCelebi
+
+	; Restore Entei on Route 37.
+	loadmem wRoamMon2Species, ENTEI
+	loadmem wRoamMon2Level, 40
+	loadmem wRoamMon2MapGroup, GROUP_ROUTE_37
+	loadmem wRoamMon2MapNumber, MAP_ROUTE_37
+	loadmem wRoamMon2HP, 0
 
 .CheckCelebi:
 	checkevent EVENT_GOT_GS_BALL_FROM_GOLDENROD_POKEMON_CENTER

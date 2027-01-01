@@ -102,6 +102,23 @@ Moves still use their type to determine whether they’re physical or special. *
 
 Outside battle, [poison leaves a Pokémon with 1 HP](https://github.com/pret/pokecrystal/wiki/Survive-poisoning-with-1-HP).
 
+### Experience scaling
+
+Experience is calculated individually for each Pokémon, including those benefiting from Exp. Share. Lower-level Pokémon gain additional experience to help them catch up, while overleveled Pokémon receive diminishing returns to encourage team rotation and maintain difficulty without introducing hard level caps.
+
+| Level relative to opponent | Before first League victory | Postgame |
+|---|---:|---:|
+| 15+ levels below | 200% | 200% |
+| 10–14 levels below | 150% | 150% |
+| 5–9 levels below | 125% | 125% |
+| Within 4 levels | 100% | 100% |
+| 5–7 levels above | 75% | 100% |
+| 8–10 levels above | 50% | 100% |
+| 11–14 levels above | 25% | 100% |
+| 15+ levels above | 12.5% | 100% |
+
+These modifiers stack with existing experience bonuses. Exp. Share retains its 50% rate for nonparticipants. After entering the Hall of Fame for the first time, all experience penalties are permanently removed while catch-up bonuses remain active.
+
 ## Menus and graphics
 
 - The [fourth stats page](https://github.com/pret/pokecrystal/wiki/Add-a-fourth-stats-page) shows where, when and at what level you met a Pokémon. [Nayru62’s expanded stats screen](https://github.com/Nayru62/pokecrystal/commit/0d7f56453df33e35d9fa84a6ae2736bdced91a23) adds DVs, Hidden Power and happiness.

@@ -7071,6 +7071,7 @@ GiveExperiencePoints:
 	ld a, [hl]
 	cp LUCKY_EGG
 	call z, BoostExp
+	call ScaleExpByLevel
 	ldh a, [hQuotient + 3]
 	ld [wStringBuffer2 + 1], a
 	ldh a, [hQuotient + 2]
@@ -7318,6 +7319,68 @@ GiveExperiencePoints:
 
 .done
 	jp ResetBattleParticipants
+
+ScaleExpByLevel:
+	ld a, MON_LEVEL
+	call GetPartyParamLocation
+	ld a, [wEnemyMonLevel]
+	sub [hl]
+	jr c, .ahead
+
+	; Catch-up bonuses always apply.
+	cp 5
+	ret c
+	ld b, 10 ; 125%
+	cp 10
+	jr c, .scale
+	ld b, 12 ; 150%
+	cp 15
+	jr c, .scale
+	ld b, 16 ; 200%
+	jr .scale
+
+.ahead
+	cpl
+	inc a
+	cp 5
+	ret c
+
+	; Remove EXP penalties after the first League victory.
+	ld hl, wEventFlags + (EVENT_BEAT_ELITE_FOUR / 8)
+	bit EVENT_BEAT_ELITE_FOUR % 8, [hl]
+	ret nz
+
+	ld b, 6 ; 75%
+	cp 8
+	jr c, .scale
+	ld b, 4 ; 50%
+	cp 11
+	jr c, .scale
+	ld b, 2 ; 25%
+	cp 15
+	jr c, .scale
+	ld b, 1 ; 12.5%
+
+.scale
+	; The EXP result is already in hMultiplicand.
+	; Multiply by B eighths.
+	ld a, b
+	ldh [hMultiplier], a
+	call Multiply
+	ld a, 8
+	ldh [hDivisor], a
+	ld b, 4
+	call Divide
+
+	; Award at least 1 EXP.
+	ldh a, [hQuotient + 2]
+	ld b, a
+	ldh a, [hQuotient + 3]
+	or b
+	ret nz
+	inc a
+	ldh [hQuotient + 3], a
+	ret
 
 BoostExp:
 ; Multiply experience by 1.5x

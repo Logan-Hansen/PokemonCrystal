@@ -4,7 +4,7 @@
 	;   hp  atk  def  spd  sat  sdf
 	;	65,  95,  75,  85,  55,  55
 	db WATER, POISON ; type
-	db 45 ; catch rate
+	db 90 ; catch rate
 	db 100 ; base exp
 	db NO_ITEM, NO_ITEM ; items
 	db GENDER_F50 ; gender ratio

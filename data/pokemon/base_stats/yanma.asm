@@ -4,7 +4,7 @@
 	;   hp  atk  def  spd  sat  sdf
 	;	65,  65,  45,  95,  75,  45
 	db BUG, FLYING ; type
-	db 75 ; catch rate
+	db 120 ; catch rate
 	db 147 ; base exp
 	db NO_ITEM, NO_ITEM ; items
 	db GENDER_F50 ; gender ratio

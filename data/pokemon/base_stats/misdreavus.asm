@@ -4,7 +4,7 @@
 	;   hp  atk  def  spd  sat  sdf
 	;	60,  60,  60,  85,  85,  85
 	db GHOST, GHOST ; type
-	db 45 ; catch rate
+	db 120 ; catch rate
 	db 147 ; base exp
 	db NO_ITEM, SPELL_TAG ; items
 	db GENDER_F50 ; gender ratio

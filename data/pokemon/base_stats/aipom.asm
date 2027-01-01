@@ -4,7 +4,7 @@
 	;   hp  atk  def  spd  sat  sdf
 	;	55,  70,  55,  85,  40,  55
 	db NORMAL, NORMAL ; type
-	db 45 ; catch rate
+	db 190 ; catch rate
 	db 94 ; base exp
 	db NO_ITEM, NO_ITEM ; items
 	db GENDER_F50 ; gender ratio

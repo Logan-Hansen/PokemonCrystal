@@ -4,7 +4,7 @@
 	;   hp  atk  def  spd  sat  sdf
 	;   35,  35,  35,  35,  35,  35
 	db FIGHTING, FIGHTING ; type
-	db 75 ; catch rate
+	db 120 ; catch rate
 	db 91 ; base exp
 	db NO_ITEM, NO_ITEM ; items
 	db GENDER_F0 ; gender ratio

@@ -49,6 +49,16 @@ BattleCommand_Thief:
 	jr .stole
 
 .enemy
+	; Block theft by NPC trainers.
+	; Keep wild and link battles unchanged.
+	ld a, [wLinkMode]
+	and a
+	jr nz, .cansteal
+	ld a, [wBattleMode]
+	cp TRAINER_BATTLE
+	ret z
+
+.cansteal
 
 ; The enemy can't already have an item.
 

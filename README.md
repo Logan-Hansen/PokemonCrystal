@@ -177,6 +177,7 @@ These are ideas and unfinished changes. The links here are references for future
   Active roaming Pokémon retain their progress, and previously caught legendary Pokémon will not respawn.
   NOTE: If you trade a legendary to the game it will count as caught, and you will only have one attempt on that legendary now.
 - [X] Recalculate stat experience at Pokémon Centers.
+- [ ] Battle tower parties don't account for changes to learnsets, base PP values, or other changes.
 
 ### Johto and Kanto
 

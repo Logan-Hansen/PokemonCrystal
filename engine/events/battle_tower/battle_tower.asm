@@ -370,9 +370,24 @@ ReadBTTrainerParty:
 	pop af
 	dec a
 	and a
+;	jr nz, .otpartymon_loop   ; replacing these to automate PP calculation, will override any incorrect values
+;	ld a, -1
+;	ld [bc], a
+;	ret
 	jr nz, .otpartymon_loop
 	ld a, -1
 	ld [bc], a
+
+	; Refresh Battle Tower PP from the current move data.
+	ld hl, wOTPartyMon1Moves
+	ld de, wOTPartyMon1PP
+	predef FillPP
+	ld hl, wOTPartyMon2Moves
+	ld de, wOTPartyMon2PP
+	predef FillPP
+	ld hl, wOTPartyMon3Moves
+	ld de, wOTPartyMon3PP
+	predef FillPP
 	ret
 
 ValidateBTParty: ; unreferenced

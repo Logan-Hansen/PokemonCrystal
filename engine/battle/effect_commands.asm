@@ -3938,29 +3938,25 @@ BattleCommand_BurnTarget:
 	ret
 
 Defrost:
-	ld a, [hl]
-	and 1 << FRZ
+	bit FRZ, [hl]
 	ret z
-
-	xor a
-	ld [hl], a
-
-	ldh a, [hBattleTurn]
-	and a
-	ld a, [wCurOTMon]
-	ld hl, wOTPartyMon1Status
-	jr z, .ok
-	ld hl, wPartyMon1Status
-	ld a, [wCurBattleMon]
-.ok
-
-	call GetPartyLocation
-	xor a
-	ld [hl], a
+	res FRZ, [hl]
 	call UpdateOpponentInParty
+
+	; Restore the opponent's Special Attack after curing frostbite.
+	call BattleCommand_SwitchTurn
+	call RecalcStatsAfterDefrost
+	call BattleCommand_SwitchTurn
 
 	ld hl, DefrostedOpponentText
 	jp StdBattleTextbox
+
+RecalcStatsAfterDefrost:
+	ldh a, [hBattleTurn]
+	and a
+	jp z, CalcPlayerStats
+	jp CalcEnemyStats
+
 
 BattleCommand_FreezeTarget:
 	xor a
@@ -6248,6 +6244,7 @@ BattleCommand_Defrost:
 	res FRZ, [hl]
 
 .done
+	call RecalcStatsAfterDefrost
 	call RefreshBattleHuds
 	ld hl, WasDefrostedText
 	jp StdBattleTextbox

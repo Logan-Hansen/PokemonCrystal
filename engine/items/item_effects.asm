@@ -1187,6 +1187,12 @@ DvMaxerEffect:
 	inc hl
 	ld [hl], $aa
 	call UpdateStatsAfterItem
+
+	; Cap current HP at the new maximum without healing.
+	call LoadMaxHPIntoBuffer1
+	ld de, 0
+	call RestoreHealth
+
 	ld hl, .CoatText
 
 .done

@@ -80,7 +80,9 @@ MartAzalea:
 	db -1 ; end
 
 MartCianwood:
-	db 6 ; # items
+	db 8 ; # items
+	db POKE_BALL
+	db GREAT_BALL
 	db POTION
 	db SUPER_POTION
 	db HYPER_POTION

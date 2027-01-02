@@ -1505,7 +1505,7 @@ BeautyGroup:
 	; BEAUTY (17) Route 38
 	db "OLIVIA@", TRAINERTYPE_NORMAL
 	db 24, CORSOLA
-	db 25, PERSIAN
+	db 25, ESPEON
 	db -1 ; end
 
 PokemaniacGroup:
@@ -2420,7 +2420,7 @@ SwimmerFGroup:
 SailorGroup:
 	; SAILOR (1) Route 39
 	db "EUGENE@", TRAINERTYPE_NORMAL
-	db 24, POLIWHIRL
+	db 25, POLIWHIRL
 	db 25, FURRET
 	db 25, MANTINE
 	db -1 ; end
@@ -3386,7 +3386,7 @@ CamperGroup:
 
 	; CAMPER (11) Route 46
 	db "TED@", TRAINERTYPE_NORMAL
-	db 24, AIPOM
+	db 22, AIPOM
 	db 24, MANKEY
 	db -1 ; end
 

@@ -831,29 +831,29 @@ JohtoGrassWildMons:
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
 	;  %, species,		min, max
-	db 20, SWINUB, 		 27,  29
-	db 25, DELIBIRD,	 27,  29
-	db 35, GOLBAT,	 	 27,  29
-	db 20, SANDSLASH,  	 27,  29
+	db 20, SWINUB, 		 30,  32
+	db 25, DELIBIRD,	 32,  34
+	db 35, GOLBAT,	 	 32,  34
+	db 20, SANDSLASH,  	 32,  34
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5
 
 	; day
 	;  %, species,		min, max
-	db 20, SWINUB, 		 27,  29
-	db 25, DELIBIRD,	 27,  29
-	db 35, GOLBAT,	 	 27,  29
-	db 20, SANDSLASH,  	 27,  29
+	db 20, SWINUB, 		 30,  32
+	db 25, DELIBIRD,	 32,  34
+	db 35, GOLBAT,	 	 32,  34
+	db 20, SANDSLASH,  	 32,  34
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5
 
 	; nite
 	;  %, species,		min, max
-	db 25, SNEASEL,		 27,  29
-	db 35, GOLBAT,	 	 27,  29
-	db 40, DELIBIRD, 	 27,  29
+	db 25, SNEASEL,		 32,  34
+	db 35, GOLBAT,	 	 32,  34
+	db 40, DELIBIRD, 	 32,  34
 	db  0, SNEASEL,		 5,   5
 	db  0, SNEASEL,		 5,   5
 	db  0, SNEASEL,		 5,   5
@@ -864,30 +864,30 @@ JohtoGrassWildMons:
 	db 2 percent, 2 percent, 2 percent ; encounter rates: morn/day/nite
 	; morn
 	;  %, species,		min, max
-	db 20, SWINUB, 		 28,  30
-	db 20, JYNX, 		 28,  30
-	db 20, DELIBIRD,	 28,  30
-	db 20, GOLBAT,	 	 28,  30
-	db 20, SANDSLASH,  	 28,  30
+	db 20, SWINUB, 		 30,  32
+	db 20, JYNX, 		 32,  34
+	db 20, DELIBIRD,	 32,  34
+	db 20, GOLBAT,	 	 32,  34
+	db 20, SANDSLASH,  	 32,  34
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5
 
 	; day
 	;  %, species,		min, max
-	db 20, SWINUB, 		 28,  30
-	db 20, JYNX, 		 28,  30
-	db 20, DELIBIRD,	 28,  30
-	db 20, GOLBAT,	 	 28,  30
-	db 20, SANDSLASH,  	 28,  30
+	db 20, SWINUB, 		 30,  32
+	db 20, JYNX, 		 32,  34
+	db 20, DELIBIRD,	 32,  34
+	db 20, GOLBAT,	 	 32,  34
+	db 20, SANDSLASH,  	 32,  34
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5
 
 	; nite
 	;  %, species,		min, max
-	db 30, SWINUB, 		 28,  30
-	db 20, SNEASEL,		 28,  30
-	db 10, DELIBIRD,	 28,  30
-	db 40, GOLBAT,	 	 28,  30
+	db 30, SWINUB, 		 30,  32
+	db 20, SNEASEL,		 32,  34
+	db 10, DELIBIRD,	 32,  34
+	db 40, GOLBAT,	 	 32,  34
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5	
@@ -898,30 +898,30 @@ JohtoGrassWildMons:
 	; morn
 	;  %, species,		min, max
 	db 20, SWINUB, 		 30,  32
-	db 20, JYNX, 		 30,  34
-	db 10, DELIBIRD,	 30,  34
-	db 20, GOLBAT,	 	 30,  34
-	db 20, PILOSWINE,  	 34,  35
-	db 10, SANDSLASH,  	 34,  35
+	db 20, JYNX, 		 33,  35
+	db 10, DELIBIRD,	 33,  35
+	db 20, GOLBAT,	 	 33,  35
+	db 20, PILOSWINE,  	 35,  37
+	db 10, SANDSLASH,  	 35,  37
 	db  0, SWINUB, 	  	 5,   5
 
 	; day
 	;  %, species,		min, max
 	db 20, SWINUB, 		 30,  32
-	db 20, JYNX, 		 30,  34
-	db 10, DELIBIRD,	 30,  34
-	db 20, GOLBAT,	 	 30,  34
-	db 20, PILOSWINE,  	 34,  35
-	db 10, SANDSLASH,  	 34,  35
+	db 20, JYNX, 		 33,  35
+	db 10, DELIBIRD,	 33,  35
+	db 20, GOLBAT,	 	 33,  35
+	db 20, PILOSWINE,  	 35,  37
+	db 10, SANDSLASH,  	 35,  37
 	db  0, SWINUB, 	  	 5,   5
 
 	; nite
 	;  %, species,		min, max
 	db 20, SWINUB, 		 30,  32
-	db 20, SNEASEL,		 30,  34
-	db 20, DELIBIRD,	 30,  34
-	db 20, GOLBAT,	 	 30,  34
-	db 20, PILOSWINE,  	 34,  35
+	db 20, SNEASEL,		 33,  35
+	db 20, DELIBIRD,	 33,  35
+	db 20, GOLBAT,	 	 33,  35
+	db 20, PILOSWINE,  	 35,  37
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5		
 	end_grass_wildmons
@@ -931,30 +931,30 @@ JohtoGrassWildMons:
 	; morn
 	;  %, species,		min, max
 	db 20, SWINUB, 		 30,  32
-	db 20, JYNX, 		 30,  34
-	db 10, DELIBIRD,	 30,  34
-	db 20, GOLBAT,	 	 30,  34
-	db 20, PILOSWINE,  	 34,  35
-	db 10, SANDSLASH,  	 34,  35
+	db 20, JYNX, 		 33,  35
+	db 10, DELIBIRD,	 33,  35
+	db 20, GOLBAT,	 	 33,  35
+	db 20, PILOSWINE,  	 35,  37
+	db 10, SANDSLASH,  	 35,  37
 	db  0, SWINUB, 	  	 5,   5
 
 	; day
 	;  %, species,		min, max
 	db 20, SWINUB, 		 30,  32
-	db 20, JYNX, 		 30,  34
-	db 10, DELIBIRD,	 30,  34
-	db 20, GOLBAT,	 	 30,  34
-	db 20, PILOSWINE,  	 34,  35
-	db 10, SANDSLASH,  	 34,  35
+	db 20, JYNX, 		 33,  35
+	db 10, DELIBIRD,	 33,  35
+	db 20, GOLBAT,	 	 33,  35
+	db 20, PILOSWINE,  	 35,  37
+	db 10, SANDSLASH,  	 35,  37
 	db  0, SWINUB, 	  	 5,   5
 
 	; nite
 	;  %, species,		min, max
 	db 20, SWINUB, 		 30,  32
-	db 20, SNEASEL,		 30,  34
-	db 20, DELIBIRD,	 30,  34
-	db 20, GOLBAT,	 	 30,  34
-	db 20, PILOSWINE,  	 34,  35
+	db 20, SNEASEL,		 33,  35
+	db 20, DELIBIRD,	 33,  35
+	db 20, GOLBAT,	 	 33,  35
+	db 20, PILOSWINE,  	 35,  37
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5	
 	end_grass_wildmons
@@ -964,30 +964,30 @@ JohtoGrassWildMons:
 	; morn
 	;  %, species,		min, max
 	db 20, SWINUB, 		 30,  32
-	db 20, JYNX, 		 34,  36
-	db 10, DELIBIRD,	 34,  36
-	db 20, GOLBAT,	 	 34,  36
-	db 20, PILOSWINE,  	 34,  36
-	db 10, SANDSLASH,  	 34,  36
+	db 20, JYNX, 		 35,  38
+	db 10, DELIBIRD,	 35,  38
+	db 20, GOLBAT,	 	 35,  38
+	db 20, PILOSWINE,  	 35,  38
+	db 10, SANDSLASH,  	 35,  38
 	db  0, SWINUB, 	  	 5,   5
 
 	; day
 	;  %, species,		min, max
 	db 20, SWINUB, 		 30,  32
-	db 20, JYNX, 		 34,  36
-	db 10, DELIBIRD,	 34,  36
-	db 20, GOLBAT,	 	 34,  36
-	db 20, PILOSWINE,  	 34,  36
-	db 10, SANDSLASH,  	 34,  36
+	db 20, JYNX, 		 35,  38
+	db 10, DELIBIRD,	 35,  38
+	db 20, GOLBAT,	 	 35,  38
+	db 20, PILOSWINE,  	 35,  38
+	db 10, SANDSLASH,  	 35,  38
 	db  0, SWINUB, 	  	 5,   5
 
 	; nite
 	;  %, species,		min, max
 	db 20, SWINUB, 		 30,  32
-	db 20, SNEASEL,		 34,  36
-	db 20, DELIBIRD,	 34,  36
-	db 20, GOLBAT,	 	 34,  36
-	db 20, PILOSWINE,  	 34,  36
+	db 20, SNEASEL,		 35,  38
+	db 20, DELIBIRD,	 35,  38
+	db 20, GOLBAT,	 	 35,  38
+	db 20, PILOSWINE,  	 35,  38
 	db  0, SWINUB, 	  	 5,   5
 	db  0, SWINUB, 	  	 5,   5		
 	end_grass_wildmons
